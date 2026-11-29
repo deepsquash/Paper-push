@@ -1,10 +1,100 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "total": 20,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.11.26.769571",
+        "title": "Efficient NGN2-induced neuronal differentiation from human stem cells for DNA repair studies and functional analysis",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-11-28",
+        "is_early_access": true,
+        "authors": [
+          "Yin, B.",
+          "Woolley, P. R.",
+          "Refvik, S. T.",
+          "Barnes, H.",
+          "Paull, T. T."
+        ],
+        "abstract": "Background: Mutations in DNA repair factors are increasingly linked to defects in the central nervous system. Although these factors have been studied extensively in proliferating cancer cells, their roles in post-mitotic neurons in vitro remain less well understood. Murine models have advanced our understanding but often fail to recapitulate human neurodegeneration. Human post-mitotic cells reduce species-specific differences and allow disease-associated mutations to be studied in their native genetic context. However, many differentiation protocols depend on glial co-culture or the use of nucleoside analogs, which cause DNA damage and confound repair measurements. New method: Here we describe an optimized NGN2-mediated protocol that generates high-yield, homogeneous, glia-free neurons from human embryonic stem cells in the absence of DNA damaging agents. Results: Using our modified NGN2 protocol, we observe efficient differentiation and maturation to glutamatergic neurons, verified by immunostaining and transcriptomic analysis, in the absence of non-differentiated cell growth. We also optimize a simple assay combining ReaChR optogenetic stimulation with GCaMP3 calcium imaging to assess neuronal function. Comparison with existing methods: this modified protocol with lentiviral delivery of NGN2 allows for selection of the lentivirus separately from differentiation, facilitating unlimited scaling of the culture and further genetic manipulation, including stocking of selected cells. Doxycycline-induced differentiation and maturation of neurons occurs efficiently, without growth of non-differentiated cells, while also avoiding use of nucleoside analogs. Conclusion: This scalable protocol and rapid functional readout provide an accessible platform for generating and validating human glutamatergic neurons for molecular studies of DNA repair and gene function.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769571v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.11.20.768185",
+        "title": "Sex-divergent sleep-wake network dysfunction after traumatic brain injury despite comparable tissue and neuronal loss",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-11-28",
+        "is_early_access": true,
+        "authors": [
+          "Magsig, A. M.",
+          "Voskobiynyk, Y.",
+          "Ciesielska, A.",
+          "Willoughby, D.",
+          "Cho, F. S.",
+          "Paz, J. T."
+        ],
+        "abstract": "The development of persistent sleep disruption, a common consequence after traumatic brain injury (TBI), is more likely to occur in female patients with TBI. Whether this difference stems from distinct structural tissue damage or functional network vulnerability remains unknown. Using continuous wireless electrocorticography in male and female mice, we evaluated sleep- wake network dynamics 3-4 weeks after focal cortical TBI (subacute-to-early-chronic phase). Females exhibited state-specific disruptions in delta (2-4 Hz) and mid-gamma (60-80 Hz) power--rhythms critical for sleep depth and arousal-- whereas males displayed a broadband power reduction across all states. Both sexes showed disrupted sleep spindle magnitude, peak frequency, and interhemispheric coordination. Notably, lesion volumes and thalamic neurodegeneration were equivalent between sexes, but spatial transcriptomics revealed sex-divergent neuronal and immune responses in the thalamus. Together, these findings demonstrate that post-TBI sleep-wake network dysfunction is decoupled from gross structural tissue damage, establishing that sex-dependent network dynamics and distinct molecular responses shape functional recovery after TBI.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768185v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.11.21.768333",
+        "title": "Genetic Susceptibility to Hypertension Drives Brain Region-Specific Cellular Stress, Autophagic Failure, and Apoptosis in Sabra Rats",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-11-28",
+        "is_early_access": true,
+        "authors": [
+          "Awad-Igbaria, Y.",
+          "Ben-Shabat, M.",
+          "Sakas, R.",
+          "Abu-ata, S.",
+          "Sela, S.",
+          "Gross, B.",
+          "Yagil, Y.",
+          "Yagil, C.",
+          "Palzur, E."
+        ],
+        "abstract": "Hypertension is a significant risk factor for neurodegeneration. However, whether genetic vulnerability to high-blood pressure is associated with cellular dysfunction that exacerbates neurodegeneration in a specific brain region remains uncertain. Here, we evaluated changes in blood pressure following dietary salt-loading or a regular diet in Sabra-Normotensive (SBN/y) and Sabra-Hypertension-prone rats (SBH/y). We performed RT-PCR and immunofluorescence in the hippocampus (HPC) and basal ganglia (BG) tissues before salt-loading and after salt-loading (6 and 9 months) to examine the expression of proteins involved in stress response (Activating Transcription Factor 4-ATF4; Eukaryotic Initiation Factor 2-eIF2), autophagy (Autophagy related 4A cysteine peptidase-Atg4a; light-chain3-LC3A/B; mammalian target of rapamycin complex 1-mTORC1; Beclin1) and apoptosis (Cas-3). The current results show that prior to the salt-diet, in the HPC and BG, there was overactivation of Cas-3 and a lower level of cleaved LC3A/B in SBH/y compared to SBN/y. However, in the HPC we observed a higher transcription of ATF4, and a lower transcription of mTORC1, Beclin1, and ATG4A (mRNA/Protein) in SBH/y. In contrast, in the BG, we observed an increase in eIF2 phosphorylation. Following salt-loading, SBH/y but not SBN/y developed hypertension. In hypertensive SBH/y, there was an increase in the activity of Cas-3, eIF2 phosphorylation, and downregulation of mTORC1 and Beclin1 transcription. Current results suggest that genetic susceptibility to hypertension is associated with stress response overactivation, and autophagy dysfunction, which might contribute to cellular damage accumulation, eventually triggering apoptosis. Critically, however, the cellular dysfunction in both brain regions (HPC and BG) was exacerbated by salt-diet that concurrently induces the development of hypertension.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768333v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.11.28.769862",
+        "title": "Neuronal Dysfunction and Isotretinoin-Mediated Modulation in Patient-Derived iPSC Models of Smith Magenis Syndrome: Parallels with Sustained Clinical Improvement in a Patient",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-11-28",
+        "is_early_access": true,
+        "authors": [
+          "Rosh, I.",
+          "Hussein, Y.",
+          "Shemen, A.",
+          "Nayak, R.",
+          "Tripathi, U.",
+          "Sadis, H.",
+          "Cordeiro, D.",
+          "Garin-Shkolnik, T.",
+          "Schlesinger, I.",
+          "Stern, S."
+        ],
+        "abstract": "Smith-Magenis syndrome (SMS) is a rare neurodevelopmental disorder characterized by intellectual disability, behavioral abnormalities, autistic-like features, sleep disturbances, and distinctive physical characteristics. SMS is primarily caused by a heterozygous deletion of chromosome 17p11.2 encompassing the Retinoic Acid Induced 1 (RAI1) gene or by pathogenic variants within RAI1. Although RAI1 haploinsufficiency is considered the principal molecular cause of SMS, the mechanisms underlying neuronal dysfunction and clinical variability are not fully understood, and the development of targeted therapeutic strategies remains an unmet clinical need. Given the involvement of RAI1 in transcriptional regulation and its reported association with retinoid signaling, we investigated the potential of isotretinoin (13-cis-retinoic acid), a vitamin A derivative, to modulate disease-associated neuronal phenotypes. Human induced pluripotent stem cells (hiPSCs) derived from two individuals with SMS and mutation-negative familial controls were differentiated into midbrain dopaminergic (DA) and hippocampal dentate gyrus (DG) neurons. Neuronal function was evaluated using whole-cell patch-clamp electrophysiology at different maturation stages, while transcriptional responses to 1 uM isotretinoin were characterized using bulk RNA sequencing. Whole-cell patch-clamp recordings revealed distinct patient-specific electrophysiological abnormalities, with neuronal excitability and excitatory synaptic activity deviating from control levels. Isotretinoin treatment partially attenuated these abnormalities, shifting selected electrophysiological parameters toward control values by increasing evoked firing in hypoexcitable neurons and reducing hyperexcitability in patient-derived DA neurons. However, treatment responses varied across patients, neuronal populations, and maturation stages, with limited improvement observed in hyperexcitable hippocampal neurons. Transcriptomic analysis revealed ex",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769862v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.11.11.766001",
         "title": "Sex-Related Associations Between Precuneus Volume and Subjective-Objective Memory Discrepancy in Amyloid-Positive Individuals",
@@ -496,98 +586,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768594v1",
         "reasons": [
           "关键词『Parkinson』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.23.766131",
-        "title": "Nanobody-guided proximity proteomics reveals conformationally encoded molecular neighborhoods of LRRK2",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-26",
-        "is_early_access": true,
-        "authors": [
-          "Riebenbauer, B.",
-          "Hoffmann, F.",
-          "Galicia, C.",
-          "Ragazzini, A.",
-          "Raimondi, F.",
-          "Boldt, K.",
-          "Versees, W.",
-          "Gloeckner, C. J."
-        ],
-        "abstract": "Leucine-rich repeat kinase 2 (LRRK2) is a multidomain signaling protein implicated in Parkinson's disease whose activity is closely linked to conformational state. How these structural transitions shape the cellular molecular environment of LRRK2 remains poorly understood. Here, we combined nanobody-mediated conformational control with miniTurbo proximity proteomics to define molecular neighborhoods associated with inhibitory, neutral, and activating LRRK2 states. Structural modeling suggested that the activating nanobody Nb22 targets the WD40 domain and destabilizes interactions maintaining the autoinhibited conformation. Consistent with this model, activation was accompanied by ordered, reciprocal remodeling of the LRRK2 proximity proteome, with progressive enrichment of centrosomal, ciliary, and RAB/endolysosomal machinery and depletion of soluble cytosolic, proteostasis-associated and 14-3-3 proteins. Notably, the Nb22-associated proteome combined centrosomal and endolysosomal components previously linked to distinct LRRK2 signaling environments. These findings support a model in which conformational transitions reorganize the spatial molecular neighborhood of LRRK2 and thereby couple kinase state to distinct cellular signaling networks.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.766131v1",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2024.10.11.617939",
-        "title": "Striatal lateral inhibition regulates abnormal movements in a mouse model of levodopa-induced dyskinesia",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-26",
-        "is_early_access": true,
-        "authors": [
-          "Twedell, E. L.",
-          "Barnhill, O. K.",
-          "Bair-Marshall, C. J.",
-          "Girasole, A. E.",
-          "Scaria, L. K.",
-          "Sridhar, S.",
-          "Nelson, A. B."
-        ],
-        "abstract": "Striatal medium spiny neurons (MSNs) integrate convergent cortical, thalamic, and dopaminergic inputs to shape motor output. In addition, MSNs form local inhibitory synaptic connections with one another. Striatal lateral inhibition may contribute to the regulation of motor output, but its role in pathological motor function remains incompletely understood. Disruptions in motor function characterize several movement disorders, including levodopa-induced dyskinesia (LID), a complication of Parkinsons disease (PD) therapy characterized by involuntary movements. Here, we identify chronic changes in the strength of striatal lateral inhibitory synapses in a mouse model of PD/LID. These synapses are also modulated by acute dopamine signaling. Chemogenetic suppression of lateral inhibition originating from dopamine D2 receptor-expressing MSNs lowers the threshold for the expression of involuntary movements in vivo. Together, these findings identify a contribution of striatal lateral inhibition to motor dysfunction and suggest a broader role for this microcircuit in regulating motor output.",
-        "url": "https://www.biorxiv.org/content/10.1101/2024.10.11.617939v4",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2025.05.21.655189",
-        "title": "Estradiol enhances sensory-evoked dilation of cortical penetrating arterioles in a mouse model of menopause despite pre-existing metabolic dysfunction",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-26",
-        "is_early_access": true,
-        "authors": [
-          "Plumley, Z. M.",
-          "Calvo Iglesias, J.",
-          "Fernandez Ugidos, I.",
-          "Walker, A. B.",
-          "Pires dos Santos, I.",
-          "Taylor, H.",
-          "Ruscher, J. B.",
-          "Mostany, R."
-        ],
-        "abstract": "Estrogen loss during menopause is a risk factor for cardiometabolic and neurovascular dysfunction, cognitive decline, and Alzheimers disease. Rodent studies of menopause have shown neuroprotective effects of 17{beta}-estradiol (E2) treatment when administered within a critical period, though these benefits have not been fully demonstrated in clinical trials of hormone therapy. A proposed explanation for this mismatch is the \"healthy cell bias,\" where estrogen is only beneficial when initiated in physiologically intact systems. Our study investigates whether pre-existing metabolic dysfunction attenuates the effects of E2 on neurovascular coupling (NVC) in a rodent model of menopause. Female mice were fed 11 weeks of high-fat diet (HFD) or control diet (CD) to induce metabolic disease, followed by ovariectomy (OVX) and E2 or vehicle (Veh) treatment. NVC was assessed in awake mice using two-photon laser scanning microscopy of penetrating arterioles (PAs) in the somatosensory cortex, barrel field. Mice developed glucose intolerance and increased adiposity yet displayed intact NVC following HFD exposure, and subsequent OVX impaired NVC irrespective of metabolic health status. However, E2 treatment enhanced NVC responses regardless of diet relative to controls. These results indicate that estrogens effects on NVC are preserved in HFD+OVX conditions, which has implications for the use of hormone therapy in individuals that arrive at the menopause transition with pre-existing cardiometabolic disease.",
-        "url": "https://www.biorxiv.org/content/10.1101/2025.05.21.655189v2",
-        "reasons": [
-          "关键词『Alzheimer』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.08.03.742448",
-        "title": "Age-dependent brain pigmentation drives early neuroinflammatory molecular signatures linked to neurodegeneration",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-26",
-        "is_early_access": true,
-        "authors": [
-          "Penuelas, N.",
-          "Xicoy, H.",
-          "Lorente-Picon, M.",
-          "Nicolau-Vera, A.",
-          "Parent, A.",
-          "Gonzalez-Sepulveda, M.",
-          "Hoyo, J.",
-          "Laguna, A.",
-          "Vila, M."
-        ],
-        "abstract": "Background: Neuromelanin (NM) is a pigment that progressively accumulates with age in catecholaminergic neurons, particularly in the substantia nigra, ventral tegmental area, and locus coeruleus. These neuronal populations are especially vulnerable to degeneration in Parkinson s disease (PD). Elevated intracellular NM levels have been linked to neurodegeneration and PD-like phenotypes in experimental models. However, the molecular mechanisms underlying NM-induced pathology remain poorly understood, as human studies cannot disentangle the specific effects of NM accumulation from those of normal aging. Methods: We performed transcriptomic microarray analysis on laser-captured catecholaminergic neurons and regions (substantia nigra, ventral tegmental area, locus coeruleus) from NM-producing transgenic mice (tgNM) and NM-free wild-type controls across different ages, and compared them to data from postmortem human brain tissue. One of the molecular targets identified, GPNMB, was validated in mouse and human tissue, and functionally tested in vivo. Results: We identified region- and age-dependent transcriptional changes associated with progressive NM accumulation. NM consistently upregulated neuroinflammatory pathways with enrichment of disease-associated microglial genes, while downregulating transcription, translation, and mitochondrial functions. Locus coeruleus exhibited the earliest and strongest transcriptional alterations, whereas substantia nigra and ventral tegmental area showed a later-onset, age-progressive transcriptional dysfunction. Neuron-specific analyses revealed that many changes originated within NM-containing neurons rather than being solely glial-driven. NM-driven transcriptional profiles in mice strongly correlated with postmortem data from PD patients, underscoring their translational relevance. Among molecular targets, the glycoprotein GPNMB was consistently upregulated in NM-containing neurons and validated at RNA and protein levels in both NM-pr",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.08.03.742448v2",
-        "reasons": [
-          "关键词『Parkinson、neurodegeneration』(命中abstract/title)"
         ],
         "is_new": true
       }
