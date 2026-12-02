@@ -1,10 +1,162 @@
 {
-  "date": "2026-12-01",
-  "total": 12,
+  "date": "2026-12-02",
+  "total": 19,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.11.30.770342",
+        "title": "Nanoscopic filtration of Alzheimer proteins in biofluids",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-02",
+        "is_early_access": true,
+        "authors": [
+          "Mantonico, M. V.",
+          "Nirmalraj, P.",
+          "Pinotsi, D."
+        ],
+        "abstract": "To be able to isolate and characterize amyloid {beta} (A{beta}) and tau protein aggregates according to their size and shape in human samples is central to clarify their role in neurodegenerative processes. This paper demonstrates a filtration method using a microdialyzer to isolate soluble from insoluble A{beta}-40, A{beta}-42 and tau protein aggregates directly in cerebrospinal fluid (CSF) of patients diagnosed with vascular dementia and Alzheimers disease. The filtered protein aggregates were characterized at the ensemble-level using absorbance spectroscopy, at a single particle level using stochastic optical reconstruction microscopy (STORM) and at the nanoscale using atomic force microscopy. The molecular heterogeneity of the disease-associated species was quantified using a combined colocalization analysis of the reconstructed STORM maps. Based on the nanoscopic differences in particle sizes, we evidenced that the microdialyzer effectively filters the lower molecular weight components (monomers, annular oligomers) into chamber 1 and the larger counterparts (protofibrils, mature fibrils) into chamber 2. Interestingly, we detected an often elusive class of toxic biomarkers, nanometer sized annular-shaped amyloid oligomers in chamber 1 when CSF from AD patient were subjected to the filtration process. Our findings confirm that it is now possible to (i) enrich amyloids within a specific size profile in human CSF medium, (ii) reduce background noise from abundant, non-pathogenic larger particles and (iii), improve sensitivity of analytical throughput. By enabling the controlled enrichment of specific fluid biomarkers together with multiscale imaging, this scalable approach has the potential to improve disease stratification and facilitate the identification of new therapeutic targets related to Alzheimers disease pathology.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770342v1",
+        "reasons": [
+          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.01.770518",
+        "title": "Medial entorhinal-hippocampal pTau accumulation preferentially disrupts the temporoammonic pathway, reported by altered thetagamma oscillations and impaired path integration",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-02",
+        "is_early_access": true,
+        "authors": [
+          "Clarke-Williams, C. J.",
+          "Kerekes, P.",
+          "Krstulovic, M.",
+          "Ho, H.",
+          "Ppasia, G.",
+          "Maglio-Cauhy, P.",
+          "Duff, K. E.",
+          "Bauza, M.",
+          "Krupic, J."
+        ],
+        "abstract": "Hyperphosphorylated tau (pTau) accumulates in the entorhinal-hippocampal formation before neurofibrillary tangles form, one of the earliest pathological events in Alzheimer's disease and frontotemporal dementia. Path integration deficits, reflecting dysfunction of the medial entorhinal cortex (mEC) and hippocampus, are among the earliest cognitive impairments. Whether and how early pTau disrupts circuit function to cause these deficits is unknown. Using Neuropixels 2.0 recordings from mEC and Hpc in navigating humanized-tau mice, we show that the direct mEC-to-CA1 (temporoammonic) pathway is preferentially impaired relative to the trisynaptic pathway. This manifested as faster theta cycles during mid-gamma activity, weakened theta-mid-gamma coupling and non-linear divergence in network flexibility; which scaled with spatial navigation impairment. Single-unit changes, most prominent in putative CA1 interneurons, converged on the same pathway. Consistently, as a population, CA1-projecting mEC neurons accumulated more pTau than DG/CA3-projecting neurons. Thus, pre-tangle pTau disrupts entorhinal-hippocampal function in a pathway-specific manner, providing an early circuit and behavioural signature of tauopathy.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770518v1",
+        "reasons": [
+          "关键词『Alzheimer、tau』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.01.770602",
+        "title": "Glial chromatin alterations during traumatic brain injury contribute to neurodegeneration",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-02",
+        "is_early_access": true,
+        "authors": [
+          "Jin, Z.",
+          "Shcherbakova, O.",
+          "Byrns, C. N.",
+          "Perlegos, A. E.",
+          "Bonini, N. M."
+        ],
+        "abstract": "Traumatic brain injury (TBI) accelerates neurodegeneration and brain aging. How early injury contributes to detrimental consequences on the brain is under much investigation. Using a Drosophila model, we report a mechanism in glia mediated by the JAK/STAT pathway that plays a dual role in the acute response to the injury and in the chronic outcome of brain degeneration. Upon TBI, glial JAK/STAT pathway acutely triggers multiple protective cellular responses and enhances animal lifespan post injury in the short-term by activating transcriptional targets. On the other hand, this pathway leads to reduced HP1a in glia, suggesting a loss of heterochromatin. Loss of glial HP1a promotes activation of transposable elements (TEs), as well as heterochromatin-embedded genes. Upregulation of TEs in glia reduces lifespan, activates immune pathways and causes brain degeneration. Treatment with a reverse transcriptase inhibitor (RTI) partially rescues lifespan after TBI. Overall, these results underscore the role of glia as a double-edged sword in brain aging and injury: to acutely mount a protective response to injury, but to chronically promote pathways that lead to brain degeneration.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770602v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.01.770603",
+        "title": "C/EBPγ-Associated Iron-Stress Dysregulation Links TDP-43 Pathology to Motor Neuron Vulnerability Providing Potential New Insights into Amyotrophic Lateral Sclerosis Pathogenesis",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-02",
+        "is_early_access": true,
+        "authors": [
+          "Jiang, R.",
+          "Wang, Q.",
+          "Li, Q.",
+          "Jiang, D.",
+          "Zhang, J.",
+          "Hou, T.",
+          "Chen, L.",
+          "Tsitkanou, S.",
+          "Ren, K.",
+          "Jia, L.",
+          "Zhang, Y.-J.",
+          "Wei, W.",
+          "Rutkove, S. B.",
+          "Tian, F."
+        ],
+        "abstract": "Amyotrophic lateral sclerosis (ALS) is characterized by selective motor neuron degeneration and cytoplasmic accumulation of TDP-43, yet the cellular stresses contributing to these pathological features remain unclear. Here we identify a link between iron-associated stress and TDP-43 pathology in vulnerable motor neurons. Analysis of human ALS/frontotemporal dementia (FTD) single-nucleus transcriptomic data, combined with single-cell foundation-model approaches, revealed distinct redox and lipid metabolic programmes associated with corticospinal motor neuron vulnerability and identified C/EBP{gamma} as a candidate regulator. In the rNLS8 mouse model of TDP-43 proteinopathy, vulnerable corticospinal motor neurons exhibited reduced expression of the lipid hydroperoxide-detoxifying enzyme GPX4 relative to neighbouring cell populations following doxycycline withdrawal. Pharmacological perturbation of cellular antioxidant defences induced cytoplasmic TDP-43 mislocalization and nuclear-envelope abnormalities in cultured cells, both of which were attenuated by ferrostatin-1. Furthermore, antisense oligonucleotide-mediated suppression of C/EBP{gamma} reduced stress-associated TDP-43 mislocalization in cultured cells and human induced pluripotent stem cell-derived motor neurons. Together, these findings identify lipid peroxidation-associated stress as a potential contributor to TDP-43 pathology and implicate C/EBP{gamma} in modulating neuronal responses to oxidative damage, providing insight into the molecular basis of selective motor neuron vulnerability in ALS.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770603v1",
+        "reasons": [
+          "关键词『amyotrophic lateral sclerosis』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.01.770658",
+        "title": "APOE4 drives stage-specific brain lipid dyshomeostasis in Alzheimer's disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-02",
+        "is_early_access": true,
+        "authors": [
+          "Liu, C.-C.",
+          "Ning, Z.",
+          "Lam, J. Y. L.",
+          "Wang, S.",
+          "Liu, X.",
+          "Tse, K. L.",
+          "Wang, J.",
+          "Zhang, W.",
+          "Wang, Z.",
+          "Shrestha, H. K.",
+          "Li, Z.",
+          "Martens, Y. A.",
+          "Wang, N.",
+          "Chen, Y.",
+          "Ricq, E. L.",
+          "Huang, P.",
+          "DeTure, M.",
+          "Kanekiyo, T.",
+          "Petersen, R. C.",
+          "Murray, M. E.",
+          "Dickson, D. W.",
+          "Peng, J.",
+          "Han, X.",
+          "Ming, C.",
+          "Bu, G."
+        ],
+        "abstract": "The apolipoprotein E {epsilon}4 (APOE4) allele is the strongest genetic risk factor for Alzheimer's disease (AD), yet how it disrupts brain lipid homeostasis remains unclear. Here, by integrating deep lipidomics with proteomic and single-nucleus transcriptomic profiling of postmortem brains from a neuropathologically balanced human cohort, we uncovered distinct, stage-dependent lipid perturbations associated with APOE4. Prior to AD onset, APOE4 carriers exhibit a selective depletion of cerebral docosahexaenoic acid (DHA) linked to potassium channel dysfunction, despite elevated plasma levels, indicating an early impairment in periphery-to-brain lipid transport. In pathological AD, APOE4 promotes the cerebral accumulation of immature, less-unsaturated cardiolipin, a critical inner mitochondrial membrane lipid whose remodeling defects are linked to respiratory supercomplex destabilization and neuroinflammation. Integrated proteomics and mediation analyses further implicate the translocator protein (TSPO) as a key effector connecting impaired cardiolipin deacylation to accelerated tau phosphorylation and microglial dysfunction. Functionally, administering recombinant apoE3 lipid discs reduces cerebral lipid accumulation by promoting lipid efflux and attenuates amyloid pathology by driving microglia toward a protective, GPNMB-expressing phagocytic state. Together, these findings map a stage-specific breakdown of brain lipid homeostasis driven by APOE4 and demonstrate that restoring lipid homeostasis represents a viable therapeutic strategy for AD.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770658v1",
+        "reasons": [
+          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.01.770676",
+        "title": "Cell-intrinsic and extrinsic factors influence the axonal development program of postnatal dopamine neurons",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-02",
+        "is_early_access": true,
+        "authors": [
+          "Denis, R.",
+          "Tchung, A.",
+          "Pacelli, C.",
+          "Even, A.",
+          "Bourque, M.-J.",
+          "Trudeau, L.-E."
+        ],
+        "abstract": "Dopamine (DA) neurons from the substantia nigra pars compacta (SNc) are particularly vulnerable because of multiple factors linked to their physiology and morphology. One of these factors is their complex axonal domain containing large numbers of release sites, which can place a metabolic burden on these neurons due to high energy demands. A better understanding of the fundamental mechanisms driving the exuberant axonal development of these neurons, causing higher vulnerability, could help identify novel neuroprotective strategies for Parkinson's disease (PD). In the present study, we used an in vitro model of primary mouse postnatal DA neurons to examine cell-intrinsic and cell-extrinsic factors that regulate axonal and dendritic development. We compared SNc DA neurons to ventral tegmental area (VTA) DA neurons, a population of neurons known to be generally more resilient and endowed with a less complex axon. We find that the rate of axonal growth is elevated in SNc compared to VTA neurons during the first few days in vitro (DIV), associated with the establishment of a larger number of axonal growth cones. Activity-dependent mechanisms are at play, as inhibiting pacemaker firing reduced the axonal development of both SNc and VTA DA neurons. Contact-dependent and secreted signals provided by glial cells were also found to act as key regulators of axonal complexity at this early postnatal stage. Taken together, these results suggest that SNc and VTA DA neurons partially share a common developmental program driving axonal complexity, with cell-extrinsic factors acting as key regulators.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770676v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.11.30.770139",
         "title": "A Cosine-Similarity Disease Score Quantifies Cell-Level Alzheimer's Disease Severity Across Independent Brain Cohorts",
@@ -42,6 +194,37 @@
         ],
         "abstract": "Structural MRI markers of Alzheimers disease (AD) quantify tissue loss, yet patients with similar atrophy follow different clinical courses. We trained a spatio-temporal graph attention network on longitudinal morphometry of five executive-control and salience-network regions and derived an off-manifold residual that measures how atypical a participants trajectory is. In 305 participants from the Alzheimers Disease Neuroimaging Initiative (ADNI-1), each embedded by a fold-specific network that was not trained on them, the residual was higher in AD than in cognitively normal participants and participants with mild cognitive impairment (Kruskal-Wallis H = 20.8,{varepsilon} 2 = 0.068, p < 0.001) and was nominally associated with atrophy (Spearman{rho} = 0.12, p = 0.035), an association that did not survive correction across four covariates (q = 0.14). Six cognitive endpoints were tested without a pre-registered hierarchy and corrected together. In a prospective model given only baseline and month-12 imaging, the association of the residual with 24-month change in the Mini-Mental State Examination, adjusted for atrophy and baseline cognition, was nominal and did not survive this correction (partial{rho} = -0.14, p = 0.017, q = 0.10). With whole acquisition sites withheld from training it did ({rho} = -0.20, q = 0.003), but the two estimates did not differ significantly (difference -0.06, 95% CI -0.14 to 0.02). No other endpoint was associated with the residual after correction. The evidence was limited in four further respects. The 24-month change overlaps the month-12 imaging input, and neither prospective model was associated with change from month 12 to month 24 (partial{rho} = -0.05 and -0.04, p [&ge;] 0.42). The association was not significant within AD ({rho} = -0.12, p = 0.27). Adding the residual to atrophy increased the area under the receiver operating characteristic curve for AD by 0.030 to 0.041, but every 95% confidence interval for the increase included ze",
         "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769046v1",
+        "reasons": [
+          "关键词『Alzheimer』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.1101/2025.02.07.637137",
+        "title": "Susceptibility to cognitive and noncognitive Alzheimer disease symptoms in mice depends on gene-diet interactions",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-01",
+        "is_early_access": true,
+        "authors": [
+          "Dunn, A. R.",
+          "Kaur, H.",
+          "Algoo, J.",
+          "Dai, Y.",
+          "Singh, S.",
+          "Iacovou, N.",
+          "Charland, K.",
+          "Ouellette, A. R.",
+          "Hadad, N.",
+          "Doyle, P. H.",
+          "Acosta, G. H. G.",
+          "Litkowski, E. M.",
+          "Hohman, T. J.",
+          "Menon, V.",
+          "Kaczorowski, C. C.",
+          "O'Connell, K. M. S."
+        ],
+        "abstract": "Alzheimers disease (AD) has a complex etiology arising from largely unknown interactions between genetic and environmental (GxE) factors. Even in populations with causal familial AD mutations, there is variation in disease onset and progression, suggesting that clinical symptoms are modified by genetics and environment. Identification of such modifiers is critical, as mechanisms that promote resilience to high-risk AD mutations, unhealthy diet, or aging represent promising therapeutic targets for AD; global resilience factors that protect against multiple hits are among the highest priority for discovery. Both genetic and environmental protective factors in AD have been identified; however, GxE factors are incredibly difficult to study in human populations given complex genomes, poor self-reporting, limited data from underrepresented groups, and incompletely documented exposomes. Here, we (1) validate novel GxE tools using population of mouse strains that model the polygenic nature of human AD, (2) characterize individuals with cognitive resilience to high-risk genetic and dietary perturbations, (3) define and quantitate roles for genetics, sex, age, and diet, and (4) present data for the discovery of complex interactions that are nearly impossible to elucidate from humans or inbred mice. We found that a high-fat high-sugar (HFHS) diet is not universally damaging, as some strains showed an improved AD-related cognitive outcome when fed a HFHS diet, suggesting the need for personalized recommendations for dietary interventions in AD. Cognitive resilience to AD is polygenic; however, we found a locus on Chr 10 that was modestly associated with cognitive resilience to AD in females, and this association was strengthened by HFHS diet, pointing to an unexpected interaction between specific genetic loci and unhealthy diet in AD risk and resilience. This study is the first of its kind to explore characteristics of AD resilience and GxE interactions in a genetically diverse",
+        "url": "https://www.biorxiv.org/content/10.1101/2025.02.07.637137v3",
         "reasons": [
           "关键词『Alzheimer』(命中title)"
         ],
