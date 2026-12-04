@@ -1,10 +1,155 @@
 {
-  "date": "2026-12-02",
-  "total": 19,
+  "date": "2026-12-04",
+  "total": 13,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.02.770918",
+        "title": "Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-03",
+        "is_early_access": true,
+        "authors": [
+          "Ip, C. W.",
+          "Seyda, M.",
+          "Hofman, K.",
+          "Klein, D.",
+          "Chen, J.",
+          "Chen, W.",
+          "McFleder, R.",
+          "Knorr, S.",
+          "Koprich, J.",
+          "Brotchie, J.",
+          "Volkmann, J."
+        ],
+        "abstract": "Subthalamic nucleus deep brain stimulation (STN-DBS) is an established therapy for Parkinson disease, but whether it can modify the underlying neurodegenerative process remains unresolved. Using a delayed-start design in a progressive AAV1/2-A53T alpha-synuclein rat model, we tested whether the timing of STN-DBS determines its capacity to alter disease course. Early and late stimulation improved motor performance and reaching kinematics compared with sham stimulation during active treatment, demonstrating symptomatic efficacy at both intervention stages. . However, only early STN-DBS-initiated before overt motor deficits emerged-produced behavioral recovery that persisted after a 29-day washout. In addition, early stimulation preserved nigral dopaminergic neurons and striatal terminals, restored dopamine homeostasis, reduced -synuclein pathology, and increased autophagy-associated marker expression, whereas late stimulation failed to protect the nigrostriatal system. This sustained early-treatment advantage, despite equivalent cumulative stimulation, satisfies criteria for disease modification. Our findings define a critical therapeutic window for DBS and support early circuit-based intervention as a disease-modifying strategy in synucleinopathy.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770918v1",
+        "reasons": [
+          "关键词『Parkinson、alpha-synuclein』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.02.770887",
+        "title": "A senescence-associated stress state across human brain cell types tracks Alzheimer's pathology, cognition, and lipid peroxidation",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-03",
+        "is_early_access": true,
+        "authors": [
+          "Li, B.",
+          "Bendl, J.",
+          "Clarence, T.",
+          "Lee, D.",
+          "Wang, S.",
+          "Zhu, Y.",
+          "Yu, X.",
+          "Sadybekov, A.",
+          "Louie, S.",
+          "Katritch, V.",
+          "Shu, C.",
+          "Roussos, P.",
+          "Yassine, H. N."
+        ],
+        "abstract": "Cellular senescence is linked to Alzheimer's disease (AD), but how senescence across brain cell types relates to disease in people remains poorly understood. Here, we built SenAD, a model that integrates senescence-related gene expression across brain cell subtypes, using single-nucleus transcriptomes from 1,311 individuals in three cohorts. SenAD outperformed existing senescence signatures in distinguishing AD from cognitively normal aging, tracked amyloid, tau, and cognitive decline, and extended to early AD, non-AD dementia, bulk and spatial transcriptomes, and mouse models. Excitatory neurons, microglia, and vascular cells contributed most, converging on oxidative stress and MAPK signaling. In matched brain lipidomes, higher SenAD scores were associated with lower arachidonic acid-containing phospholipids and higher lipid peroxidation products. Inhibiting cytosolic phospholipase A2 (cPLA2) in AD mice reduced SenAD scores, lipid peroxidation, and MAPK activation. Together, this study defines a senescence-associated stress state in the human brain that tracks dementia and links it to lipid peroxidation.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770887v1",
+        "reasons": [
+          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.02.770954",
+        "title": "APOE3 Christchurch Promotes a Protective Microglial State Through Enhanced Lysosomal Function",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-03",
+        "is_early_access": true,
+        "authors": [
+          "Affaneh, A.",
+          "Macharia, K. A.",
+          "Zhang, R.",
+          "Marsh, J.",
+          "Raulin, A.-C.",
+          "Starr, E.",
+          "Holtzman, D. M.",
+          "Kanekiyo, T.",
+          "Karch, C. M."
+        ],
+        "abstract": "Protective human genetic variants provide an opportunity to identify cellular mechanisms that promote resilience to disease. Here, we used two independent human iPSC backgrounds with CRISPR-generated isogenic homozygous APOE3 Christchurch (APOE3Ch; R136S) lines to define how this Alzheimers disease-protective variant alters microglial function. APOE3Ch induced a distinct microglial transcriptional state and increased processing of myelin and aggregated tau into acidic compartments without increasing A{beta} uptake. Unexpectedly, enhanced cargo processing occurred despite reduced LAMP1 abundance and fewer, smaller LAMP1-positive structures. Instead, APOE3Ch microglia exhibited increased lysosomal proteolysis, cathepsin B activity, and mature CTSB and CTSD without detectable changes in lysosomal acidification, revealing a dissociation between lysosomal compartment size and degradative competence. APOE3Ch also altered autophagy-associated lysosomal convergence and lipid storage, with fewer lipid droplets at baseline and reduced neutral-lipid accumulation and droplet expansion following lipid challenge. Connectivity mapping identified bexarotene and tranylcypromine, which increased lysosomal proteolysis and tau processing in APOE3 microglia. Together, these findings identify enhanced microglial degradative competence as a cell-autonomous feature of APOE3Ch and demonstrate that selected components of this state can be pharmacologically induced.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770954v1",
+        "reasons": [
+          "关键词『Alzheimer、tau』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.02.770959",
+        "title": "Prosaposin differentially modulates lipid metabolism of striatal and non-striatal D1R-expressing neurons and regulates L-DOPA responses and dyskinesia",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-03",
+        "is_early_access": true,
+        "authors": [
+          "He, Y.",
+          "Kaya, I.",
+          "Yang, Y.",
+          "Nilsson, A.",
+          "Shariatgorji, R.",
+          "Mantas, I.",
+          "Zhang, X.",
+          "Andren, P. E.",
+          "Svenningsson, P."
+        ],
+        "abstract": "Parkinson's disease (PD) is the second most common neurodegenerative disorder. L-3,4-dihydroxyphenylalanine (L-DOPA) remains the most effective therapy for PD. However, chronic administration of L-DOPA is accompanied by the emergence of abnormal involuntary movements, L-DOPA-induced dyskinesia (LID), which remains difficult to treat. The overstimulation of D1 receptors in striatal medium spiny neurons induces widespread molecular adaptations in the dopamine-denervated striatum. Emerging evidence suggests that lipid metabolism is dysregulated in experimental LID rats, non-human primates, and patients. Further, chronic L-DOPA treatment induces oxidative stress, which increases neuronal vulnerability. Prosaposin (PSAP) modulates oxidative stress in neurons and regulates the metabolism of both glycerophospholipids and sphingolipids. To study PSAP's role in LID, we measured PSAP levels in the striatum of a unilateral 6-OHDA-based LID model and found PSAP levels were upregulated in the denervated striatum. To further understand the molecular mechanism, we conditionally deleted PSAP in dopamine D1 receptor (D1R)-expressing neurons in mice (cPSAPD1) and characterized the striatal and non-striatal molecular and functional changes in these mice. cPSAPD1 mice displayed changes in non-striatal regions in levels of cell markers and related function, along with lipofuscin accumulation mainly composed of sphingolipids and glycerophospholipids and reduced sulfatides. By contrast, cPSAPD1 mice showed little change in levels of dopaminergic markers, striatal markers, neuropeptides, and neurotransmitters, responses to psychostimulants, and lipid metabolism in the striatum. cPSAPD1 mice lesioned with 6-OHDA are more sensitive to L-DOPA treatment and less susceptible to LID than WT mice, with reduced L-DOPA accumulation in the lesioned striatum. Furthermore, chronic L-DOPA treatment induced lipid changes in the lesioned striatum of WT but not cPSAPD1 mice. In conclusion, PSAP differenti",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770959v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.03.768667",
+        "title": "Circling behavior and dopaminergic neurodegeneration in the Tshr-hyt mouse: an advantageous model for Parkinsons disease research",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-03",
+        "is_early_access": true,
+        "authors": [
+          "Wiggins, A. R.",
+          "Abrams, C. K.",
+          "Twiggs, C.",
+          "Walters, E."
+        ],
+        "abstract": "Parkinson's disease (PD) is characterized by degeneration of nigrostriatal dopaminergic neurons (DANs), but the mechanisms underlying its etiology are unclear. The Tshrhyt hypothyroid (hyt) mutant mouse harbors a dominant-negative Pro556Leu mutation in the IV transmembrane domain of the thyrotropin receptor (TSHR) that disrupts signaling and downstream effector mechanisms. Previous studies report that Tshr homozygous Tshrhyt/hyt mutants exhibit spontaneous circling behavior and loss of tyrosine hydroxylase (TH+) .DANs in the substantia nigra (SN). In this study, we performed sib-pair mating to profile inheritance of the circling trait. Pedigree analyses show that circling segregates as an autosomal recessive trait, dependent on (+/hyt) or (hyt/hyt) zygosity, without sex bias. Directional circlers arise from allele-specific effects (c = counterclockwise; c2 = clockwise) at the same locus (c > c2), and demonstrates recessive segregation at two independent loci, consistent with the two-locus epistatic model. Circling trait displays incomplete penetrance, appearing sparsely in heterozygotes (+/hyt). Treatment of mice with L-DOPA effectively attenuated circling within 0.5hr, and demonstrated a transient impact. Immunoblotting of SN in non-circling and circling homozygotes revealed a 60% reduced TH expression alongside a 56% decrease in dopaminergic neuroprotective GPR37. Astroglial markers GFAP and IBA1 showed increases and decreases, respectively, in SN of circling mice compared to non-circlers. Endogenous expression of tau and -synuclein in circling mice reinforces the importance of these factors DAN, and DA regulation in nigrostriatal regions. These findings suggest the importance of extrathyroidal TSHR signaling in dopaminergic homeostasis. The Tshrhyt mutant mouse as a model to elucidate mechanisms of nigrostriatal neurodegeneration, therapeutic intervention, and PD-related pathology is warranted.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768667v1",
+        "reasons": [
+          "关键词『Parkinson、tau、neurodegeneration』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.05.29.728524",
+        "title": "Emergence of Task-Related Motor Cortical Dysfunction in Mice with Progressive Parkinsonism",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-03",
+        "is_early_access": true,
+        "authors": [
+          "Chehade, H. D.",
+          "Berezhnoi, D.",
+          "Somavarapu, S.",
+          "Wang, Z.",
+          "Jiang, J.",
+          "Chen, L.",
+          "Risk, B. B.",
+          "Wichmann, T.",
+          "Chu, H.-Y."
+        ],
+        "abstract": "The primary motor cortex (M1) exhibits substantial changes in Parkinsons disease (PD). However, the temporal relationship between midbrain dopamine (DA) neurodegeneration, M1 circuit dysfunction, and motor symptoms remains poorly understood. Using the MitoPark mice, we investigated the time course of M1 cellular dysfunction during progressive DA loss. MitoPark mice developed gradually impaired skilled movements at a moderate motor stage of Parkinsonism. The motor deficits were associated with reduced cellular activity, impaired neuronal coactivation, and decreased proportion of responsive M1 pyramidal neurons. Moreover, the corticospinal (CSp), but not the intratelencephalic (IT), neurons showed a selective reduction in cellular activity during reaches. At the population level, M1 pyramidal neurons included heterogeneous functional clusters in relation to skilled movements and their stability in longitudinal encoding of movement degraded substantially in MitoPark mice. Together, these results delineate the emergence of M1 circuit pathophysiology at cellular and neural population levels during progressive Parkinsonism.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.05.29.728524v3",
+        "reasons": [
+          "关键词『Parkinson、neurodegeneration』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.11.30.770342",
         "title": "Nanoscopic filtration of Alzheimer proteins in biofluids",
@@ -158,194 +303,10 @@
         "is_new": true
       },
       {
-        "doi": "10.64898/2026.11.30.770139",
-        "title": "A Cosine-Similarity Disease Score Quantifies Cell-Level Alzheimer's Disease Severity Across Independent Brain Cohorts",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-01",
-        "is_early_access": true,
-        "authors": [
-          "Anwer, D.",
-          "Montaldo, N. P.",
-          "Reich, M.",
-          "Wagner, V. P.",
-          "Wyss-Coray, T. P.",
-          "Nilsen, H. L.",
-          "Polster, A."
-        ],
-        "abstract": "Single-cell transcriptomics of Alzheimer's disease (AD) is commonly analyzed using donor-level analyses wherein every cell from a donor is equally representative of that donor's disease status. This obscures cellular heterogeneity within and between individuals and how affected each cell is by the disease. Here we introduce a cosine-similarity transcriptional disease score capturing cell-level heterogeneity in disease state that donor-level labels cannot resolve. This is achieved by comparing each cell's transcriptional profile to a pre-defined disease-positive and a disease-negative reference states, capturing cell-level heterogeneity in disease state that donor-level labels cannot resolve. We built the references entirely from the Seattle Alzheimer's Disease Brain Cell Atlas (SEA-AD; Dementia versus no dementia) and use them to score every cell of an independent atlas, derived from the well-characterized Religious Orders Study/Memory and Aging Project (ROSMAP) (427 donors, ~1.69 million cells, 52 CellTypist subtypes). This ensures that the scored donors never contribute to their own reference. Cells from donors with clinical AD dementia (cogdx 4, n = 144) score higher than cells from cognitively unimpaired donors (cogdx 1, n = 146) in all 52 subtypes, significantly in 51 of 52 (FDR < 0.05). The score also increases across the six-level clinical diagnosis scale and independently tracks with postmortem neuropathology, including histologically quantified tau tangle density, neuritic plaque burden, and Braak stage, as well as with antemortem cognitive measures, including longitudinal cognitive decline and last-visit MMSE. It is also negatively correlated with presynaptic vesicle-capture and SNARE proteins, and it reproduces the canonical AD transcriptomic signature in six orthogonal bulk-tissue assays of the same donors. Reversing the design, references built from ROSMAP discriminate SEA-AD donors with and without dementia in 50 of 52 subtypes (global AUC 0.75), rise ",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770139v1",
-        "reasons": [
-          "关键词『Alzheimer、tau』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.25.769046",
-        "title": "A Candidate Trajectory-Atypicality Marker of Concurrent Cognitive Change in Alzheimers Disease from a Spatio-Temporal Graph Attention Network",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-01",
-        "is_early_access": true,
-        "authors": [
-          "Dinarvand, A.",
-          "Moradniaei, A.",
-          "Amini, E.",
-          "Borna, K.",
-          "the Alzheimers Disease Neuroimaging Initiative,"
-        ],
-        "abstract": "Structural MRI markers of Alzheimers disease (AD) quantify tissue loss, yet patients with similar atrophy follow different clinical courses. We trained a spatio-temporal graph attention network on longitudinal morphometry of five executive-control and salience-network regions and derived an off-manifold residual that measures how atypical a participants trajectory is. In 305 participants from the Alzheimers Disease Neuroimaging Initiative (ADNI-1), each embedded by a fold-specific network that was not trained on them, the residual was higher in AD than in cognitively normal participants and participants with mild cognitive impairment (Kruskal-Wallis H = 20.8,{varepsilon} 2 = 0.068, p < 0.001) and was nominally associated with atrophy (Spearman{rho} = 0.12, p = 0.035), an association that did not survive correction across four covariates (q = 0.14). Six cognitive endpoints were tested without a pre-registered hierarchy and corrected together. In a prospective model given only baseline and month-12 imaging, the association of the residual with 24-month change in the Mini-Mental State Examination, adjusted for atrophy and baseline cognition, was nominal and did not survive this correction (partial{rho} = -0.14, p = 0.017, q = 0.10). With whole acquisition sites withheld from training it did ({rho} = -0.20, q = 0.003), but the two estimates did not differ significantly (difference -0.06, 95% CI -0.14 to 0.02). No other endpoint was associated with the residual after correction. The evidence was limited in four further respects. The 24-month change overlaps the month-12 imaging input, and neither prospective model was associated with change from month 12 to month 24 (partial{rho} = -0.05 and -0.04, p [&ge;] 0.42). The association was not significant within AD ({rho} = -0.12, p = 0.27). Adding the residual to atrophy increased the area under the receiver operating characteristic curve for AD by 0.030 to 0.041, but every 95% confidence interval for the increase included ze",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769046v1",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2025.02.07.637137",
-        "title": "Susceptibility to cognitive and noncognitive Alzheimer disease symptoms in mice depends on gene-diet interactions",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-01",
-        "is_early_access": true,
-        "authors": [
-          "Dunn, A. R.",
-          "Kaur, H.",
-          "Algoo, J.",
-          "Dai, Y.",
-          "Singh, S.",
-          "Iacovou, N.",
-          "Charland, K.",
-          "Ouellette, A. R.",
-          "Hadad, N.",
-          "Doyle, P. H.",
-          "Acosta, G. H. G.",
-          "Litkowski, E. M.",
-          "Hohman, T. J.",
-          "Menon, V.",
-          "Kaczorowski, C. C.",
-          "O'Connell, K. M. S."
-        ],
-        "abstract": "Alzheimers disease (AD) has a complex etiology arising from largely unknown interactions between genetic and environmental (GxE) factors. Even in populations with causal familial AD mutations, there is variation in disease onset and progression, suggesting that clinical symptoms are modified by genetics and environment. Identification of such modifiers is critical, as mechanisms that promote resilience to high-risk AD mutations, unhealthy diet, or aging represent promising therapeutic targets for AD; global resilience factors that protect against multiple hits are among the highest priority for discovery. Both genetic and environmental protective factors in AD have been identified; however, GxE factors are incredibly difficult to study in human populations given complex genomes, poor self-reporting, limited data from underrepresented groups, and incompletely documented exposomes. Here, we (1) validate novel GxE tools using population of mouse strains that model the polygenic nature of human AD, (2) characterize individuals with cognitive resilience to high-risk genetic and dietary perturbations, (3) define and quantitate roles for genetics, sex, age, and diet, and (4) present data for the discovery of complex interactions that are nearly impossible to elucidate from humans or inbred mice. We found that a high-fat high-sugar (HFHS) diet is not universally damaging, as some strains showed an improved AD-related cognitive outcome when fed a HFHS diet, suggesting the need for personalized recommendations for dietary interventions in AD. Cognitive resilience to AD is polygenic; however, we found a locus on Chr 10 that was modestly associated with cognitive resilience to AD in females, and this association was strengthened by HFHS diet, pointing to an unexpected interaction between specific genetic loci and unhealthy diet in AD risk and resilience. This study is the first of its kind to explore characteristics of AD resilience and GxE interactions in a genetically diverse",
-        "url": "https://www.biorxiv.org/content/10.1101/2025.02.07.637137v3",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.16.766711",
-        "title": "Pathway specific activation of striatal APJ receptor suppresses dopamine D1 receptor sensitization and L-DOPA induced dyskinesia",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Ahmed, M. R.",
-          "Zheng, C.",
-          "Ahmed, M. S.",
-          "Morton, M.",
-          "Babar, M. M.",
-          "Inayathullah, M.",
-          "Rajadas, J."
-        ],
-        "abstract": "L-DOPA-induced dyskinesia (LID) remains a major debilitating complication in the long-term management of Parkinson's disease (PD), primarily driven by the hypersensitization of dopamine D1 receptors (D1R) on striatal direct-pathway medium spiny neurons (MSNs). In this study, we comprehensively investigated the therapeutic efficacy, translational feasibility, cellular mechanisms, and circuit-level logic of apelin peptide administration targeting the APJ receptor (APJR) in hemiparkinsonian mouse models. Utilizing adeno-associated virus (AAV) gene delivery, non-invasive liposomal intranasal delivery, and Cre-dependent cell-type-specific viral manipulations, we evaluated behavioral sensitization, abnormal involuntary movements (AIMs), and intracellular signaling dynamics. Striatal AAV-mediated expression of apelin-36 attenuated L-DOPA-induced rotational sensitization in hemiparkinsonian mice. From a translational standpoint, non-invasive intranasal delivery of liposomal apelin-13 markedly reduced AIMs while completely preventing progressive rotational sensitization over chronic L-DOPA treatment regimens. Mechanistically, apelin peptide treatment attenuated the persistent nuclear accumulation of the dyskinesia transcription factor marker {Delta}FosB in lesioned striatal tissue and normalized arrestin-3 isoform expression. Although the ERK1/2 and p38 mitogen-activated protein kinase (MAPK) pathways were hyperactivated in the lesioned striatum with no difference between control and apelin-treated animals, we observed significantly reduced downstream phospho-mTOR levels following apelin-13 treatment. Cre-dependent expression of apelin-36 in Drd1a-expressing, but not Adora2a-expressing, neurons reduced L-DOPA-induced rotational sensitization. Together, these findings demonstrate that targeting the striatal APJR axis on direct-pathway neurons provides a potent, non-dopaminergic therapeutic strategy to counteract D1R hypersensitization and alleviate LID in PD.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766711v2",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.25.768865",
-        "title": "Associations between Fractional Anisotropy in White Matter Bundles and AT(N) Plasma Biomarkers in Individuals with Cognitive Complaints without dementia",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Riquelme, P. F.",
-          "Mery, I.",
-          "Aguilera, S.",
-          "Henriquez, F.",
-          "Medel, V.",
-          "Ferreira, P. C. L.",
-          "Bellaver, B.",
-          "Karikari, T. K.",
-          "Orellana, P.",
-          "Ramos, T.",
-          "Pascoal, T. A.",
-          "Thumala, D.",
-          "Okuma, C.",
-          "Lillo, P.",
-          "Cardenas, J. C.",
-          "Gonzalez-Billault, C.",
-          "Court, F. A.",
-          "Duran-Aniotz, C.",
-          "Guevara, P.",
-          "Slachevsky, A."
-        ],
-        "abstract": "Age-related cognitive decline is preceded by subtle neurochemical and structural brain alterations that remain insufficiently characterized, particularly in individuals with cognitive complaints but without dementia and in populations from the Global South. AT(N) plasma biomarkers reflecting amyloid pathology, tau phosphorylation, astroglial reactivity, and axonal injury have emerged as accessible indicators of early neurodegenerative processes; yet their relationship with white matter microstructural integrity and the extent to which this relationship is confounded by co-occurring cerebrovascular pathology remain unclear. We investigated associations between AT(N) plasma biomarkers, including the A{beta}42/A{beta}40 ratio, phosphorylated tau-217 (p-tau217), glial fibrillary acidic protein (GFAP), and neurofilament light chain (NfL), and white matter fractional anisotropy (FA) derived from diffusion MRI in 135 community-dwelling Chilean older adults with cognitive complaints (GERO cohort). Whole-brain correlational tractography was performed controlling for age and education, and a secondary analysis (n = 124) additionally adjusted for intracranial volume-normalized white matter hyperintensity (WMH) burden after excluding individuals with Fazekas scores >2. Implicated tracts were anatomically labeled using the HCP-1065 atlas. In the primary analysis, higher GFAP and p-tau217 were inversely associated with FA across periventricular tracts, including the corpus callosum tapetum, fornix, optic radiations, and posterior thalamic radiations; NfL showed a similar but predominantly callosal pattern; and direct associations were detected in limbic bundles such as the cingulum and fornix. After WMH adjustment, GFAP and NfL associations were preserved and spatially amplified into projection and association tracts, whereas p-tau217 associations did not survive adjustment, and an inverse A{beta}42-FA association in the fornix persisted. These findings suggest that plasma GFAP a",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.768865v1",
-        "reasons": [
-          "关键词『tau、amyloid』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.24.768721",
-        "title": "Ketones uncouple Alzheimers disease pathology and cognition from metabolic health in two mouse models",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Sonsalla, M. M.",
-          "Babygirija, R.",
-          "Gupta, S.",
-          "Trebil, A.",
-          "Virnig, B.",
-          "Buckley, N.",
-          "Knopf, B. A.",
-          "Cole, M.",
-          "Johnson, M.",
-          "Grunow, I.",
-          "Xiao, F.",
-          "Liu, Y.",
-          "Vertein, D.",
-          "Rigby, M. J.",
-          "Yeh, C.-Y.",
-          "Chaudhari, S. N.",
-          "Harris, D. A.",
-          "Puglielli, L.",
-          "Lamming, D. W."
-        ],
-        "abstract": "Ketogenic diet (KD), an extremely low carbohydrate diet that induces ketone production, has shown some promise as a treatment for Alzheimers disease (AD) in both human studies and mouse models. Here, we examined the effects of a cyclic KD (cKD) on metabolic health in the APP/PS1 and 3xTg mouse models of AD. While improvements in metabolic health are coupled with reduced AD pathology and improved cognition in many other AD interventions, we find that cKD improves AD pathology and cognition in a sex- and strain-specific manner despite somewhat negative consequences for metabolic health. Boosting ketone production with the dietary supplement 1,3-butanediol similarly impaired metabolic health while improving cognition. Finally, we found that ketone-induced benefits to cognition and AD pathology may be partly construed by alterations to mTOR signaling and autophagy. In summary, while the specific benefits of increased ketones vary between mouse models, sexes, and the specific diet or supplement used, increased ketones can slow or prevent AD pathology and preserve cognition without necessarily improving metabolic health. This work has important implications for ketone-based therapies, as the individual response to KD may vary, and ketone supplements may not fully recapitulate the benefits of KD on AD development and progression.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768721v1",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.24.768162",
-        "title": "Movement during path integration discriminates age in a virtual-reality navigation task",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Kim, A.",
-          "Kaur, G.",
-          "Mombeini, A. G.",
-          "Lester, A. W.",
-          "Madhav, M. S."
-        ],
-        "abstract": "Healthy ageing brings about changes in our cognitive capabilities and how we interact with our environment. These changes are particularly evident in the way we approach complex tasks of daily living such as navigation. To understand how ageing affects different cognitive processes underlying navigation, we built a virtual reality task where 54 participants (ages 18-84) navigated a maze-like environment. They were then asked to point to their start locations and the locations of hidden distal landmarks. We computed error metrics based on the accuracy of their responses, and also tracked the continuous position and orientation of their head, hand and virtual body. Metrics indicative of path integration, i.e. keeping track of position by summing up motion signals, were affected by age. In particular, the angular error of pointing back to the start location shows a 1.06% increase per year of age. Older adults were not only less accurate at path integration but also, less consistent from trial to trial, which is what would be expected if ageing makes self-motion signals noisier. Critically, we found that classification of age group based on continuous movement kinematics was more accurate than classification based on pointing error metrics. A support vector machine (SVM) trained on 20 movement features discriminated age group with 80.7% balanced accuracy, which decreased to 73.4% when error metrics were added. Combining the SVM with a MiniRocket multivariate model trained on raw movement data further increased accuracy to 82.0%. Our results indicate that it is not how accurate you were, but rather how you move while you path integrate that is more discriminative of healthy ageing. It remains to be seen if continuous movement kinematics can also be used as a correlate of cognitive changes underlying neurodegenerative disorders like Alzheimers disease.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768162v1",
-        "reasons": [
-          "关键词『Alzheimer』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
         "doi": "10.64898/2026.11.29.770082",
         "title": "Exploring neutrophil extracellular vesicles and astrocyte morphology in the CVN Mouse Model",
         "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
+        "published_online": "2026-12-02",
         "is_early_access": true,
         "authors": [
           "Weng, E.",
@@ -353,140 +314,9 @@
           "Coulibaly, A. P."
         ],
         "abstract": "Neuroinflammation is an important contributor to Alzheimers Disease (AD) pathology. Although previous studies showed neutrophil recruitment to the AD brain to be critical to disease progression, their interaction with astrocytes in AD is still unclear. In this project, we used the APPSwDI-Nos2-/- (CVN) mouse model of amyloidosis to characterize the interaction and potential effect of neutrophils infiltration on astrocytes in disease progression. Brain characterization of the CVN mouse showed abundant presence of neutrophil particles reminiscent of neutrophil-derived extracellular vesicles (nEVs). nEVs are bioactive vesicles that carry proteins and genetic material, influencing immune and inflammatory responses. Our results show an increased number of nEVs and association with amyloid beta (A{beta}) plaques in the AD brain overtime. Previous studies showed nEVs modulate immune activity. Therefore, we hypothesized that nEVs will be associated with reactive astrocyte morphology and increase astrocyte internalization of A{beta} with disease progression. Our data showed more nEVs in the CVN brain at 20 months of age when compared to 3 months of age. There was an increase in the number of astrocytes with internalized A{beta}, and A{beta}+nEVs at 20 months of age. Morphological analysis of astrocytes indicates that astrocytes from 20-month CVN possess more complex branching than astrocytes in 3 months CVN mice. Interestingly, at 20 months of age, astrocytes with nEVs+A{beta} have a greater radius than those from 3-months CVN mice. An increase was observed as in astrocytes with nEVs+A{beta} over time. In addition, astrocytes with internalized A{beta} and/or nEVs show an increase in vimentin expression, suggesting increased reactivity. The results of this study revealed a potential association between nEVs and astrocyte morphology and its internalization of A{beta} during AD progression.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770082v1",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770082v2",
         "reasons": [
           "关键词『Alzheimer、amyloid』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.28.769862",
-        "title": "Neuronal Dysfunction and Isotretinoin-Mediated Modulation in Patient-Derived iPSC Models of Smith Magenis Syndrome: Parallels with Sustained Clinical Improvement in a Patient",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Rosh, I.",
-          "Hussein, Y.",
-          "Shemen, A.",
-          "Nayak, R.",
-          "Tripathi, U.",
-          "Sadis, H.",
-          "Garin-Shkolnik, T.",
-          "Schlesinger, I.",
-          "Stern, S."
-        ],
-        "abstract": "Smith-Magenis syndrome (SMS) is a rare neurodevelopmental disorder characterized by intellectual disability, behavioral abnormalities, autistic-like features, sleep disturbances, and distinctive physical characteristics. SMS is primarily caused by a heterozygous deletion of chromosome 17p11.2 encompassing the Retinoic Acid Induced 1 (RAI1) gene or by pathogenic variants within RAI1. Although RAI1 haploinsufficiency is considered the principal molecular cause of SMS, the mechanisms underlying neuronal dysfunction and clinical variability are not fully understood, and the development of targeted therapeutic strategies remains an unmet clinical need. Given the involvement of RAI1 in transcriptional regulation and its reported association with retinoid signaling, we investigated the potential of isotretinoin (13-cis-retinoic acid), a vitamin A derivative, to modulate disease-associated neuronal phenotypes. Human induced pluripotent stem cells (hiPSCs) derived from two individuals with SMS and mutation-negative familial controls were differentiated into midbrain dopaminergic (DA) and hippocampal dentate gyrus (DG) neurons. Neuronal function was evaluated using whole-cell patch-clamp electrophysiology at different maturation stages, while transcriptional responses to 1 uM isotretinoin were characterized using bulk RNA sequencing. Whole-cell patch-clamp recordings revealed distinct patient-specific electrophysiological abnormalities, with neuronal excitability and excitatory synaptic activity deviating from control levels. Isotretinoin treatment partially attenuated these abnormalities, shifting selected electrophysiological parameters toward control values by increasing evoked firing in hypoexcitable neurons and reducing hyperexcitability in patient-derived DA neurons. However, treatment responses varied across patients, neuronal populations, and maturation stages, with limited improvement observed in hyperexcitable hippocampal neurons. Transcriptomic analysis revealed ex",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769862v2",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.25.769127",
-        "title": "Deep mutational scanning reveals a shared glycine packing constraint underlying amyloid fibril formation",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Hashimoto, S.",
-          "Watanabe, Y.",
-          "Niide, T.",
-          "Nonaka, T.",
-          "Katoh, K.",
-          "Okunomiya, T.",
-          "Harada, N.",
-          "Imamura, K.",
-          "Kondo, T.",
-          "Tsukita, K.",
-          "Saito, R.",
-          "Kirita, Y.",
-          "Okada, M.",
-          "Taguchi, K.",
-          "Hasegawa, M.",
-          "Inoue, H.",
-          "Matoba, S.",
-          "Hoshino, A."
-        ],
-        "abstract": "Amyloid fibrils formed from unrelated proteins adopt diverse folds, yet all consist of identical subunits stacked in register along the fibril axis. Whether this universal architecture imposes common constraints on amino-acid identity has remained unknown. Here, we identify a sequence-independent packing constraint imposed by fibril architecture and use it to predict substitutions that block assembly. Using aggregation-coupled deep mutational scanning, we measured the effects of every amino-acid substitution in -synuclein on aggregation and abundance. Suppressors clustered at two fibril-core glycines, Gly68 and Gly73, where all substitutions reduced aggregation; G68E and G73C were the strongest human-accessible variants. Structural modeling showed that these residues occupy axial positions where the stacked cross-{beta} lattice cannot accommodate a C{beta} atom, with the blocking atom lying in the adjacent layer. G68E restores the ancestral residue present in many mammals. It suppressed aggregation across pathogenic backgrounds, preserved cellular abundance and neuronal localization, and reduced seeded pathology in mouse brain. The constraint is widespread: among 687 fibril folds, 51 of 53 amyloid systems contain at least one buried glycine that cannot accommodate a C{beta} atom, usually because of backbone occlusion from the adjacent layer. Applied to amyloid-{beta}, this criterion identified Gly29, and G29E suppressed aggregation in cells. Thus, the architecture that enables amyloid assembly also defines intrinsic vulnerabilities, providing a general principle for identifying candidate protective variants and therapeutic targets upstream of pathology.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769127v1",
-        "reasons": [
-          "关键词『amyloid』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.19.767925",
-        "title": "Sex- and Cell Type-Specific Mitochondrial Drug Responses in Patient-Derived Models of Sporadic Alzheimers Disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Chen, D.",
-          "Benson, M.",
-          "Csikos, V.",
-          "Tetlow, A.",
-          "Bhavaraju, V.",
-          "Smith, K.",
-          "Wilkins, H. M."
-        ],
-        "abstract": "Alzheimers disease (AD) is associated with mitochondrial dysfunction, yet therapeutic discovery has often overlooked cell-type-specific vulnerabilities and biological sex. We performed a high-throughput screen of a mitochondrial-targeted library in induced pluripotent stem cell (iPSC)-derived neurons and astrocytes from AD and age/sex-matched non-demented (ND) donors. Oxygen consumption rate (OCR) was used as the primary functional readout, with screening performed separately in male and female cells. Male and female AD neurons exhibited impaired mitochondrial respiration across complexes I-IV, whereas astrocytes displayed divergent phenotypes characterized by reduced respiration in males and increased respiration in females. Drug screening results varied by cell type and sex. P38 MAPKI restored mitochondrial respiration in both male and female AD neurons and was associated with reduced mitochondrial oxidative stress and normalization of mitochondrial mass in male neurons. P38 MAPKI additionally reduced secreted A{beta}42 and phospho-tau (Thr217). In astrocytes, anthocyanidin selectively restored respiration in female AD cells without substantial changes in mitochondrial mass, membrane potential, or oxidative stress, whereas PPAR agonist selectively rescued mitochondrial mass in male AD astrocytes and was associated with increased antioxidant signaling. Proteomic profiling demonstrated distinct molecular states across neurons and astrocytes and revealed that functional mitochondrial rescue did not necessarily require normalization of mitochondrial pathway signatures. These findings demonstrate that mitochondrial dysfunction and therapeutic response in AD are shaped by both cell type and biological sex. Incorporating these variables into drug discovery may enable more precise identification of therapeutic strategies tailored to distinct cellular states in AD.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767925v1",
-        "reasons": [
-          "关键词『Alzheimer、tau』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.04.764247",
-        "title": "Dopamine synthesis capacity and tau pathology differentially modulate rest-to-task functional network dynamics",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Morin, T. M.",
-          "Chen, H.-Y.",
-          "Aghasoltan, S.",
-          "Hsu, M. M.",
-          "Jagust, W. J.",
-          "Berry, A. S."
-        ],
-        "abstract": "Optimal cognition relies on large-scale functional brain networks which balance segregation at rest with selective integration during task performance. In aging, these network dynamics are altered. We examined two prominent features of brain aging: dysregulated dopamine function and Alzheimer's disease (AD)-related pathology to examine impacts on brain network dynamics. Young adults and cognitively unimpaired older adults completed resting-state and task-based fMRI and PET imaging of dopamine synthesis capacity ([18F]fluoro-m-L-tyrosine). Older adults were classified as {beta}-amyloid negative/positive using [11C]Pittsburgh Compound-B PET(PiB- or PiB+) and underwent tau-PET scanning ([18F]flortaucipir). Greater rest-to-task network stability and task-related network segregation were associated with better subsequent memory. Compared to young adults, PiB+ older adults showed reduced network stability and both PiB+ and PiB- older adults showed reduced segregation during rest. Higher ventral striatal dopamine synthesis capacity was associated with greater stability within associative networks in young adults, but this relationship was attenuated in older adults and absent in PiB+ participants. In PiB+ older adults, higher tau burden was associated with a task-induced collapse of network segregation across large-scale networks. These findings reveal dissociable influences of dopamine and tau on rest-to-task network organization, highlighting the value of integrating neuromodulatory and pathological markers in aging research.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764247v2",
-        "reasons": [
-          "关键词『Alzheimer、tau、amyloid』(命中abstract/title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2025.12.25.696456",
-        "title": "Kv1.3 inhibition alleviates neuropathology via neuroinflammatory and resilience pathways in a mouse model of Alzheimer's disease pathology",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-11-30",
-        "is_early_access": true,
-        "authors": [
-          "Kumari, R.",
-          "bowen, C.",
-          "Srivastava, U.",
-          "Brandelli, A.",
-          "Kumar, P.",
-          "kour, D.",
-          "Malepati, S.",
-          "jang, w. E.",
-          "Campbell, B.",
-          "Bromwich, M.",
-          "zeng, H.",
-          "Sampson, M. M.",
-          "Sing, A.",
-          "Sloan, S. A.",
-          "Wulff, H.",
-          "Rangaraju, S."
-        ],
-        "abstract": "Inhibition of voltage-gated potassium channel Kv1.3 is a therapeutic strategy to curb microglia-mediated neuroinflammation in neurodegeneration, although the cellular and signaling mechanisms of disease-modification by Kv1.3 blockers are unclear. In this study, we delineate protective mechanisms of Kv1.3 blockade in a mouse model of Alzheimers disease (AD) pathology using comprehensive transcriptomics and proteomics profiling of brain, corresponding with neuropathological effects of two translationally relevant Kv1.3 blockers, namely small molecule PAP-1 and peptide ShK-223. Following 3 months of treatment, both molecules reduced Ab plaque burden. Single nuclear RNA seq (snRNA seq) of brain nuclei showed that PAP-1 disproportionately impacted oligodendrocytes and microglia and increased crosstalk between neurons and astrocytes with endothelial cells. In contrast, ShK-223 had pronounced effects on glutamatergic neurons and astrocytes. Both blockers increased expression of myelination genes in oligodendrocytes and synaptic genes in neurons. Neuroprotective effects of PAP-1 were further confirmed by bulk brain transcriptomics and proteomics whereby PAP-1 increased levels of synaptic, cognitive resilience and mitochondrial proteins, while decreasing glial and immune pathways including STAT1/3 phosphorylation. Using proximity labeling and co-immunoprecipitation, we found that Kv1.3 interacts with STAT1/3 in microglia. Using microglial cell lines and primary microglia, we discovered a preferential functional coupling between Kv1.3 and type 2 but not type 1 IFN signaling. Brain-level disease modification by Kv1.3 blockade was reflected in the cerebrospinal fluid (CSF) via reduced levels of neurofilament-light (NEFL) and resilience protein RPH3A, both of which are increased in human AD CSF. Together, this study demonstrates functional links between Kv1.3 channels and type 2 IFN signaling and reveals distinct cellular effects of Kv1.3 blockers in AD pathology that correspond",
-        "url": "https://www.biorxiv.org/content/10.64898/2025.12.25.696456v2",
-        "reasons": [
-          "关键词『Alzheimer、neurodegeneration』(命中title/abstract)"
         ],
         "is_new": true
       }
