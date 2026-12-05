@@ -1,10 +1,38 @@
 {
-  "date": "2026-12-04",
-  "total": 13,
+  "date": "2026-12-05",
+  "total": 8,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.04.06.716748",
+        "title": "Integration of iPSC-derived microglia into human midbrain organoids to model microglial biology and neuroinflammatory signaling",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-04",
+        "is_early_access": true,
+        "authors": [
+          "MacDougall, E. J.",
+          "Deyab, G.",
+          "Ormancey, A.",
+          "Li, J.",
+          "Goldsmith, T. M.",
+          "Baeza Trallero, M.",
+          "Lepine, P.",
+          "Thomas, R. A.",
+          "Finkel, N.",
+          "Sirois, J.",
+          "Berryer, M. H.",
+          "Durcan, T.",
+          "Fon, E. A."
+        ],
+        "abstract": "Microglia are the resident immune cells of the central nervous system and play key roles in the healthy brain during development and adulthood, as well as during neurodegenerative diseases - including Parkinson's disease (PD). Yet the role of microglia in PD pathogenesis has not been fully elucidated. Limitations of 2D cell culture and animal models in simulating human microglia in the brain parenchyma have contributed to this knowledge gap. Human midbrain organoids (hMOs) provide a promising model that can recapitulate elements of PD pathology but lack microglial cells. Here we adapt protocols for the differentiation of hMOs and human induced pluripotent stem cell (iPSC)-derived microglia (iMG) to generate iMG-hMO assembloids. Within assembloids, integrated iMG (intMG) express canonical microglia markers and induce the release of cytokines and chemokines. Profiling by single-cell RNA sequencing reveals that intMG adopt an altered transcriptional state compared to 2D iMG. The integration of microglia also drives altered transcriptional signatures in dopaminergic neurons and astrocytes, and increased predicted signaling through inflammatory and trophic pathways within assembloids. Overall, iMG-hMO assembloids have the potential to more faithfully model the role of microglia and neuroinflammation in PD pathogenesis.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.06.716748v2",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.02.770918",
         "title": "Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease",
@@ -151,172 +179,35 @@
         "is_new": true
       },
       {
-        "doi": "10.64898/2026.11.30.770342",
-        "title": "Nanoscopic filtration of Alzheimer proteins in biofluids",
+        "doi": "10.64898/2026.04.30.722000",
+        "title": "Sex-specific retina-brain signatures link ERα/ERβ imbalance with gliosis in Alzheimer's disease",
         "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-02",
+        "published_online": "2026-12-03",
         "is_early_access": true,
         "authors": [
-          "Mantonico, M. V.",
-          "Nirmalraj, P.",
-          "Pinotsi, D."
+          "Shahin, S.",
+          "Vit, J.-P.",
+          "Rentsendorj, A.",
+          "Fuchs, D.-T.",
+          "Swerdlow, N.",
+          "Gaire, B. P.",
+          "Robinson, E.",
+          "Kissel, A.",
+          "Hagerman, L.",
+          "Williams, A.",
+          "Ljubimov, A. V.",
+          "Hawes, D.",
+          "Schneider, L. S.",
+          "Mirzaei, M.",
+          "Lahiri, S.",
+          "Black, K. L.",
+          "Koronyo, Y.",
+          "Koronyo-Hamaoui, M."
         ],
-        "abstract": "To be able to isolate and characterize amyloid {beta} (A{beta}) and tau protein aggregates according to their size and shape in human samples is central to clarify their role in neurodegenerative processes. This paper demonstrates a filtration method using a microdialyzer to isolate soluble from insoluble A{beta}-40, A{beta}-42 and tau protein aggregates directly in cerebrospinal fluid (CSF) of patients diagnosed with vascular dementia and Alzheimers disease. The filtered protein aggregates were characterized at the ensemble-level using absorbance spectroscopy, at a single particle level using stochastic optical reconstruction microscopy (STORM) and at the nanoscale using atomic force microscopy. The molecular heterogeneity of the disease-associated species was quantified using a combined colocalization analysis of the reconstructed STORM maps. Based on the nanoscopic differences in particle sizes, we evidenced that the microdialyzer effectively filters the lower molecular weight components (monomers, annular oligomers) into chamber 1 and the larger counterparts (protofibrils, mature fibrils) into chamber 2. Interestingly, we detected an often elusive class of toxic biomarkers, nanometer sized annular-shaped amyloid oligomers in chamber 1 when CSF from AD patient were subjected to the filtration process. Our findings confirm that it is now possible to (i) enrich amyloids within a specific size profile in human CSF medium, (ii) reduce background noise from abundant, non-pathogenic larger particles and (iii), improve sensitivity of analytical throughput. By enabling the controlled enrichment of specific fluid biomarkers together with multiscale imaging, this scalable approach has the potential to improve disease stratification and facilitate the identification of new therapeutic targets related to Alzheimers disease pathology.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770342v1",
+        "abstract": "Sex-specific pathology is recognized in Alzheimer's disease (AD), but whether retina and brain share sex-dependent disease biology is unknown. We integrated clinicopathological, histopathological, and proteomic analyses of paired retinas and brains from individuals with normal cognition, mild cognitive impairment, and AD dementia, and examined estrogen receptor (ER){beta}-knockout mice. Amyloid-{beta} and tau burdens were largely similar between sexes, yet tissue responses diverged. Females with AD dementia exhibited heightened gliosis and tissue atrophy, a neuroinflammatory--neurodegenerative profile. Males showed predominant vasculopathy, with greater retinal vascular amyloid-{beta}40 and tight-junction disruption. Proteomics implicated dysregulated estrogen-receptor signaling across the retina-brain axis. In females, inflammation-related ER remodeling and reduced astrocytic nuclear ER{beta} tracked gliosis, neuropathologic stage, and cognition more tightly than in males. Female ER{beta}-deficient mice recapitulated retinal and cerebral amyloidosis and gliosis. These findings identify ER/ER{beta} imbalance as a candidate correlate of female-biased vulnerability and highlight the retina as a window onto sex-specific AD biology.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.30.722000v2",
         "reasons": [
           "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.01.770518",
-        "title": "Medial entorhinal-hippocampal pTau accumulation preferentially disrupts the temporoammonic pathway, reported by altered thetagamma oscillations and impaired path integration",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-02",
-        "is_early_access": true,
-        "authors": [
-          "Clarke-Williams, C. J.",
-          "Kerekes, P.",
-          "Krstulovic, M.",
-          "Ho, H.",
-          "Ppasia, G.",
-          "Maglio-Cauhy, P.",
-          "Duff, K. E.",
-          "Bauza, M.",
-          "Krupic, J."
-        ],
-        "abstract": "Hyperphosphorylated tau (pTau) accumulates in the entorhinal-hippocampal formation before neurofibrillary tangles form, one of the earliest pathological events in Alzheimer's disease and frontotemporal dementia. Path integration deficits, reflecting dysfunction of the medial entorhinal cortex (mEC) and hippocampus, are among the earliest cognitive impairments. Whether and how early pTau disrupts circuit function to cause these deficits is unknown. Using Neuropixels 2.0 recordings from mEC and Hpc in navigating humanized-tau mice, we show that the direct mEC-to-CA1 (temporoammonic) pathway is preferentially impaired relative to the trisynaptic pathway. This manifested as faster theta cycles during mid-gamma activity, weakened theta-mid-gamma coupling and non-linear divergence in network flexibility; which scaled with spatial navigation impairment. Single-unit changes, most prominent in putative CA1 interneurons, converged on the same pathway. Consistently, as a population, CA1-projecting mEC neurons accumulated more pTau than DG/CA3-projecting neurons. Thus, pre-tangle pTau disrupts entorhinal-hippocampal function in a pathway-specific manner, providing an early circuit and behavioural signature of tauopathy.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770518v1",
-        "reasons": [
-          "关键词『Alzheimer、tau』(命中abstract/title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.01.770602",
-        "title": "Glial chromatin alterations during traumatic brain injury contribute to neurodegeneration",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-02",
-        "is_early_access": true,
-        "authors": [
-          "Jin, Z.",
-          "Shcherbakova, O.",
-          "Byrns, C. N.",
-          "Perlegos, A. E.",
-          "Bonini, N. M."
-        ],
-        "abstract": "Traumatic brain injury (TBI) accelerates neurodegeneration and brain aging. How early injury contributes to detrimental consequences on the brain is under much investigation. Using a Drosophila model, we report a mechanism in glia mediated by the JAK/STAT pathway that plays a dual role in the acute response to the injury and in the chronic outcome of brain degeneration. Upon TBI, glial JAK/STAT pathway acutely triggers multiple protective cellular responses and enhances animal lifespan post injury in the short-term by activating transcriptional targets. On the other hand, this pathway leads to reduced HP1a in glia, suggesting a loss of heterochromatin. Loss of glial HP1a promotes activation of transposable elements (TEs), as well as heterochromatin-embedded genes. Upregulation of TEs in glia reduces lifespan, activates immune pathways and causes brain degeneration. Treatment with a reverse transcriptase inhibitor (RTI) partially rescues lifespan after TBI. Overall, these results underscore the role of glia as a double-edged sword in brain aging and injury: to acutely mount a protective response to injury, but to chronically promote pathways that lead to brain degeneration.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770602v1",
-        "reasons": [
-          "关键词『neurodegeneration』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.01.770603",
-        "title": "C/EBPγ-Associated Iron-Stress Dysregulation Links TDP-43 Pathology to Motor Neuron Vulnerability Providing Potential New Insights into Amyotrophic Lateral Sclerosis Pathogenesis",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-02",
-        "is_early_access": true,
-        "authors": [
-          "Jiang, R.",
-          "Wang, Q.",
-          "Li, Q.",
-          "Jiang, D.",
-          "Zhang, J.",
-          "Hou, T.",
-          "Chen, L.",
-          "Tsitkanou, S.",
-          "Ren, K.",
-          "Jia, L.",
-          "Zhang, Y.-J.",
-          "Wei, W.",
-          "Rutkove, S. B.",
-          "Tian, F."
-        ],
-        "abstract": "Amyotrophic lateral sclerosis (ALS) is characterized by selective motor neuron degeneration and cytoplasmic accumulation of TDP-43, yet the cellular stresses contributing to these pathological features remain unclear. Here we identify a link between iron-associated stress and TDP-43 pathology in vulnerable motor neurons. Analysis of human ALS/frontotemporal dementia (FTD) single-nucleus transcriptomic data, combined with single-cell foundation-model approaches, revealed distinct redox and lipid metabolic programmes associated with corticospinal motor neuron vulnerability and identified C/EBP{gamma} as a candidate regulator. In the rNLS8 mouse model of TDP-43 proteinopathy, vulnerable corticospinal motor neurons exhibited reduced expression of the lipid hydroperoxide-detoxifying enzyme GPX4 relative to neighbouring cell populations following doxycycline withdrawal. Pharmacological perturbation of cellular antioxidant defences induced cytoplasmic TDP-43 mislocalization and nuclear-envelope abnormalities in cultured cells, both of which were attenuated by ferrostatin-1. Furthermore, antisense oligonucleotide-mediated suppression of C/EBP{gamma} reduced stress-associated TDP-43 mislocalization in cultured cells and human induced pluripotent stem cell-derived motor neurons. Together, these findings identify lipid peroxidation-associated stress as a potential contributor to TDP-43 pathology and implicate C/EBP{gamma} in modulating neuronal responses to oxidative damage, providing insight into the molecular basis of selective motor neuron vulnerability in ALS.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770603v1",
-        "reasons": [
-          "关键词『amyotrophic lateral sclerosis』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.01.770658",
-        "title": "APOE4 drives stage-specific brain lipid dyshomeostasis in Alzheimer's disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-02",
-        "is_early_access": true,
-        "authors": [
-          "Liu, C.-C.",
-          "Ning, Z.",
-          "Lam, J. Y. L.",
-          "Wang, S.",
-          "Liu, X.",
-          "Tse, K. L.",
-          "Wang, J.",
-          "Zhang, W.",
-          "Wang, Z.",
-          "Shrestha, H. K.",
-          "Li, Z.",
-          "Martens, Y. A.",
-          "Wang, N.",
-          "Chen, Y.",
-          "Ricq, E. L.",
-          "Huang, P.",
-          "DeTure, M.",
-          "Kanekiyo, T.",
-          "Petersen, R. C.",
-          "Murray, M. E.",
-          "Dickson, D. W.",
-          "Peng, J.",
-          "Han, X.",
-          "Ming, C.",
-          "Bu, G."
-        ],
-        "abstract": "The apolipoprotein E {epsilon}4 (APOE4) allele is the strongest genetic risk factor for Alzheimer's disease (AD), yet how it disrupts brain lipid homeostasis remains unclear. Here, by integrating deep lipidomics with proteomic and single-nucleus transcriptomic profiling of postmortem brains from a neuropathologically balanced human cohort, we uncovered distinct, stage-dependent lipid perturbations associated with APOE4. Prior to AD onset, APOE4 carriers exhibit a selective depletion of cerebral docosahexaenoic acid (DHA) linked to potassium channel dysfunction, despite elevated plasma levels, indicating an early impairment in periphery-to-brain lipid transport. In pathological AD, APOE4 promotes the cerebral accumulation of immature, less-unsaturated cardiolipin, a critical inner mitochondrial membrane lipid whose remodeling defects are linked to respiratory supercomplex destabilization and neuroinflammation. Integrated proteomics and mediation analyses further implicate the translocator protein (TSPO) as a key effector connecting impaired cardiolipin deacylation to accelerated tau phosphorylation and microglial dysfunction. Functionally, administering recombinant apoE3 lipid discs reduces cerebral lipid accumulation by promoting lipid efflux and attenuates amyloid pathology by driving microglia toward a protective, GPNMB-expressing phagocytic state. Together, these findings map a stage-specific breakdown of brain lipid homeostasis driven by APOE4 and demonstrate that restoring lipid homeostasis represents a viable therapeutic strategy for AD.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770658v1",
-        "reasons": [
-          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.01.770676",
-        "title": "Cell-intrinsic and extrinsic factors influence the axonal development program of postnatal dopamine neurons",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-02",
-        "is_early_access": true,
-        "authors": [
-          "Denis, R.",
-          "Tchung, A.",
-          "Pacelli, C.",
-          "Even, A.",
-          "Bourque, M.-J.",
-          "Trudeau, L.-E."
-        ],
-        "abstract": "Dopamine (DA) neurons from the substantia nigra pars compacta (SNc) are particularly vulnerable because of multiple factors linked to their physiology and morphology. One of these factors is their complex axonal domain containing large numbers of release sites, which can place a metabolic burden on these neurons due to high energy demands. A better understanding of the fundamental mechanisms driving the exuberant axonal development of these neurons, causing higher vulnerability, could help identify novel neuroprotective strategies for Parkinson's disease (PD). In the present study, we used an in vitro model of primary mouse postnatal DA neurons to examine cell-intrinsic and cell-extrinsic factors that regulate axonal and dendritic development. We compared SNc DA neurons to ventral tegmental area (VTA) DA neurons, a population of neurons known to be generally more resilient and endowed with a less complex axon. We find that the rate of axonal growth is elevated in SNc compared to VTA neurons during the first few days in vitro (DIV), associated with the establishment of a larger number of axonal growth cones. Activity-dependent mechanisms are at play, as inhibiting pacemaker firing reduced the axonal development of both SNc and VTA DA neurons. Contact-dependent and secreted signals provided by glial cells were also found to act as key regulators of axonal complexity at this early postnatal stage. Taken together, these results suggest that SNc and VTA DA neurons partially share a common developmental program driving axonal complexity, with cell-extrinsic factors acting as key regulators.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770676v1",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.29.770082",
-        "title": "Exploring neutrophil extracellular vesicles and astrocyte morphology in the CVN Mouse Model",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-02",
-        "is_early_access": true,
-        "authors": [
-          "Weng, E.",
-          "Woods, C.",
-          "Coulibaly, A. P."
-        ],
-        "abstract": "Neuroinflammation is an important contributor to Alzheimers Disease (AD) pathology. Although previous studies showed neutrophil recruitment to the AD brain to be critical to disease progression, their interaction with astrocytes in AD is still unclear. In this project, we used the APPSwDI-Nos2-/- (CVN) mouse model of amyloidosis to characterize the interaction and potential effect of neutrophils infiltration on astrocytes in disease progression. Brain characterization of the CVN mouse showed abundant presence of neutrophil particles reminiscent of neutrophil-derived extracellular vesicles (nEVs). nEVs are bioactive vesicles that carry proteins and genetic material, influencing immune and inflammatory responses. Our results show an increased number of nEVs and association with amyloid beta (A{beta}) plaques in the AD brain overtime. Previous studies showed nEVs modulate immune activity. Therefore, we hypothesized that nEVs will be associated with reactive astrocyte morphology and increase astrocyte internalization of A{beta} with disease progression. Our data showed more nEVs in the CVN brain at 20 months of age when compared to 3 months of age. There was an increase in the number of astrocytes with internalized A{beta}, and A{beta}+nEVs at 20 months of age. Morphological analysis of astrocytes indicates that astrocytes from 20-month CVN possess more complex branching than astrocytes in 3 months CVN mice. Interestingly, at 20 months of age, astrocytes with nEVs+A{beta} have a greater radius than those from 3-months CVN mice. An increase was observed as in astrocytes with nEVs+A{beta} over time. In addition, astrocytes with internalized A{beta} and/or nEVs show an increase in vimentin expression, suggesting increased reactivity. The results of this study revealed a potential association between nEVs and astrocyte morphology and its internalization of A{beta} during AD progression.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770082v2",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中abstract)"
         ],
         "is_new": true
       }
