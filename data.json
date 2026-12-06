@@ -1,10 +1,81 @@
 {
-  "date": "2026-12-05",
-  "total": 8,
+  "date": "2026-12-06",
+  "total": 4,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.11.30.770342",
+        "title": "Nanoscopic filtration of Alzheimer proteins in biofluids",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-05",
+        "is_early_access": true,
+        "authors": [
+          "Mantonico, M. V.",
+          "Pinotsi, D.",
+          "Nirmalraj, P."
+        ],
+        "abstract": "To be able to isolate and characterize amyloid {beta} (A{beta}) and tau protein aggregates according to their size and shape in human samples is central to clarify their role in neurodegenerative processes. This paper demonstrates a filtration method using a microdialyzer to isolate soluble from insoluble A{beta}-40, A{beta}-42 and tau protein aggregates directly in cerebrospinal fluid (CSF) of patients diagnosed with vascular dementia and Alzheimers disease. The filtered protein aggregates were characterized at the ensemble-level using absorbance spectroscopy, at a single particle level using stochastic optical reconstruction microscopy (STORM) and at the nanoscale using atomic force microscopy. The molecular heterogeneity of the disease-associated species was quantified using a combined colocalization analysis of the reconstructed STORM maps. Based on the nanoscopic differences in particle sizes, we evidenced that the microdialyzer effectively filters the lower molecular weight components (monomers, annular oligomers) into chamber 1 and the larger counterparts (protofibrils, mature fibrils) into chamber 2. Interestingly, we detected an often elusive class of toxic biomarkers, nanometer sized annular-shaped amyloid oligomers in chamber 1 when CSF from AD patient were subjected to the filtration process. Our findings confirm that it is now possible to (i) enrich amyloids within a specific size profile in human CSF medium, (ii) reduce background noise from abundant, non-pathogenic larger particles and (iii), improve sensitivity of analytical throughput. By enabling the controlled enrichment of specific fluid biomarkers together with multiscale imaging, this scalable approach has the potential to improve disease stratification and facilitate the identification of new therapeutic targets related to Alzheimers disease pathology.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770342v2",
+        "reasons": [
+          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.01.770672",
+        "title": "The AUG spanning the 5' UGGAA repeat boundary drives pentapeptide repeat protein synthesis in SCA31",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-05",
+        "is_early_access": true,
+        "authors": [
+          "Aoki, Y.",
+          "Uozumi, R.",
+          "Akamine, S.",
+          "Gotoh, S.",
+          "Miura, K.",
+          "Uozumi, M.",
+          "Kondo, S.",
+          "Miyamoto, T.",
+          "Shintaku, H.",
+          "Nagai, Y.",
+          "Ishikawa, K.",
+          "Ikeda, M.",
+          "Mori, K."
+        ],
+        "abstract": "Expansion of short DNA repeats can cause neurodegeneration through toxic RNAs and proteins. In spinocerebellar ataxia type 31 (SCA31), bidirectional transcription of a single repeat insertion at the BEAN1/TK2 locus generates BEAN1-direction UGGAA and TK2-direction UUCCA repeat RNAs. UGGAA RNA produces a pentapeptide repeat protein (PPR), but how translation initiates remains unclear. We show that efficient PPR production depends on an AUG spanning the 5? UGGAA repeat boundary, despite multiple internal AUGs. Substitution of this AUG with CCG abolished detectable PPR in cellular and cell-free assays and attenuated cytotoxicity without significantly altering repeat RNA levels. UUCCA repeat expression induced cytotoxicity without detectable repeat-derived proteins. Depletion of the RNA-binding protein hnRNPL increased both repeat RNAs and, in the BEAN1-direction model, enhanced PPR production and reduced cell viability. Re-expression of siRNA-resistant hnRNPL reversed the increases in UGGAA RNA and PPR and rescued cell viability. In postmortem SCA31 cerebella, nuclear hnRNPL immunoreactivity appeared reduced in a subset of Purkinje cells. These findings identify a key determinant of PPR translation initiation and reveal hnRNPL-dependent regulation of repeat RNA abundance.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770672v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.04.771248",
+        "title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-05",
+        "is_early_access": true,
+        "authors": [
+          "Chun, C.",
+          "Bae, Y.",
+          "Smith, J. L.",
+          "Bothwell, M.",
+          "Avnoor, D.",
+          "Ong, S.-E.",
+          "Glass, I.",
+          "Birth Defects Research Laboratory (BDRL),",
+          "Smith, A. S. T.",
+          "Mack, D. L."
+        ],
+        "abstract": "Spinal motor neuron differentiation from human induced pluripotent stem cells (iPSCs) was first demonstrated in 2008 and has since become a cornerstone of in vitro neuromuscular disease mechanistic studies. However, the developmental fidelity of iPSC-derived motor neurons (iPSC-MNs) relative to native spinal ventral horn-derived neurons remains poorly defined. This knowledge gap reflects a broader unresolved challenge: the absence of systematic, quantitative benchmarks that define how closely cells differentiated from iPSCs recapitulate their in vivo counterparts and where specific discordances lie. We address this through longitudinal single-cell RNA sequencing across 15 timepoints (day -1 to day 50), profiling 86,943 cells through their complete motor neurogenesis trajectory and benchmarking their transcriptional profiles against human embryonic and fetal spinal motor neurons spanning approximately 62 days of gestation. Post-mitotic development proceeds through temporally ordered transcriptional transitions. iPSC- MNs faithfully recapitulate embryonic motor neuron trajectories but do not reach the fetal transcriptomic stage of development after 50 days of culture post-induction. This gap is selective: cholinergic identity is reproduced with high fidelity and is the only program whose profile resembles fetal motor neurons more closely than embryonic ones; lineage specification is reproduced at the stage where it is active; and axon growth and guidance, synapse assembly, and ion channel and excitability programs show limited concordance, implicating non-cell-autonomous developmental signals as candidate drivers of incomplete post-specification maturation. As iPSC-MNs are increasingly used to model neuromuscular disease, we asked whether the developmental timing of disease-associated gene expression aligns with a specific maturation stage. Disease-associated genes are activated gene by gene rather than by disease category: within the amyotrophic lateral sclerosis, Ch",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771248v1",
+        "reasons": [
+          "关键词『amyotrophic lateral sclerosis』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.04.06.716748",
         "title": "Integration of iPSC-derived microglia into human midbrain organoids to model microglial biology and neuroinflammatory signaling",
@@ -30,184 +101,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.04.06.716748v2",
         "reasons": [
           "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.02.770918",
-        "title": "Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-03",
-        "is_early_access": true,
-        "authors": [
-          "Ip, C. W.",
-          "Seyda, M.",
-          "Hofman, K.",
-          "Klein, D.",
-          "Chen, J.",
-          "Chen, W.",
-          "McFleder, R.",
-          "Knorr, S.",
-          "Koprich, J.",
-          "Brotchie, J.",
-          "Volkmann, J."
-        ],
-        "abstract": "Subthalamic nucleus deep brain stimulation (STN-DBS) is an established therapy for Parkinson disease, but whether it can modify the underlying neurodegenerative process remains unresolved. Using a delayed-start design in a progressive AAV1/2-A53T alpha-synuclein rat model, we tested whether the timing of STN-DBS determines its capacity to alter disease course. Early and late stimulation improved motor performance and reaching kinematics compared with sham stimulation during active treatment, demonstrating symptomatic efficacy at both intervention stages. . However, only early STN-DBS-initiated before overt motor deficits emerged-produced behavioral recovery that persisted after a 29-day washout. In addition, early stimulation preserved nigral dopaminergic neurons and striatal terminals, restored dopamine homeostasis, reduced -synuclein pathology, and increased autophagy-associated marker expression, whereas late stimulation failed to protect the nigrostriatal system. This sustained early-treatment advantage, despite equivalent cumulative stimulation, satisfies criteria for disease modification. Our findings define a critical therapeutic window for DBS and support early circuit-based intervention as a disease-modifying strategy in synucleinopathy.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770918v1",
-        "reasons": [
-          "关键词『Parkinson、alpha-synuclein』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.02.770887",
-        "title": "A senescence-associated stress state across human brain cell types tracks Alzheimer's pathology, cognition, and lipid peroxidation",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-03",
-        "is_early_access": true,
-        "authors": [
-          "Li, B.",
-          "Bendl, J.",
-          "Clarence, T.",
-          "Lee, D.",
-          "Wang, S.",
-          "Zhu, Y.",
-          "Yu, X.",
-          "Sadybekov, A.",
-          "Louie, S.",
-          "Katritch, V.",
-          "Shu, C.",
-          "Roussos, P.",
-          "Yassine, H. N."
-        ],
-        "abstract": "Cellular senescence is linked to Alzheimer's disease (AD), but how senescence across brain cell types relates to disease in people remains poorly understood. Here, we built SenAD, a model that integrates senescence-related gene expression across brain cell subtypes, using single-nucleus transcriptomes from 1,311 individuals in three cohorts. SenAD outperformed existing senescence signatures in distinguishing AD from cognitively normal aging, tracked amyloid, tau, and cognitive decline, and extended to early AD, non-AD dementia, bulk and spatial transcriptomes, and mouse models. Excitatory neurons, microglia, and vascular cells contributed most, converging on oxidative stress and MAPK signaling. In matched brain lipidomes, higher SenAD scores were associated with lower arachidonic acid-containing phospholipids and higher lipid peroxidation products. Inhibiting cytosolic phospholipase A2 (cPLA2) in AD mice reduced SenAD scores, lipid peroxidation, and MAPK activation. Together, this study defines a senescence-associated stress state in the human brain that tracks dementia and links it to lipid peroxidation.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770887v1",
-        "reasons": [
-          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.02.770954",
-        "title": "APOE3 Christchurch Promotes a Protective Microglial State Through Enhanced Lysosomal Function",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-03",
-        "is_early_access": true,
-        "authors": [
-          "Affaneh, A.",
-          "Macharia, K. A.",
-          "Zhang, R.",
-          "Marsh, J.",
-          "Raulin, A.-C.",
-          "Starr, E.",
-          "Holtzman, D. M.",
-          "Kanekiyo, T.",
-          "Karch, C. M."
-        ],
-        "abstract": "Protective human genetic variants provide an opportunity to identify cellular mechanisms that promote resilience to disease. Here, we used two independent human iPSC backgrounds with CRISPR-generated isogenic homozygous APOE3 Christchurch (APOE3Ch; R136S) lines to define how this Alzheimers disease-protective variant alters microglial function. APOE3Ch induced a distinct microglial transcriptional state and increased processing of myelin and aggregated tau into acidic compartments without increasing A{beta} uptake. Unexpectedly, enhanced cargo processing occurred despite reduced LAMP1 abundance and fewer, smaller LAMP1-positive structures. Instead, APOE3Ch microglia exhibited increased lysosomal proteolysis, cathepsin B activity, and mature CTSB and CTSD without detectable changes in lysosomal acidification, revealing a dissociation between lysosomal compartment size and degradative competence. APOE3Ch also altered autophagy-associated lysosomal convergence and lipid storage, with fewer lipid droplets at baseline and reduced neutral-lipid accumulation and droplet expansion following lipid challenge. Connectivity mapping identified bexarotene and tranylcypromine, which increased lysosomal proteolysis and tau processing in APOE3 microglia. Together, these findings identify enhanced microglial degradative competence as a cell-autonomous feature of APOE3Ch and demonstrate that selected components of this state can be pharmacologically induced.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770954v1",
-        "reasons": [
-          "关键词『Alzheimer、tau』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.02.770959",
-        "title": "Prosaposin differentially modulates lipid metabolism of striatal and non-striatal D1R-expressing neurons and regulates L-DOPA responses and dyskinesia",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-03",
-        "is_early_access": true,
-        "authors": [
-          "He, Y.",
-          "Kaya, I.",
-          "Yang, Y.",
-          "Nilsson, A.",
-          "Shariatgorji, R.",
-          "Mantas, I.",
-          "Zhang, X.",
-          "Andren, P. E.",
-          "Svenningsson, P."
-        ],
-        "abstract": "Parkinson's disease (PD) is the second most common neurodegenerative disorder. L-3,4-dihydroxyphenylalanine (L-DOPA) remains the most effective therapy for PD. However, chronic administration of L-DOPA is accompanied by the emergence of abnormal involuntary movements, L-DOPA-induced dyskinesia (LID), which remains difficult to treat. The overstimulation of D1 receptors in striatal medium spiny neurons induces widespread molecular adaptations in the dopamine-denervated striatum. Emerging evidence suggests that lipid metabolism is dysregulated in experimental LID rats, non-human primates, and patients. Further, chronic L-DOPA treatment induces oxidative stress, which increases neuronal vulnerability. Prosaposin (PSAP) modulates oxidative stress in neurons and regulates the metabolism of both glycerophospholipids and sphingolipids. To study PSAP's role in LID, we measured PSAP levels in the striatum of a unilateral 6-OHDA-based LID model and found PSAP levels were upregulated in the denervated striatum. To further understand the molecular mechanism, we conditionally deleted PSAP in dopamine D1 receptor (D1R)-expressing neurons in mice (cPSAPD1) and characterized the striatal and non-striatal molecular and functional changes in these mice. cPSAPD1 mice displayed changes in non-striatal regions in levels of cell markers and related function, along with lipofuscin accumulation mainly composed of sphingolipids and glycerophospholipids and reduced sulfatides. By contrast, cPSAPD1 mice showed little change in levels of dopaminergic markers, striatal markers, neuropeptides, and neurotransmitters, responses to psychostimulants, and lipid metabolism in the striatum. cPSAPD1 mice lesioned with 6-OHDA are more sensitive to L-DOPA treatment and less susceptible to LID than WT mice, with reduced L-DOPA accumulation in the lesioned striatum. Furthermore, chronic L-DOPA treatment induced lipid changes in the lesioned striatum of WT but not cPSAPD1 mice. In conclusion, PSAP differenti",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770959v1",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.03.768667",
-        "title": "Circling behavior and dopaminergic neurodegeneration in the Tshr-hyt mouse: an advantageous model for Parkinsons disease research",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-03",
-        "is_early_access": true,
-        "authors": [
-          "Wiggins, A. R.",
-          "Abrams, C. K.",
-          "Twiggs, C.",
-          "Walters, E."
-        ],
-        "abstract": "Parkinson's disease (PD) is characterized by degeneration of nigrostriatal dopaminergic neurons (DANs), but the mechanisms underlying its etiology are unclear. The Tshrhyt hypothyroid (hyt) mutant mouse harbors a dominant-negative Pro556Leu mutation in the IV transmembrane domain of the thyrotropin receptor (TSHR) that disrupts signaling and downstream effector mechanisms. Previous studies report that Tshr homozygous Tshrhyt/hyt mutants exhibit spontaneous circling behavior and loss of tyrosine hydroxylase (TH+) .DANs in the substantia nigra (SN). In this study, we performed sib-pair mating to profile inheritance of the circling trait. Pedigree analyses show that circling segregates as an autosomal recessive trait, dependent on (+/hyt) or (hyt/hyt) zygosity, without sex bias. Directional circlers arise from allele-specific effects (c = counterclockwise; c2 = clockwise) at the same locus (c > c2), and demonstrates recessive segregation at two independent loci, consistent with the two-locus epistatic model. Circling trait displays incomplete penetrance, appearing sparsely in heterozygotes (+/hyt). Treatment of mice with L-DOPA effectively attenuated circling within 0.5hr, and demonstrated a transient impact. Immunoblotting of SN in non-circling and circling homozygotes revealed a 60% reduced TH expression alongside a 56% decrease in dopaminergic neuroprotective GPR37. Astroglial markers GFAP and IBA1 showed increases and decreases, respectively, in SN of circling mice compared to non-circlers. Endogenous expression of tau and -synuclein in circling mice reinforces the importance of these factors DAN, and DA regulation in nigrostriatal regions. These findings suggest the importance of extrathyroidal TSHR signaling in dopaminergic homeostasis. The Tshrhyt mutant mouse as a model to elucidate mechanisms of nigrostriatal neurodegeneration, therapeutic intervention, and PD-related pathology is warranted.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768667v1",
-        "reasons": [
-          "关键词『Parkinson、tau、neurodegeneration』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.05.29.728524",
-        "title": "Emergence of Task-Related Motor Cortical Dysfunction in Mice with Progressive Parkinsonism",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-03",
-        "is_early_access": true,
-        "authors": [
-          "Chehade, H. D.",
-          "Berezhnoi, D.",
-          "Somavarapu, S.",
-          "Wang, Z.",
-          "Jiang, J.",
-          "Chen, L.",
-          "Risk, B. B.",
-          "Wichmann, T.",
-          "Chu, H.-Y."
-        ],
-        "abstract": "The primary motor cortex (M1) exhibits substantial changes in Parkinsons disease (PD). However, the temporal relationship between midbrain dopamine (DA) neurodegeneration, M1 circuit dysfunction, and motor symptoms remains poorly understood. Using the MitoPark mice, we investigated the time course of M1 cellular dysfunction during progressive DA loss. MitoPark mice developed gradually impaired skilled movements at a moderate motor stage of Parkinsonism. The motor deficits were associated with reduced cellular activity, impaired neuronal coactivation, and decreased proportion of responsive M1 pyramidal neurons. Moreover, the corticospinal (CSp), but not the intratelencephalic (IT), neurons showed a selective reduction in cellular activity during reaches. At the population level, M1 pyramidal neurons included heterogeneous functional clusters in relation to skilled movements and their stability in longitudinal encoding of movement degraded substantially in MitoPark mice. Together, these results delineate the emergence of M1 circuit pathophysiology at cellular and neural population levels during progressive Parkinsonism.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.05.29.728524v3",
-        "reasons": [
-          "关键词『Parkinson、neurodegeneration』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.04.30.722000",
-        "title": "Sex-specific retina-brain signatures link ERα/ERβ imbalance with gliosis in Alzheimer's disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-03",
-        "is_early_access": true,
-        "authors": [
-          "Shahin, S.",
-          "Vit, J.-P.",
-          "Rentsendorj, A.",
-          "Fuchs, D.-T.",
-          "Swerdlow, N.",
-          "Gaire, B. P.",
-          "Robinson, E.",
-          "Kissel, A.",
-          "Hagerman, L.",
-          "Williams, A.",
-          "Ljubimov, A. V.",
-          "Hawes, D.",
-          "Schneider, L. S.",
-          "Mirzaei, M.",
-          "Lahiri, S.",
-          "Black, K. L.",
-          "Koronyo, Y.",
-          "Koronyo-Hamaoui, M."
-        ],
-        "abstract": "Sex-specific pathology is recognized in Alzheimer's disease (AD), but whether retina and brain share sex-dependent disease biology is unknown. We integrated clinicopathological, histopathological, and proteomic analyses of paired retinas and brains from individuals with normal cognition, mild cognitive impairment, and AD dementia, and examined estrogen receptor (ER){beta}-knockout mice. Amyloid-{beta} and tau burdens were largely similar between sexes, yet tissue responses diverged. Females with AD dementia exhibited heightened gliosis and tissue atrophy, a neuroinflammatory--neurodegenerative profile. Males showed predominant vasculopathy, with greater retinal vascular amyloid-{beta}40 and tight-junction disruption. Proteomics implicated dysregulated estrogen-receptor signaling across the retina-brain axis. In females, inflammation-related ER remodeling and reduced astrocytic nuclear ER{beta} tracked gliosis, neuropathologic stage, and cognition more tightly than in males. Female ER{beta}-deficient mice recapitulated retinal and cerebral amyloidosis and gliosis. These findings identify ER/ER{beta} imbalance as a candidate correlate of female-biased vulnerability and highlight the retina as a window onto sex-specific AD biology.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.04.30.722000v2",
-        "reasons": [
-          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
         ],
         "is_new": true
       }
