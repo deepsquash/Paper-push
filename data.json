@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "total": 4,
+  "date": "2026-12-07",
+  "total": 3,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
@@ -73,34 +73,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771248v1",
         "reasons": [
           "关键词『amyotrophic lateral sclerosis』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.04.06.716748",
-        "title": "Integration of iPSC-derived microglia into human midbrain organoids to model microglial biology and neuroinflammatory signaling",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-04",
-        "is_early_access": true,
-        "authors": [
-          "MacDougall, E. J.",
-          "Deyab, G.",
-          "Ormancey, A.",
-          "Li, J.",
-          "Goldsmith, T. M.",
-          "Baeza Trallero, M.",
-          "Lepine, P.",
-          "Thomas, R. A.",
-          "Finkel, N.",
-          "Sirois, J.",
-          "Berryer, M. H.",
-          "Durcan, T.",
-          "Fon, E. A."
-        ],
-        "abstract": "Microglia are the resident immune cells of the central nervous system and play key roles in the healthy brain during development and adulthood, as well as during neurodegenerative diseases - including Parkinson's disease (PD). Yet the role of microglia in PD pathogenesis has not been fully elucidated. Limitations of 2D cell culture and animal models in simulating human microglia in the brain parenchyma have contributed to this knowledge gap. Human midbrain organoids (hMOs) provide a promising model that can recapitulate elements of PD pathology but lack microglial cells. Here we adapt protocols for the differentiation of hMOs and human induced pluripotent stem cell (iPSC)-derived microglia (iMG) to generate iMG-hMO assembloids. Within assembloids, integrated iMG (intMG) express canonical microglia markers and induce the release of cytokines and chemokines. Profiling by single-cell RNA sequencing reveals that intMG adopt an altered transcriptional state compared to 2D iMG. The integration of microglia also drives altered transcriptional signatures in dopaminergic neurons and astrocytes, and increased predicted signaling through inflammatory and trophic pathways within assembloids. Overall, iMG-hMO assembloids have the potential to more faithfully model the role of microglia and neuroinflammation in PD pathogenesis.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.04.06.716748v2",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
         ],
         "is_new": true
       }
