@@ -1,78 +1,54 @@
 {
-  "date": "2026-12-07",
-  "total": 3,
+  "date": "2026-12-08",
+  "total": 2,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
       {
-        "doi": "10.64898/2026.11.30.770342",
-        "title": "Nanoscopic filtration of Alzheimer proteins in biofluids",
+        "doi": "10.64898/2026.12.03.770849",
+        "title": "Mediterranean Diet Prevents Alzheimer's-Related Cardiac Dysfunction by Modulating Heart Lipid Metabolism in a Sex-Specific Manner",
         "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-05",
+        "published_online": "2026-12-07",
         "is_early_access": true,
         "authors": [
-          "Mantonico, M. V.",
-          "Pinotsi, D.",
-          "Nirmalraj, P."
+          "Acquarone, M.",
+          "Visniauskas, B.",
+          "Deme, P.",
+          "Leite, A. P. d. O.",
+          "Martinez, A. N.",
+          "Alencar, A.",
+          "Diniz, F.",
+          "Tortelote, G. G.",
+          "Lindsey, S.",
+          "Bix, G.",
+          "Haughey, N. J.",
+          "Maraganore, D."
         ],
-        "abstract": "To be able to isolate and characterize amyloid {beta} (A{beta}) and tau protein aggregates according to their size and shape in human samples is central to clarify their role in neurodegenerative processes. This paper demonstrates a filtration method using a microdialyzer to isolate soluble from insoluble A{beta}-40, A{beta}-42 and tau protein aggregates directly in cerebrospinal fluid (CSF) of patients diagnosed with vascular dementia and Alzheimers disease. The filtered protein aggregates were characterized at the ensemble-level using absorbance spectroscopy, at a single particle level using stochastic optical reconstruction microscopy (STORM) and at the nanoscale using atomic force microscopy. The molecular heterogeneity of the disease-associated species was quantified using a combined colocalization analysis of the reconstructed STORM maps. Based on the nanoscopic differences in particle sizes, we evidenced that the microdialyzer effectively filters the lower molecular weight components (monomers, annular oligomers) into chamber 1 and the larger counterparts (protofibrils, mature fibrils) into chamber 2. Interestingly, we detected an often elusive class of toxic biomarkers, nanometer sized annular-shaped amyloid oligomers in chamber 1 when CSF from AD patient were subjected to the filtration process. Our findings confirm that it is now possible to (i) enrich amyloids within a specific size profile in human CSF medium, (ii) reduce background noise from abundant, non-pathogenic larger particles and (iii), improve sensitivity of analytical throughput. By enabling the controlled enrichment of specific fluid biomarkers together with multiscale imaging, this scalable approach has the potential to improve disease stratification and facilitate the identification of new therapeutic targets related to Alzheimers disease pathology.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770342v2",
+        "abstract": "BACKGROUND: Alzheimer's disease (AD) is increasingly associated with cardiovascular dysfunction, with shared mechanisms involving metabolic dysregulation and mitochondrial impairment. Subclinical myocardial dysfunction may develop before detectable changes in conventional cardiac parameters. Although the Mediterranean diet (MeDi) has recognized cardiovascular and neuroprotective benefits, its effects on early cardiac dysfunction and underlying metabolic pathways in AD remain poorly understood. METHODS: Males and females 5XFAD transgenic AD mice fed either a control diet (CD) or a MeDi for 24 weeks, were evaluated for cardiac function and structure via speckle-tracking echocardiography, systolic blood pressure, body composition via dual-energy X-ray absorptiometry and spontaneous locomotion. Molecular changes were evaluated by proteomics, metabolomics, and lipidomics. Mitochondrial copy number was quantified, and sarcomeric integrity, mitochondrial morphology, and cytosolic autophagic flux were determined by transmission electron microscopy. RESULTS: CD-fed 5XFAD mice exhibited increased global longitudinal and reduced radial longitudinal strain despite preserved ejection fraction. MeDi improved myocardial strain in both sexes. In males, MeDi also reduced systolic blood pressure, prevented the increase in left ventricular mass, and increased locomotor activity. Proteomics revealed enrichment of fatty acid oxidation-related pathways in both sexes, with more extensive mitochondrial and sarcomeric protein changes in males and lipid and lipoprotein-associated changes in females. MeDi increased cardiac tricarboxylic acid cycle intermediates and ATP levels and altered lipid remodeling pathways in both sexes. mtDNA copy number increased in males and was restored in female 5XFAD mice. Electron microscopy showed severe myofibrillar and mitochondrial disruption in CD-fed males, which was absent following MeDi consumption, whereas female hearts maintained myofibrillar integrity",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770849v1",
         "reasons": [
-          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
+          "关键词『Alzheimer』(命中title)"
         ],
         "is_new": true
       },
       {
-        "doi": "10.64898/2026.12.01.770672",
-        "title": "The AUG spanning the 5' UGGAA repeat boundary drives pentapeptide repeat protein synthesis in SCA31",
+        "doi": "10.64898/2026.12.04.769660",
+        "title": "C-Terminally Truncated C19orf12 Drives Neurodegenerative Phenotypes and Apoptotic Signaling in Dominant MPAN Models",
         "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-05",
+        "published_online": "2026-12-07",
         "is_early_access": true,
         "authors": [
-          "Aoki, Y.",
-          "Uozumi, R.",
-          "Akamine, S.",
-          "Gotoh, S.",
-          "Miura, K.",
-          "Uozumi, M.",
-          "Kondo, S.",
-          "Miyamoto, T.",
-          "Shintaku, H.",
-          "Nagai, Y.",
-          "Ishikawa, K.",
-          "Ikeda, M.",
-          "Mori, K."
+          "Wang, H.",
+          "Yu, I.-S.",
+          "Zeng, S.-Y.",
+          "Lin, C.-H.",
+          "Chen, Y.-T."
         ],
-        "abstract": "Expansion of short DNA repeats can cause neurodegeneration through toxic RNAs and proteins. In spinocerebellar ataxia type 31 (SCA31), bidirectional transcription of a single repeat insertion at the BEAN1/TK2 locus generates BEAN1-direction UGGAA and TK2-direction UUCCA repeat RNAs. UGGAA RNA produces a pentapeptide repeat protein (PPR), but how translation initiates remains unclear. We show that efficient PPR production depends on an AUG spanning the 5? UGGAA repeat boundary, despite multiple internal AUGs. Substitution of this AUG with CCG abolished detectable PPR in cellular and cell-free assays and attenuated cytotoxicity without significantly altering repeat RNA levels. UUCCA repeat expression induced cytotoxicity without detectable repeat-derived proteins. Depletion of the RNA-binding protein hnRNPL increased both repeat RNAs and, in the BEAN1-direction model, enhanced PPR production and reduced cell viability. Re-expression of siRNA-resistant hnRNPL reversed the increases in UGGAA RNA and PPR and rescued cell viability. In postmortem SCA31 cerebella, nuclear hnRNPL immunoreactivity appeared reduced in a subset of Purkinje cells. These findings identify a key determinant of PPR translation initiation and reveal hnRNPL-dependent regulation of repeat RNA abundance.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770672v1",
+        "abstract": "Mitochondrial membrane protein-associated neurodegeneration (MPAN) is a subtype of neurodegeneration with brain iron accumulation (NBIA) caused by mutations in C19orf12. MPAN is characterized by progressive motor dysfunction, neuropsychiatric abnormalities, brain iron accumulation, and premature mortality. Although most cases follow an autosomal recessive inheritance pattern, specific C-terminally truncated C19orf12 variants have been associated with autosomal dominant MPAN. However, the mechanisms underlying dominant MPAN remain poorly understood. Here, we generated a mouse model of dominant MPAN by introducing a C-terminal truncation ({Delta}C) into the endogenous murine C19orf12 ortholog. Heterozygous C19orf12+/{Delta}C mice exhibited emotional abnormalities as well as progressive, age-dependent motor deficits, accompanied by neuropathological alterations, including brain vacuolation, reduced numbers of tyrosine hydroxylase-positive (TH+) neurons, and brain iron accumulation. At the cellular level, co-expression of full-length (FL) C19orf12 with {Delta}C variants enhanced apoptotic responses, whereas expression of the truncated variants alone did not reduce cell viability. Furthermore, co-immunoprecipitation revealed that FL C19orf12 associates with itself and C-terminally truncated variants, with the transmembrane domain implicated in FL-FL interaction. Although the mechanism linking FL-{Delta}C C19orf12 co-expression to apoptosis remains unresolved, our findings suggest that dominant MPAN may involve FL-dependent cytotoxic effects rather than solely a loss of C19orf12 function. Together, this study establishes a mouse model of dominant MPAN and provides insights into the molecular mechanisms underlying C19orf12-associated neurodegeneration.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.769660v1",
         "reasons": [
           "关键词『neurodegeneration』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.04.771248",
-        "title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-05",
-        "is_early_access": true,
-        "authors": [
-          "Chun, C.",
-          "Bae, Y.",
-          "Smith, J. L.",
-          "Bothwell, M.",
-          "Avnoor, D.",
-          "Ong, S.-E.",
-          "Glass, I.",
-          "Birth Defects Research Laboratory (BDRL),",
-          "Smith, A. S. T.",
-          "Mack, D. L."
-        ],
-        "abstract": "Spinal motor neuron differentiation from human induced pluripotent stem cells (iPSCs) was first demonstrated in 2008 and has since become a cornerstone of in vitro neuromuscular disease mechanistic studies. However, the developmental fidelity of iPSC-derived motor neurons (iPSC-MNs) relative to native spinal ventral horn-derived neurons remains poorly defined. This knowledge gap reflects a broader unresolved challenge: the absence of systematic, quantitative benchmarks that define how closely cells differentiated from iPSCs recapitulate their in vivo counterparts and where specific discordances lie. We address this through longitudinal single-cell RNA sequencing across 15 timepoints (day -1 to day 50), profiling 86,943 cells through their complete motor neurogenesis trajectory and benchmarking their transcriptional profiles against human embryonic and fetal spinal motor neurons spanning approximately 62 days of gestation. Post-mitotic development proceeds through temporally ordered transcriptional transitions. iPSC- MNs faithfully recapitulate embryonic motor neuron trajectories but do not reach the fetal transcriptomic stage of development after 50 days of culture post-induction. This gap is selective: cholinergic identity is reproduced with high fidelity and is the only program whose profile resembles fetal motor neurons more closely than embryonic ones; lineage specification is reproduced at the stage where it is active; and axon growth and guidance, synapse assembly, and ion channel and excitability programs show limited concordance, implicating non-cell-autonomous developmental signals as candidate drivers of incomplete post-specification maturation. As iPSC-MNs are increasingly used to model neuromuscular disease, we asked whether the developmental timing of disease-associated gene expression aligns with a specific maturation stage. Disease-associated genes are activated gene by gene rather than by disease category: within the amyotrophic lateral sclerosis, Ch",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771248v1",
-        "reasons": [
-          "关键词『amyotrophic lateral sclerosis』(命中abstract)"
         ],
         "is_new": true
       }
