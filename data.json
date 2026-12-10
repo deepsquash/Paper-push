@@ -1,10 +1,184 @@
 {
-  "date": "2026-12-09",
-  "total": 9,
+  "date": "2026-12-10",
+  "total": 14,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.04.26.720907",
+        "title": "Hyperconnectivity, network segregation and altered dynamic state occupancy in two amyloid mouse models",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Grudny, M. M.",
+          "Rodriguez, N.",
+          "Murdy, T. J.",
+          "Simon, Z. D.",
+          "Vo, Q.",
+          "Li, W.",
+          "Burns, M. R.",
+          "Lamb, D. G.",
+          "Kaczorowski, C. C.",
+          "Chakrabarty, P.",
+          "Febo, M."
+        ],
+        "abstract": "Alzheimer's disease (AD) alters both static and dynamic functional connectivity. In the present study, we examined the effect of beta-amyloid (A{beta}) on static and dynamic functional connectivity in two transgenic (TG) mouse strains with familial AD mutations that result in brain A{beta} plaque deposition, the TgCRND8 and 5XFAD. Comparisons were made to non-transgenic (NTG) background strains matched by age and sex to TG groups (young, 6-9 months; middle age 15-19 months; and a 21+ month NTG aged group). Functional magnetic resonance images (fMRI) were collected on an 11.1 Tesla scanner and dynamic functional connectivity was assessed using three sliding-window-free methods. These included the analysis of state functional connectivity using a Gaussian Hidden Markov Model (HMM), state-free time-varying conditional correlation (fMRI signal coupling) and conditional variance ('volatility') using Dynamic Conditional Correlation-Generalized Autoregressive Conditional Heteroscedasticity (DCC-GARCH), and complex principal components analysis (complex PCA) to assess global fMRI signal propagation. Middle age TG mice showed increased network-wide functional connectivity, with higher network strength and transitivity (network segregation) and, in some comparisons, lower global efficiency. In addition, HMM state fractional occupancy and mean dwell time significantly differed as a function of A{beta}. Time-varying DCC-GARCH fMRI signal coupling and volatility did not differ between groups nor did global propagation patterns assessed with complex PCA. Our results indicate that A{beta} is associated with increased static functional connectivity across cortical and subcortical regions and this in turn is associated with a more segregated, low efficiency network. HMM brain state occupancy diverged between TG and NTG mice, suggesting the possibility of differential stability of state dynamics in the presence of A{beta}.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.26.720907v6",
+        "reasons": [
+          "关键词『Alzheimer、amyloid』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.07.771569",
+        "title": "TfR-shuttling of Aβ antibodies enhances recruitment of microglia to parenchymal amyloid plaques",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Serweta, A. K.",
+          "Clarke, M. M.",
+          "Katrukha, E. A.",
+          "Wolf, A.-K.",
+          "O'Brien, N.",
+          "Bandinelli, S.",
+          "Janssen, N.",
+          "Langen, U.",
+          "Niewoehner, J.",
+          "Smal, I.",
+          "Villasenor, R.",
+          "Kapitein, L. C."
+        ],
+        "abstract": "Transferrin Receptor (TfR)-shuttling promotes transport of amyloid-targeting monoclonal antibodies (mAb) across the blood-brain barrier, yet how shuttling changes engagement with amyloid plaques and microglia is unknown. Here we combined light-sheet and super-resolution microscopy to determine the fate of a shuttled mAb (BrS-mAb) in huTfRxAPPSL mice, from whole-brain down to the nanoscale. BrS-mAb was redirected from vascular structures to parenchymal amyloid plaques, leading to a twenty-fold improvement in target engagement compared to a non-shuttled mAb. At the nanoscale, BrS-mAb engaged both the compact core and the diffuse corona of amyloid plaques, with antibody-decorated A{beta} also found inside CD68-positive microglial phagolysosomes. Thus, TfR-shuttling changes the biodistribution of amyloid-targeting mAbs without altering their nanoscale binding to amyloid plaques, thereby enhancing overall engagement and microglial recruitment.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771569v1",
+        "reasons": [
+          "关键词『amyloid』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.07.771975",
+        "title": "Genetically defined dopamine neuron subpopulations differentially modulate movement across timescales",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "He, Q.",
+          "Quinn, K.",
+          "Awatramani, R.",
+          "Dombeck, D. A."
+        ],
+        "abstract": "Dopamine reinforces movements over long timescales, but whether it can also modulate movement on the rapid, moment-to-moment timescale remains controversial. Previous research using dopamine neuron optogenetic activation arrived at different conclusions, some finding more canonical slower reinforcement-like effects and others finding the controversial rapid modulation of movements. Aberrant over-stimulation or incorrectly timed stimulation is often used to explain the rapid effects as non-physiological, but an emerging, alternative explanation posits that dopamine neurons exist as a heterogeneous population with different subpopulations defined by unique functions, projections and molecular expression patterns. However, the causal effects of rapid manipulation of different dopamine genetic subpopulations on movement is currently unknown. Here, we show that physiologically calibrated optogenetic stimulation of Anxa1+ or Calb1+ substantia nigra pars compacta (SNc) neurons, two key genetically defined subpopulations of dopamine neurons, at movement onset have unique effects on self-initiated movement, each largely aligning with the different previous research results. Anxa1+ subpopulation activation at onsets rapidly biased animals towards locomotion by increasing locomotion probability, consistent with the previous rapid effects, whereas Calb1+ subpopulation activation did not rapidly bias animals towards locomotion and instead shortened the time to the next onset, consistent with action reinforcement-like effects. Our findings reconcile previously conflicting results and now definitively establish (Anxa1+) dopamine neurons as a moment-to-moment modulator of movement. More broadly, our results indicate that dopamine genetic subpopulations engage distinct basal ganglia circuits to influence different aspects of motor behavior, a framework that may inform the understanding of motor symptoms in Parkinson's disease.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771975v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.08.772193",
+        "title": "Beta-frequency subthalamic deep brain stimulation enhances cortical beta oscillations, slows responses and improves response control",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Werner, L. M.",
+          "Hubschmid, F.",
+          "Krause, H.",
+          "Schnitzler, A.",
+          "Hirschmann, J."
+        ],
+        "abstract": "Beta-band activity has been implicated in response inhibition and, more generally, in functional inhibition, extending beyond motor control. The evidence is mostly correlative so far. Whether experimentally increasing beta activity enhances response inhibition remains unclear.  Here, we tested this by applying beta-frequency (30 Hz) subthalamic nucleus deep brain stimulation (DBS) in 20 people with Parkinsons disease while they performed a cued Go/NoGo task during magnetoencephalography scans. Behavioral and electrophysiological measures were compared to DBS OFF. Misleading cues prolonged reaction times and increased commission errors, confirming increased response conflict. Beta DBS also prolonged reaction times reduced error rates in incongruent Go and NoGo trials, but not in congruent trials. At the electrophysiological level, beta DBS increased pre-movement beta power in left dorsal premotor cortex, and higher levels of beta power were associated with longer reaction times.  These observations demonstrate that stimulation in the beta band causes slower reactions and improves performance, particularly when cues are misleading, consistent with reduced cue reliance. They point to complex interactions between motor and cognitive effects rather than domain-general functional inhibition.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772193v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.07.772110",
+        "title": "SPP1-high microglia track lower astrocytic synaptic gene expression in schizophrenia",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Iino, Y."
+        ],
+        "abstract": "Astrocytic expression of synapse-related genes declines in schizophrenia. Here I develop a hierarchical model of donor variation that accounts for unequal sampling precision. Screening 19 prefrontal cell classes identifies a microglial axis marked by PTPN2, TYMP and SPP1. All three markers show higher estimated expression in schizophrenia across four banks (269 donors). The adjusted fraction of SPP1-high microglial nuclei averages 19.3% in schizophrenia and 13.2% in controls with equal bank weighting. Within schizophrenia, the SPP1-high fraction shows the strongest inverse association with astrocytic programme scores among the three markers in every bank (pooled partial r = -0.67). The association spans diagnoses and is sensitive to hypoxia adjustment. Spatial transcriptomics reveals white matter enrichment of SPP1 and weak local covariation with CD44. Comparison with Alzheimer's disease highlights SPP1-high microglia outside a GPNMB-associated population as particularly informative about astrocytic synaptic gene expression in schizophrenia.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772110v1",
+        "reasons": [
+          "关键词『Alzheimer』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.07.772019",
+        "title": "Adult-onset Purkinje cell degeneration drives progressive ataxia, tremor, and dystonia with regional vulnerability in mice",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Donofrio, S. G.",
+          "Brown, A. M.",
+          "Kim, L. H.",
+          "Duraine, L.",
+          "Lin, T.",
+          "Brandenburg, C.",
+          "Yau, J. H.",
+          "Sillitoe, R. V."
+        ],
+        "abstract": "Damage to the cerebellum and disruption of the cerebellar circuit results in severe motor conditions including ataxia, tremor, and dystonia. These disorders can be comorbid, all arising in one individual or in different combinations, with the presentation of motor symptoms evolving as the disease progresses. Cerebellar Purkinje cell loss has been observed in progressive movement disorders, although only some Purkinje cells are affected, making it unclear how functional output is altered. Here, we tested the impact of adult-onset Purkinje cell neurodegeneration on the inception of motor disease using a pharmacogenetic mouse model to target cell death. We found that adult-onset Purkinje cell loss initiates complex and dynamic motor dysfunction that includes ataxia, tremor, and dystonia. Over time, as mice display distinct motor impairments, different regional profiles of Purkinje cell degeneration emerge despite the global expression of the genetic lesioning approach. At the functional level, we found that Purkinje cell degeneration induces abnormal firing in the downstream cerebellar nuclei. These data show that adult-onset Purkinje cell loss causes ataxia, tremor, and dystonia and that progressive cerebellar impairments are associated with unique distributions of cell loss and abnormal cerebellar nuclei spike activity.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772019v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.07.772094",
+        "title": "Activating and inhibitory phosphorylation of glycogen synthase kinase-3 in the Tg2576 mouse model of Alzheimer's disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Lin, R.",
+          "Dejakaisaya, H.",
+          "Harutyunyan, A.",
+          "Kwan, P.",
+          "Jones, N. C."
+        ],
+        "abstract": "Background: Glycogen synthase kinase-3 (GSK-3) is a major tau kinase and a proposed link between amyloid-{beta} and tau pathology in Alzheimer's disease (AD), yet whether mutant amyloid-{beta} protein precursor (A{beta}PP) overexpression activates GSK-3 in vivo remains unsettled. Objective: We aimed to define the regulatory phosphorylation profile of GSK-3, together with Akt and tau in the same pathway, in the cortex and hippocampus of the Tg2576 mouse model of AD. Methods: Male Tg2576 mice and wild-type (WT) littermates were studied in separate cohorts at 6 and 12 months of age (n = 6-8 per genotype). Total and site-phosphorylated GSK-3/{beta}, Akt and tau were quantified by conventional and capillary immunoblotting. Region specificity was tested. Results: At 6 months in Tg2576 mice, cortical GSK-3 carried more phosphorylation at both the inhibitory serine sites (Ser21, Ser9) and the activating tyrosine sites (Tyr279, Tyr216), with total GSK-3 unchanged, compared to WT. Hippocampal GSK-3 also showed an increase in serine phosphorylation. However, Akt expression and Thr308 phosphorylation were unchanged in both regions. At 12 months, cortical (but not hippocampal) tyrosine phosphorylation remained higher with unchanged total GSK-3. Conclusions: Overexpression of mutated A{beta}PP changes GSK-3 regulation by region: in cortex, activating and inhibitory phosphorylation rise together at 6 months, and the tyrosine increase persists at 12 months; in hippocampus, only inhibitory phosphorylation rises. Neither pattern matches the uniform activation assumed by the GSK-3 hypothesis.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772094v1",
+        "reasons": [
+          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.10.08.757683",
+        "title": "Cross Study Regulator Activity Analysis Reveals Convergent Programs in alpha Synuclein PFF Models of Parkinson Disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Tang, Y.",
+          "Xiao, A.",
+          "Xiao, Y.",
+          "Liu, X.",
+          "Li, R.",
+          "Huang, Z.",
+          "Khan, M. M.",
+          "li, L."
+        ],
+        "abstract": "Alpha-synuclein preformed fibril (PFF) models reproduce features of Parkinson's disease (PD), but differences in brain region, cell composition, and study design complicate comparisons across studies. We reconstructed study-specific regulatory networks with ARACNe and inferred transcription factor (TF) and cofactor activity with VIPER in five transcriptomic comparisons from four public mouse PFF datasets and used public human PD single-nucleus RNA-sequencing data to assess cross-species agreement. In the dopamine-neuron-enriched dataset GSE252967, PFF exposure was associated with increased activity of stress- and inflammation-related TFs, including JUND and RELA, and decreased activity of dopaminergic-identity regulators, including NR4A2, LMX1B, FOXA1, FOXA2, PITX3, and EN1; several of these regulators were connected to Th in the inferred network. The substantia nigra bulk dataset GSE296779 showed reduced activity of ATF4- and XBP1-associated protein homeostasis and unfolded protein response programs. Supporting mouse comparisons showed limited overlap in individual TFs but changes in inflammatory, glial, and stress-related programs. Agreement between inferred activity and transcript-level changes ranged from 64% to 100%. Human PD data showed cell-type-dependent agreement with mouse findings: EN1 and PITX3 were shared upstream of Th/TH in mouse and human networks and showed reduced inferred activity in all seven human cell types. Leave-one-out, regulon-size-matched permutation, and external-regulon analyses were used to assess robustness. These analyses nominate dopaminergic-identity, protein homeostasis, and inflammatory regulatory programs across PFF models, with partial support in human PD, and prioritize regulators for experimental testing.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.10.08.757683v2",
+        "reasons": [
+          "关键词『Parkinson、alpha-synuclein』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.09.18.752305",
         "title": "Frequency- and amplitude dependent recruitment of locomotor and defensive behaviors by deep brain stimulation of the mesencephalic locomotor region",
@@ -56,32 +230,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771431v1",
         "reasons": [
           "关键词『Alzheimer、amyotrophic lateral sclerosis、tau』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.04.26.720907",
-        "title": "Hyperconnectivity, network segregation and altered dynamic state occupancy in two amyloid mouse models",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-08",
-        "is_early_access": true,
-        "authors": [
-          "Grudny, M. M.",
-          "Rodriguez, N.",
-          "Murdy, T. J.",
-          "Simon, Z. D.",
-          "Vo, Q.",
-          "Li, W.",
-          "Burns, M. R.",
-          "Lamb, D. G.",
-          "Kaczorowski, C. C.",
-          "Chakrabarty, P.",
-          "Febo, M."
-        ],
-        "abstract": "Alzheimer's disease (AD) alters both static and dynamic functional connectivity. In the present study, we examined the effect of beta-amyloid (A{beta}) on static and dynamic functional connectivity in two transgenic (TG) mouse strains with familial AD mutations that result in brain A{beta} plaque deposition, the TgCRND8 and 5XFAD. Comparisons were made to non-transgenic (NTG) background strains matched by age and sex to TG groups (young, 6-9 months; middle age 15-19 months; and a 21+ month NTG aged group). Functional magnetic resonance images (fMRI) were collected on an 11.1 Tesla scanner and dynamic functional connectivity was assessed using three sliding-window-free methods. These included the analysis of state functional connectivity using a Gaussian Hidden Markov Model (HMM), state-free time-varying conditional correlation (fMRI signal coupling) and conditional variance ('volatility') using Dynamic Conditional Correlation-Generalized Autoregressive Conditional Heteroscedasticity (DCC-GARCH), and complex principal components analysis (complex PCA) to assess global fMRI signal propagation. Middle age TG mice showed increased network-wide functional connectivity, with higher network strength and transitivity (network segregation) and, in some comparisons, lower global efficiency. In addition, HMM state fractional occupancy and mean dwell time significantly differed as a function of A{beta}. Time-varying DCC-GARCH fMRI signal coupling and volatility did not differ between groups nor did global propagation patterns assessed with complex PCA. Our results indicate that A{beta} is associated with increased static functional connectivity across cortical and subcortical regions and this in turn is associated with a more segregated, low efficiency network. HMM brain state occupancy diverged between TG and NTG mice, suggesting the possibility of differential stability of state dynamics in the presence of A{beta}.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.04.26.720907v5",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中abstract/title)"
         ],
         "is_new": true
       },
@@ -183,53 +331,6 @@
         "url": "https://www.biorxiv.org/content/10.1101/2025.02.10.637505v3",
         "reasons": [
           "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.03.770849",
-        "title": "Mediterranean Diet Prevents Alzheimer's-Related Cardiac Dysfunction by Modulating Heart Lipid Metabolism in a Sex-Specific Manner",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-07",
-        "is_early_access": true,
-        "authors": [
-          "Acquarone, M.",
-          "Visniauskas, B.",
-          "Deme, P.",
-          "Leite, A. P. d. O.",
-          "Martinez, A. N.",
-          "Alencar, A.",
-          "Diniz, F.",
-          "Tortelote, G. G.",
-          "Lindsey, S.",
-          "Bix, G.",
-          "Haughey, N. J.",
-          "Maraganore, D."
-        ],
-        "abstract": "BACKGROUND: Alzheimer's disease (AD) is increasingly associated with cardiovascular dysfunction, with shared mechanisms involving metabolic dysregulation and mitochondrial impairment. Subclinical myocardial dysfunction may develop before detectable changes in conventional cardiac parameters. Although the Mediterranean diet (MeDi) has recognized cardiovascular and neuroprotective benefits, its effects on early cardiac dysfunction and underlying metabolic pathways in AD remain poorly understood. METHODS: Males and females 5XFAD transgenic AD mice fed either a control diet (CD) or a MeDi for 24 weeks, were evaluated for cardiac function and structure via speckle-tracking echocardiography, systolic blood pressure, body composition via dual-energy X-ray absorptiometry and spontaneous locomotion. Molecular changes were evaluated by proteomics, metabolomics, and lipidomics. Mitochondrial copy number was quantified, and sarcomeric integrity, mitochondrial morphology, and cytosolic autophagic flux were determined by transmission electron microscopy. RESULTS: CD-fed 5XFAD mice exhibited increased global longitudinal and reduced radial longitudinal strain despite preserved ejection fraction. MeDi improved myocardial strain in both sexes. In males, MeDi also reduced systolic blood pressure, prevented the increase in left ventricular mass, and increased locomotor activity. Proteomics revealed enrichment of fatty acid oxidation-related pathways in both sexes, with more extensive mitochondrial and sarcomeric protein changes in males and lipid and lipoprotein-associated changes in females. MeDi increased cardiac tricarboxylic acid cycle intermediates and ATP levels and altered lipid remodeling pathways in both sexes. mtDNA copy number increased in males and was restored in female 5XFAD mice. Electron microscopy showed severe myofibrillar and mitochondrial disruption in CD-fed males, which was absent following MeDi consumption, whereas female hearts maintained myofibrillar integrity",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770849v1",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.04.769660",
-        "title": "C-Terminally Truncated C19orf12 Drives Neurodegenerative Phenotypes and Apoptotic Signaling in Dominant MPAN Models",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-07",
-        "is_early_access": true,
-        "authors": [
-          "Wang, H.",
-          "Yu, I.-S.",
-          "Zeng, S.-Y.",
-          "Lin, C.-H.",
-          "Chen, Y.-T."
-        ],
-        "abstract": "Mitochondrial membrane protein-associated neurodegeneration (MPAN) is a subtype of neurodegeneration with brain iron accumulation (NBIA) caused by mutations in C19orf12. MPAN is characterized by progressive motor dysfunction, neuropsychiatric abnormalities, brain iron accumulation, and premature mortality. Although most cases follow an autosomal recessive inheritance pattern, specific C-terminally truncated C19orf12 variants have been associated with autosomal dominant MPAN. However, the mechanisms underlying dominant MPAN remain poorly understood. Here, we generated a mouse model of dominant MPAN by introducing a C-terminal truncation ({Delta}C) into the endogenous murine C19orf12 ortholog. Heterozygous C19orf12+/{Delta}C mice exhibited emotional abnormalities as well as progressive, age-dependent motor deficits, accompanied by neuropathological alterations, including brain vacuolation, reduced numbers of tyrosine hydroxylase-positive (TH+) neurons, and brain iron accumulation. At the cellular level, co-expression of full-length (FL) C19orf12 with {Delta}C variants enhanced apoptotic responses, whereas expression of the truncated variants alone did not reduce cell viability. Furthermore, co-immunoprecipitation revealed that FL C19orf12 associates with itself and C-terminally truncated variants, with the transmembrane domain implicated in FL-FL interaction. Although the mechanism linking FL-{Delta}C C19orf12 co-expression to apoptosis remains unresolved, our findings suggest that dominant MPAN may involve FL-dependent cytotoxic effects rather than solely a loss of C19orf12 function. Together, this study establishes a mouse model of dominant MPAN and provides insights into the molecular mechanisms underlying C19orf12-associated neurodegeneration.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.769660v1",
-        "reasons": [
-          "关键词『neurodegeneration』(命中abstract)"
         ],
         "is_new": true
       }
