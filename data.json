@@ -1,33 +1,211 @@
 {
-  "date": "2026-12-10",
-  "total": 14,
+  "date": "2026-12-11",
+  "total": 15,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
       {
-        "doi": "10.64898/2026.04.26.720907",
-        "title": "Hyperconnectivity, network segregation and altered dynamic state occupancy in two amyloid mouse models",
+        "doi": "10.64898/2026.12.02.770918",
+        "title": "Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease",
         "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-09",
+        "published_online": "2026-12-11",
         "is_early_access": true,
         "authors": [
-          "Grudny, M. M.",
-          "Rodriguez, N.",
-          "Murdy, T. J.",
-          "Simon, Z. D.",
-          "Vo, Q.",
-          "Li, W.",
-          "Burns, M. R.",
-          "Lamb, D. G.",
-          "Kaczorowski, C. C.",
-          "Chakrabarty, P.",
-          "Febo, M."
+          "Ip, C. W.",
+          "Madiha, S.",
+          "Hofman, K.",
+          "Klein, D.",
+          "Chen, J.",
+          "Chen, W.",
+          "McFleder, R.",
+          "Knorr, S.",
+          "Koprich, J.",
+          "Brotchie, J.",
+          "Volkmann, J."
         ],
-        "abstract": "Alzheimer's disease (AD) alters both static and dynamic functional connectivity. In the present study, we examined the effect of beta-amyloid (A{beta}) on static and dynamic functional connectivity in two transgenic (TG) mouse strains with familial AD mutations that result in brain A{beta} plaque deposition, the TgCRND8 and 5XFAD. Comparisons were made to non-transgenic (NTG) background strains matched by age and sex to TG groups (young, 6-9 months; middle age 15-19 months; and a 21+ month NTG aged group). Functional magnetic resonance images (fMRI) were collected on an 11.1 Tesla scanner and dynamic functional connectivity was assessed using three sliding-window-free methods. These included the analysis of state functional connectivity using a Gaussian Hidden Markov Model (HMM), state-free time-varying conditional correlation (fMRI signal coupling) and conditional variance ('volatility') using Dynamic Conditional Correlation-Generalized Autoregressive Conditional Heteroscedasticity (DCC-GARCH), and complex principal components analysis (complex PCA) to assess global fMRI signal propagation. Middle age TG mice showed increased network-wide functional connectivity, with higher network strength and transitivity (network segregation) and, in some comparisons, lower global efficiency. In addition, HMM state fractional occupancy and mean dwell time significantly differed as a function of A{beta}. Time-varying DCC-GARCH fMRI signal coupling and volatility did not differ between groups nor did global propagation patterns assessed with complex PCA. Our results indicate that A{beta} is associated with increased static functional connectivity across cortical and subcortical regions and this in turn is associated with a more segregated, low efficiency network. HMM brain state occupancy diverged between TG and NTG mice, suggesting the possibility of differential stability of state dynamics in the presence of A{beta}.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.04.26.720907v6",
+        "abstract": "Subthalamic nucleus deep brain stimulation (STN-DBS) is an established therapy for Parkinson disease, but whether it can modify the underlying neurodegenerative process remains unresolved. Using a delayed-start design in a progressive AAV1/2-A53T alpha-synuclein rat model, we tested whether the timing of STN-DBS determines its capacity to alter disease course. Early and late stimulation improved motor performance and reaching kinematics compared with sham stimulation during active treatment, demonstrating symptomatic efficacy at both intervention stages. . However, only early STN-DBS-initiated before overt motor deficits emerged-produced behavioral recovery that persisted after a 29-day washout. In addition, early stimulation preserved nigral dopaminergic neurons and striatal terminals, restored dopamine homeostasis, reduced -synuclein pathology, and increased autophagy-associated marker expression, whereas late stimulation failed to protect the nigrostriatal system. This sustained early-treatment advantage, despite equivalent cumulative stimulation, satisfies criteria for disease modification. Our findings define a critical therapeutic window for DBS and support early circuit-based intervention as a disease-modifying strategy in synucleinopathy.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770918v2",
         "reasons": [
-          "关键词『Alzheimer、amyloid』(命中abstract/title)"
+          "关键词『Parkinson、alpha-synuclein』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.07.771975",
+        "title": "Genetically defined dopamine neuron subpopulations differentially modulate movement across timescales",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-10",
+        "is_early_access": true,
+        "authors": [
+          "He, Q.",
+          "Quinn, K.",
+          "Awatramani, R.",
+          "Dombeck, D. A."
+        ],
+        "abstract": "Dopamine reinforces movements over long timescales, but whether it can also modulate movement on the rapid, moment-to-moment timescale remains controversial. Previous research using dopamine neuron optogenetic activation arrived at different conclusions, some finding more canonical slower reinforcement-like effects and others finding the controversial rapid modulation of movements. Aberrant over-stimulation or incorrectly timed stimulation is often used to explain the rapid effects as non-physiological, but an emerging, alternative explanation posits that dopamine neurons exist as a heterogeneous population with different subpopulations defined by unique functions, projections and molecular expression patterns. However, the causal effects of rapid manipulation of different dopamine genetic subpopulations on movement is currently unknown. Here, we show that physiologically calibrated optogenetic stimulation of Anxa1+ or Calb1+ substantia nigra pars compacta (SNc) neurons, two key genetically defined subpopulations of dopamine neurons, at movement onset have unique effects on self-initiated movement, each largely aligning with the different previous research results. Anxa1+ subpopulation activation at onsets rapidly biased animals towards locomotion by increasing locomotion probability, consistent with the previous rapid effects, whereas Calb1+ subpopulation activation did not rapidly bias animals towards locomotion and instead shortened the time to the next onset, consistent with action reinforcement-like effects. Our findings reconcile previously conflicting results and now definitively establish (Anxa1+) dopamine neurons as a moment-to-moment modulator of movement. More broadly, our results indicate that dopamine genetic subpopulations engage distinct basal ganglia circuits to influence different aspects of motor behavior, a framework that may inform the understanding of motor symptoms in Parkinson's disease.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771975v2",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.08.772280",
+        "title": "From in silico drug prediction to in vitro evaluation: Vorinostat modulates disease-associated phenotypes in Cockayne syndrome patient-derived brain organoids.",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-10",
+        "is_early_access": true,
+        "authors": [
+          "Lofrano, A.",
+          "wruck, w.",
+          "Adjaye, J."
+        ],
+        "abstract": "Background. Cockayne syndrome is a rare autosomal recessive disorder characterized by impaired neurodevelopment and progressive neurological decline. Patient-derived neuronal models exhibit altered expression of genes involved in neuronal development and cholesterol metabolism. This study investigated whether in silico prediction of disease-associated transcriptional signature reversal could identify a compound capable of modifying these phenotypes in vitro. Methods. Neural progenitor cells and brain organoids were generated from CS789, a human induced pluripotent stem cell line carrying a homozygous pathogenic ERCC6 variant, and the healthy control UM51. SigCom LINCS was used to screen for compounds predicted to reverse CS789-associated transcriptional signatures in two organoid RNA-sequencing datasets, each comparing CS789 with a different unaffected control line. Vorinostat was tested in neural progenitor cells (1 micromolar for 24 h) and day-60 brain organoids (10 micromolar for 24 h). Readouts included transcriptomic responses, filipin III fluorescence as a measure of unesterified cholesterol, and neuronal and lysosome-associated markers. Results. Compared with control UM51, CS789 cultures exhibited delayed neural rosette outgrowth. Vorinostat was identified as a predicted signature reverser in both datasets. In treated CS789 organoids, the expression of selected genes associated with cholesterol handling and neurodegeneration shifted towards the UM51 profile, and filipin III fluorescence decreased. Additionally, the expression level of the progenitor marker SOX2 decreased, whereas the neuronal marker MAP2 showed increased expression. In CS789 neural progenitor cells, vorinostat partially improved the organisation of nestin-positive intermediate filaments. Conclusions. Vorinostat partially reversed a subset of the CS789-associated transcriptional signature and reduced unesterified cholesterol-associated fluorescence in patient-derived brain organoids. These fin",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772280v2",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.08.772317",
+        "title": "TMEM230, a putative gene linked to Parkinson's disease, encodes a Golgi complex-resident protein that regulates Golgi morphology and dopaminergic neurodegeneration",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-10",
+        "is_early_access": true,
+        "authors": [
+          "Howland, V.",
+          "Bergsma, A.",
+          "Sipple, K. A.",
+          "Wolfrum, E.",
+          "Nguyen, A. P. T.",
+          "Rowlands, J.",
+          "Moore, D. J."
+        ],
+        "abstract": "TMEM230 mutations were identified as a putative cause of autosomal dominant, late-onset Parkinson's disease (PD) in a single North American family, but replication studies have so far failed to confirm pathogenic variants in additional PD cohorts, and the protein is of unknown molecular function. To explore the function of TMEM230, we mapped the proximal interactome of the common 120-residue isoform in human neural cells. We find that TMEM230 interacts with or is in close proximity to multiple proteins that form the machinery for sorting and fusion of vesicles between the trans-Golgi network and endosomes, recovering the COG complex, the core retromer complex, and most endosomal and trans-Golgi SNAREs. We further find that exogenous and endogenous TMEM230 localizes principally to the Golgi complex. TMEM230 therefore represents a resident protein of the Golgi-endosome sorting route. Overexpression of TMEM230 variants in SH-SY5Y cells induces the expansion and dispersion of the Golgi complex at both cis and trans faces, that is largely equivalent between wild-type protein and three putative PD-linked variants (R78L, 121Wext*5, 121PGext*5). AAV2/6-mediated expression of human TMEM230 variants in the substantia nigra of adult rats reproduces Golgi remodeling in dopaminergic neurons and, at higher viral titers, induces the loss of striatal dopaminergic nerve terminals and nigral neurons but in the absence of neuroinflammation, -synuclein pathology or motor deficits at 12 weeks post-delivery. No degenerative phenotypes emerge at lower viral titers confirming a dose-dependent pathogenic effect of TMEM230 expression rather than as a consequence of non-specific viral toxicity. The putative PD-linked R78L variant is less damaging than wild-type TMEM230 at matched expression levels in this rat model, an outcome more readily reconciled with a partial loss-of-function than with a toxic gain-of-function mechanism. Dopaminergic neurons are therefore vulnerable to perturbation of G",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772317v1",
+        "reasons": [
+          "关键词『Parkinson、neurodegeneration』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.08.766895",
+        "title": "Cell-type-specific reorganization of striatal neuronal ensemble dynamics in the Parkinsonian state",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-10",
+        "is_early_access": true,
+        "authors": [
+          "Chung, H. K.",
+          "Baek, S. M.",
+          "Jeong, C.",
+          "Shin, H.",
+          "Lee, J.",
+          "Kim, J. S.",
+          "Park, J. H.",
+          "Kim, Y.",
+          "Choi, H. J.",
+          "Shin, J. H."
+        ],
+        "abstract": "Background: Dopamine depletion disrupts striatal circuitry and produces the characteristic motor deficits of Parkinson's disease (PD). Although striatal neuronal ensembles encode distinct behavioral states through coordinated activity of projection neurons and interneurons, how dopamine depletion differentially alters these cell-type-specific representations remains poorly understood. Methods: We performed longitudinal in vivo calcium imaging of choline acetyltransferase (ChAT)-expressing interneurons, parvalbumin (PV)-expressing interneurons, D1- and A2a-expressing spiny projection neurons (SPNs) in freely moving mice before and after unilateral 6-hydroxydopamine lesions. Behavioral-state encoding, directional tuning, and population decoding were quantified across locomotor behaviors. To establish causality, we implemented behavior-contingent closed-loop optogenetic inhibition of ChAT interneurons during stop behavior. Results: Dopamine depletion altered cell-type-specific ensemble dynamics throughout the dorsal striatum but produced distinct computational deficits across neuronal populations. ChAT interneurons showed the greatest vulnerability, exhibiting profound impairment of behavioral-state encoding, loss of stop-related representations, and behavioral decoding reduced to chance level. In contrast, D1- and A2a-SPNs largely preserved movement-direction representations despite reduced ensemble organization, whereas PV interneurons selectively lost directional tuning and population-level decoding accuracy. Finally, closed-loop inhibition of ChAT interneurons locked to stop onset increased time spent moving and shortened stop-to-move latency in parkinsonian mice. Randomly timed inhibition also shortened stop-to-move latency but did not increase time spent moving, whereas continuous inhibition produced no significant change in either measure. Conclusions: Dopamine depletion selectively degrades behavioral representations across striatal cell types, with preferentia",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.766895v1",
+        "reasons": [
+          "关键词『Parkinson』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.11.26.769462",
+        "title": "Conditional feature importance with error control for machine-learning-based biomarker discovery in Alzheimer's disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-10",
+        "is_early_access": true,
+        "authors": [
+          "Paillard, J.",
+          "Silvestri, E.",
+          "Bryois, J.",
+          "Kam-Thong, T.",
+          "Di Paolo, G.",
+          "Reyero Lobo, A.",
+          "Chamma, A.",
+          "Klein, G.",
+          "Stomrud, E.",
+          "Palmqvist, S.",
+          "Janelidze, S.",
+          "Mattsson-Carlgren, N.",
+          "Thirion, B.",
+          "Engemann, D. A.",
+          "for the Swedish BioFINDER study group,",
+          "for the Alzheimer's Disease Neuroimaging Initiative,"
+        ],
+        "abstract": "Alzheimer's disease (AD) is characterized by complex biology captured by proteomics, transcriptomics, genetics, and brain imaging. These high-dimensional and correlated data make biomarker discovery challenging. To disentangle biomedical AD data, we propose Conditional Feature Importance (CFI), a theory-grounded framework quantifying the unique contribution of individual or grouped variables in any machine learning model while controlling false discoveries. Across ADNI, BioFINDER, and UK Biobank (nearly 48,000 participants), CFI uncovered a striking contrast between unique versus redundant biomarkers across protein and imaging signatures of AD diagnosis, onset, and progression. Age and neurofilament light chain (NfL) were important for all three outcomes, and A{beta}42 was common to diagnosis and progression. Beyond these shared predictors, in BioFINDER, markers associated with neuronal and synaptic injury, including plasma total tau, CSF -synuclein, and CSF neurogranin, contributed unique predictive information for diagnosis, whereas markers related to the amyloid cascade, CSF p-tau181 and A{beta}40, contributed unique predictive information for progression. APOE {varepsilon}4 offered no unique information once downstream proteins were accounted for, whereas contextual markers such as CSF A{beta}40 emerged only through interactions with other biomarkers. We argue that CFI increases the scientific value of machine learning by providing rigorous statistical insights on complex datasets.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769462v2",
+        "reasons": [
+          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.05.18.724443",
+        "title": "Direct RNA Sequencing reveals epitranscriptomic regulation of brain cells and Alzheimer's Disease pathology",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-10",
+        "is_early_access": true,
+        "authors": [
+          "Byrne, A.",
+          "Hoover, J.",
+          "Lund, J.",
+          "Zhang, A.",
+          "Shan, X.",
+          "Sharma, A. D.",
+          "Chen, X.",
+          "Xavier-Magalhaes, A.",
+          "Phu, L.",
+          "Choi, M.",
+          "Kurdoglu, A.",
+          "Rose, C. M.",
+          "Ori, A.",
+          "Liang, Y.",
+          "Nugent, A.",
+          "Jeong, C. G.",
+          "Modrusan, Z.",
+          "Stephenson, W.",
+          "Le, D."
+        ],
+        "abstract": "Alternative mRNA splicing and post-transcriptional RNA modification are key mechanisms that regulate transcript function; however, their role in neuronal activity and neurodegenerative disease remains poorly defined. In this study, we evaluated two nanopore-based long-read sequencing (LR-seq) formats: cDNA-PCR sequencing (CPS) and direct RNA sequencing (DRS). We then applied DRS to profile both full-length isoforms and RNA modifications in major brain cell types derived from induced pluripotent stem cells (iPSCs) and post-mortem frontal cortex tissue. Relative to CPS, DRS achieved higher accuracy and sensitivity for transcript quantification, de novo transcript model construction, and open reading frame (ORF) annotation across neuropathological gene sets. Focusing on iPSC-derived neurons, we built a multi-omic atlas to connect transcriptional output with translational engagement and protein abundance, by integrating DRS-based mRNA abundance, N6-methyladenosine (m6A) modification and poly(A) tail length with ribosome profiling (Ribo-seq) and mass spectrometry (MS). The combination of DRS and Ribo-seq data demonstrated synergism in predicting protein abundance. This analysis also revealed a significant inverse relationship between CDS-localized m6A modification and mRNA abundance, which was dependent on the engagement of the ribosomal A-site. Lastly, we applied DRS to the epitranscriptomic analysis of Alzheimer's disease (AD) brain samples, uncovering an exploratory association between CDS hypomethylation and Braak staging.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.05.18.724443v2",
+        "reasons": [
+          "关键词『Alzheimer』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.01.770603",
+        "title": "C/EBPγ-Associated Iron-Stress Dysregulation Links TDP-43 Pathology to Motor Neuron Vulnerability Providing Potential New Insights into Amyotrophic Lateral Sclerosis Pathogenesis",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-10",
+        "is_early_access": true,
+        "authors": [
+          "Jiang, R.",
+          "Wang, Q.",
+          "Li, Q.",
+          "Jiang, D.",
+          "Zhang, J.",
+          "Hou, T.",
+          "Chen, L.",
+          "Tsitkanou, S.",
+          "Ren, K.",
+          "Jia, L.",
+          "Zhang, Y.-J.",
+          "Wei, W.",
+          "Rutkove, S. B.",
+          "Tian, F."
+        ],
+        "abstract": "Amyotrophic lateral sclerosis (ALS) is characterized by selective motor neuron degeneration and cytoplasmic accumulation of TDP-43, yet the cellular stresses contributing to these pathological features remain unclear. Here we identify a link between iron-associated stress and TDP-43 pathology in vulnerable motor neurons. Analysis of human ALS/frontotemporal dementia (FTD) single-nucleus transcriptomic data, combined with single-cell foundation-model approaches, revealed distinct redox and lipid metabolic programmes associated with corticospinal motor neuron vulnerability and identified C/EBP{gamma} as a candidate regulator. In the rNLS8 mouse model of TDP-43 proteinopathy, vulnerable corticospinal motor neurons exhibited reduced expression of the lipid hydroperoxide-detoxifying enzyme GPX4 relative to neighbouring cell populations following doxycycline withdrawal. Pharmacological perturbation of cellular antioxidant defences induced cytoplasmic TDP-43 mislocalization and nuclear-envelope abnormalities in cultured cells, both of which were attenuated by ferrostatin-1. Furthermore, antisense oligonucleotide-mediated suppression of C/EBP{gamma} reduced stress-associated TDP-43 mislocalization in cultured cells and human induced pluripotent stem cell-derived motor neurons. Together, these findings identify lipid peroxidation-associated stress as a potential contributor to TDP-43 pathology and implicate C/EBP{gamma} in modulating neuronal responses to oxidative damage, providing insight into the molecular basis of selective motor neuron vulnerability in ALS.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770603v2",
+        "reasons": [
+          "关键词『amyotrophic lateral sclerosis』(命中title)"
         ],
         "is_new": true
       },
@@ -55,25 +233,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771569v1",
         "reasons": [
           "关键词『amyloid』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.07.771975",
-        "title": "Genetically defined dopamine neuron subpopulations differentially modulate movement across timescales",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-09",
-        "is_early_access": true,
-        "authors": [
-          "He, Q.",
-          "Quinn, K.",
-          "Awatramani, R.",
-          "Dombeck, D. A."
-        ],
-        "abstract": "Dopamine reinforces movements over long timescales, but whether it can also modulate movement on the rapid, moment-to-moment timescale remains controversial. Previous research using dopamine neuron optogenetic activation arrived at different conclusions, some finding more canonical slower reinforcement-like effects and others finding the controversial rapid modulation of movements. Aberrant over-stimulation or incorrectly timed stimulation is often used to explain the rapid effects as non-physiological, but an emerging, alternative explanation posits that dopamine neurons exist as a heterogeneous population with different subpopulations defined by unique functions, projections and molecular expression patterns. However, the causal effects of rapid manipulation of different dopamine genetic subpopulations on movement is currently unknown. Here, we show that physiologically calibrated optogenetic stimulation of Anxa1+ or Calb1+ substantia nigra pars compacta (SNc) neurons, two key genetically defined subpopulations of dopamine neurons, at movement onset have unique effects on self-initiated movement, each largely aligning with the different previous research results. Anxa1+ subpopulation activation at onsets rapidly biased animals towards locomotion by increasing locomotion probability, consistent with the previous rapid effects, whereas Calb1+ subpopulation activation did not rapidly bias animals towards locomotion and instead shortened the time to the next onset, consistent with action reinforcement-like effects. Our findings reconcile previously conflicting results and now definitively establish (Anxa1+) dopamine neurons as a moment-to-moment modulator of movement. More broadly, our results indicate that dopamine genetic subpopulations engage distinct basal ganglia circuits to influence different aspects of motor behavior, a framework that may inform the understanding of motor symptoms in Parkinson's disease.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771975v1",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
         ],
         "is_new": true
       },
@@ -157,6 +316,32 @@
         "is_new": true
       },
       {
+        "doi": "10.64898/2026.04.26.720907",
+        "title": "Hyperconnectivity, network segregation and altered dynamic state occupancy in two amyloid mouse models",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-09",
+        "is_early_access": true,
+        "authors": [
+          "Grudny, M. M.",
+          "Rodriguez, N.",
+          "Murdy, T. J.",
+          "Simon, Z. D.",
+          "Vo, Q.",
+          "Li, W.",
+          "Burns, M. R.",
+          "Lamb, D. G.",
+          "Kaczorowski, C. C.",
+          "Chakrabarty, P.",
+          "Febo, M."
+        ],
+        "abstract": "Alzheimer's disease (AD) alters both static and dynamic functional connectivity. In the present study, we examined the effect of beta-amyloid (A{beta}) on static and dynamic functional connectivity in two transgenic (TG) mouse strains with familial AD mutations that result in brain A{beta} plaque deposition, the TgCRND8 and 5XFAD. Comparisons were made to non-transgenic (NTG) background strains matched by age and sex to TG groups (young, 6-9 months; middle age 15-19 months; and a 21+ month NTG aged group). Functional magnetic resonance images (fMRI) were collected on an 11.1 Tesla scanner and dynamic functional connectivity was assessed using three sliding-window-free methods. These included the analysis of state functional connectivity using a Gaussian Hidden Markov Model (HMM), state-free time-varying conditional correlation (fMRI signal coupling) and conditional variance ('volatility') using Dynamic Conditional Correlation-Generalized Autoregressive Conditional Heteroscedasticity (DCC-GARCH), and complex principal components analysis (complex PCA) to assess global fMRI signal propagation. Middle age TG mice showed increased network-wide functional connectivity, with higher network strength and transitivity (network segregation) and, in some comparisons, lower global efficiency. In addition, HMM state fractional occupancy and mean dwell time significantly differed as a function of A{beta}. Time-varying DCC-GARCH fMRI signal coupling and volatility did not differ between groups nor did global propagation patterns assessed with complex PCA. Our results indicate that A{beta} is associated with increased static functional connectivity across cortical and subcortical regions and this in turn is associated with a more segregated, low efficiency network. HMM brain state occupancy diverged between TG and NTG mice, suggesting the possibility of differential stability of state dynamics in the presence of A{beta}.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.26.720907v6",
+        "reasons": [
+          "关键词『Alzheimer、amyloid』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
         "doi": "10.64898/2026.10.08.757683",
         "title": "Cross Study Regulator Activity Analysis Reveals Convergent Programs in alpha Synuclein PFF Models of Parkinson Disease",
         "journal": "bioRxiv · Neuroscience",
@@ -176,161 +361,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.10.08.757683v2",
         "reasons": [
           "关键词『Parkinson、alpha-synuclein』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.09.18.752305",
-        "title": "Frequency- and amplitude dependent recruitment of locomotor and defensive behaviors by deep brain stimulation of the mesencephalic locomotor region",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-08",
-        "is_early_access": true,
-        "authors": [
-          "Wilhelm, M.",
-          "Hartig, J.",
-          "Faupel, T. C.",
-          "Sun, D.",
-          "Moritz, S. M.",
-          "Signoret-Genest, J.",
-          "Hakimi, F.",
-          "Sodmann, A.",
-          "Schlott, F.",
-          "Knorr, S.",
-          "Tovote, P.",
-          "Ip, C. W.",
-          "Fluri, F.",
-          "Schuhmann, M. K.",
-          "Volkmann, J.",
-          "Blum, R."
-        ],
-        "abstract": "Background: Deep brain stimulation (DBS) of the mesencephalic locomotor region (MLR) has been explored to treat gait disturbances, including freezing of gait in advanced Parkinson's disease (PD). However, clinical benefits have been modest, and adverse effects, including anxiety, have been reported. In contrast, preclinical studies demonstrate beneficial effects of MLR-DBS on locomotion, although stimulation-induced defensive behaviors have also been observed. These findings raise the possibility that MLR subregions engage higher order circuits involved in complex behaviors beyond locomotor control. Methods: We investigated frequency- and amplitude-dependent effects of MLR-DBS in healthy rats. Stimulation-induced behaviors were recorded in an inverse arena and analyzed using semi-supervised and unsupervised approaches applied to 810 video sequences. Neuronal activation was assessed by c-Fos mapping combined with deep-learning-assisted bioimage analysis. Neuronal projections were characterized with AAV-based constructs, optimized for bright labelling of axons. Ascending MLR target regions were identified with tile microscopy of histological brain sections. Results: High-frequency, high-amplitude DBS (80-130 Hz), but not low-frequency stimulation (20-60 Hz), elicited hyperlocomotion interspersed with defensive-like behaviors, whereas low-frequency stimulation promoted immobility. Only high-frequency DBS induced region-specific c-Fos expression within the MLR. Complex behaviors, including hyperlocomotion, rearing, tail rattling, and immobility, were most pronounced when electrode tips located in the cuneiform nucleus (CnF). AAV-based tracing of CaMKII-positive neurons revealed prominent ascending CnF projections to the thalamus, substantia nigra pars compacta, zona incerta, hypothalamus, subthalamic nucleus, and central amygdala (CeA). The CnF-to-CeA projection was independently confirmed by retrograde tracing. Conclusions:: MLR stimulation recruits behavioral response",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.09.18.752305v2",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.04.771431",
-        "title": "Cadmium exposure induces Alzheimer's disease-associated pathology in human cerebral organoid-derived cultures",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-08",
-        "is_early_access": true,
-        "authors": [
-          "Tran, K.",
-          "Feng, L.",
-          "Shah, R.",
-          "Kurkela, M.",
-          "Tuck, T.",
-          "TCW, J.",
-          "Lim, E. T.",
-          "Chan, Y."
-        ],
-        "abstract": "Environmental exposure to cadmium (Cd), a neurotoxic heavy metal, has been associated with Alzheimer's disease (AD). However, the molecular mechanisms through which Cd contributes to AD remain understudied. Here, bulk RNA sequencing identified 4,445 upregulated and 638 downregulated genes when comparing CdCl2-treated with ZnCl2-treated samples. We identified differentially expressed genes primarily involved in responses to toxicity, cell death, metal detoxification and DNA damage repair. We also compared the results against the Genome-Wide Association Study (GWAS) catalog and identified enrichment in genes associated with AD, Amyotrophic Lateral Sclerosis (ALS) and other diseases. Notably, we performed single-cell RNA sequencing, which confirmed the bulk RNA sequencing findings, and identified distinct, cluster-dependent transcriptional signatures associated with AD and ALS. We then assessed AD hallmark biomarkers through flow cytometry and observed an elevation in both monomeric and aggregated A{beta}, as well as tau protein phosphorylated at sites 181 and 217. Besides intracellular assessment, we measured secreted A{beta} and pTau217 in the conditioned media and observed a decrease in the secreted A{beta}42/40 ratio, along with an increase in the pTau217/A{beta}42 ratio. Additionally, in a conditioned media multiplex ELISA screen for 24 targeted AD-associated cytokines and chemokines, we detected a marked decrease in CCL2 concentration upon CdCl2 exposure compared with untreated or ZnCl2-treated samples. Furthermore, we performed a high-throughput proteomic screen and observed increased expression of several proteins, including PAI-1 and MMP-1, which have been implicated in AD. Collectively, these findings demonstrate that Cd exposure directly activates AD molecular pathology and presents a scalable approach in modeling disease-associated toxic exposures with human in vitro systems for development of disease therapies.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771431v1",
-        "reasons": [
-          "关键词『Alzheimer、amyotrophic lateral sclerosis、tau』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.11.30.769734",
-        "title": "Selective APOE ϵ4-associated remodeling of cell-type-specific VEGF transcriptional networks in Alzheimer's disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-08",
-        "is_early_access": true,
-        "authors": [
-          "Wu, Y.",
-          "Travaglini, K. J.",
-          "Menon, V.",
-          "Gabitto, M.",
-          "Kaczorowski, C. C.",
-          "De Jager, P.",
-          "Keene, C. D.",
-          "Schneider, J. A.",
-          "Bennett, D. A.",
-          "Dumitrescu, L.",
-          "Hohman, T. J."
-        ],
-        "abstract": "Vascular endothelial growth factor (VEGF) signaling contributes to neurovascular function and neuroinflammation in Alzheimer's disease (AD), but how APOE {epsilon}4 and sex influence cell-type-specific VEGF transcriptional programs remains unclear. Analyzing 2.6 million single-nucleus transcriptomes from 613 ROS/MAP donors across 24 cortical cell subclasses, we found that most associations between VEGF-family genes and AD endophenotypes were robust to APOE {epsilon}4 adjustment, while two distinct cell-specific regulation patterns emerged. First, microglial FLT1 showed the strongest APOE {epsilon}4-associated elevation irrespective of AD neuropathology and was positively associated with amyloid-{beta} burden regardless of genotype. Although FLT1 was concentrated in a minor microglial state, both associations spanned the major states. Its predicted regulator, the microglial PPARG(+) regulon, was also elevated in carriers, largely mediated by neuropathology. Second, excitatory neuronal SP3(+) activity (predicted target NRP1) was likewise elevated in carriers but showed a strong association independent of neuropathology. Sex showed limited evidence of effect modification. Together, these findings confirm robust associations between multiple VEGF family members and AD, while identifying pathology-linked and genotype-associated routes by which APOE {epsilon}4 engages VEGF signaling across neurons and microglia.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769734v2",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.03.771126",
-        "title": "White-matter diffusivity changes across the Alzheimer's disease spectrum depend little on connection length",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-08",
-        "is_early_access": true,
-        "authors": [
-          "Ethiraj, S.",
-          "Dhara, S.",
-          "Chakraborty, P.",
-          "Banerjee, A.",
-          "Roy, D."
-        ],
-        "abstract": "Healthy ageing and multiple sclerosis affect long-range white-matter connections more than short-range ones, and the myelin-breakdown model of Alzheimer's disease (AD) predicts the same, but whether white-matter change across the AD spectrum depends on connection length has not been tested. We reconstructed structural connectomes from the raw diffusion MRI of 700 Alzheimer's Disease Neuroimaging Initiative (ADNI) participants with one prespecified anatomically constrained tractography pipeline; 589 ADNI-3 participants with a diagnosis at the scan (cognitively normal [CN] 316, mild cognitive impairment [MCI] 176, AD 97) formed the primary sample. Tensor diffusivity sampled along the streamlines of each connection was higher in MCI and AD than in CN in all nine functional networks, and fractional anisotropy was lower in AD in six. Over all connections, effects on short- and long-range connections did not differ in any contrast and were equivalent within a post hoc margin of +/-0.05 in Cliff's delta; analysed continuously, length trends were small and mixed: diffusivity effects leaned towards shorter connections, significantly after correction in the limbic network, whereas whole-brain FA effects leaned towards longer connections without surviving correction, and the direction of the whole-brain trends depended on how length was measured. The absence of a short-long difference held under scanner harmonisation, matching, a second parcellation, and streamline-based length; after atrophy and lesion adjustment, the CN-AD and MCI-AD differences were still small (short minus long mean |delta| -0.031 and -0.036) but leaned towards larger long-range effects, and their intervals only just included zero. Connections much stronger than expected for their length (exceptions to the exponential distance rule) formed a stable core of 193 edges shared across participants, and the coverage tended to be lower in AD, a difference accounted for by overall connectivity and no larger than f",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771126v1",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.06.771669",
-        "title": "Repopulated Myeloid Cells Ultimately Lose Their Capacity to Intervene Against Entrenched Limbic Proteinopathy",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-08",
-        "is_early_access": true,
-        "authors": [
-          "Abbas, M.",
-          "Salgar, P. C.",
-          "Coni, J. J.",
-          "Jhaveri, J. R.",
-          "Mistretta, V. G.",
-          "Lochie, B. G.",
-          "Lu, L.",
-          "Landes, R. E.",
-          "Jancay, K. T.",
-          "Basudkar, V. S.",
-          "Singh, V. R.",
-          "O'Donnell, L. A.",
-          "Chen, J.",
-          "Luk, K. C.",
-          "Hu, X.",
-          "Leak, R. K."
-        ],
-        "abstract": "Background: Transient CSF1R antagonism depletes mononuclear phagocytes followed by repopulation/rejuvenation of myeloid cells, including microglia. However, it is unclear if boosting microgliogenesis serves as a therapeutic intervention when initiated after neurological deficits appear in animal models. The objective was to evaluate transient CSF1R inhibition with PLX5622 after behavior deficits and proteinopathic aggregates emerge in the preformed fibril (PFF) model of limbic alpha-synucleinopathy. Methods: Control or PLX5622 chow was fed for 12 days to 13-month-old mice, five months following PBS or PFF infusions in the caudal olfactory bulb. Six weeks or five months after drug withdrawal, brains were harvested for microscopic, biochemical, flow-cytometric, and Sholl analyses. Published single-cell RNA-seq datasets on murine PLX5622 treatment or human alpha-synucleinopathies were reanalyzed for markers of senescence. Based on that analysis, human and murine olfactory bulb samples were probed for the lysosomal damage marker, galectin-3. Results: Inclusions harboring phosphorylated alpha-synuclein or the autophagy adaptor p62 in PFF mice were diminished six weeks after PLX5622 withdrawal. However, repopulated Iba1+ cells displayed thicker, less complex ramifications, and the beneficial effects of PLX5622 in PFF mice faded five months after withdrawal, by 18.5 months of age. Transient PLX5622 exposure failed to boost Tmem119+ cell engulfment of PFFs or suppress the PFF-induced biochemical insolubility of alpha-synuclein and p62. By 18.5 months of age, PFF infusions elicited neurotoxicity in PLX5622-fed mice. Reanalysis of single-cell RNA-sequencing data in PLX5622-fed mice suggested upregulation of select senescence transcripts (e.g., Cdkn1a, Cdkn2a) within microglia. In human single-cell RNA-sequencing data, Parkinson's disease also upregulated senescence transcripts in microglia. Bulk RNA-sequencing of human olfactory bulbs revealed correlations between LGALS3 tran",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771669v1",
-        "reasons": [
-          "关键词『Parkinson、alpha-synuclein』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2025.02.10.637505",
-        "title": "Molecularly-guided spatial proteomics captures single-cell identity of the healthy and diseased nervous system",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-08",
-        "is_early_access": true,
-        "authors": [
-          "Dutta, S.",
-          "Pang, M.",
-          "Coughlin, G. M.",
-          "Gudavalli, S.",
-          "Popovici, A. C.",
-          "Kordower, J.",
-          "Roukes, M. L.",
-          "Chou, T.-F.",
-          "Gradinaru, V."
-        ],
-        "abstract": "Single-cell spatial proteomics (scSP) holds substantial potential for profiling the nervous system, but molecularly-guided, unbiased scSP has largely focused on peripheral tissues. Here, we optimize scSP to healthy and diseased mammalian brain using molecularly-guided laser capture microdissection and unbiased mass spectrometry. We assess the effects of fixation, marker staining, and sample input on proteome coverage and quantification, benchmarking the workflow with region-specific neuronal proteomes and non-neuronal responses to acute brain injury. Complementary transcriptomic data supports cross-modality comparisons and identification of potential non-neuronal protein signals. Applied to Parkinson's disease, scSP resolves proteomic differences between dopaminergic neuron subpopulations with differential vulnerability and reveals disease-specific disruptions in -synuclein-aggregate-bearing single dopaminergic neurons in a preformed fibril (PFF) mouse model. Finally, we demonstrate its applicability to archival fixed tissue from a non-human primate PD model and human postmortem samples. Together, these findings establish scSP for investigating fundamental neurobiology and the molecular drivers of neurological conditions.",
-        "url": "https://www.biorxiv.org/content/10.1101/2025.02.10.637505v3",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
         ],
         "is_new": true
       }
