@@ -1,10 +1,113 @@
 {
-  "date": "2026-12-13",
-  "total": 10,
+  "date": "2026-12-14",
+  "total": 7,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.04.771423",
+        "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-13",
+        "is_early_access": true,
+        "authors": [
+          "Li, Z.",
+          "Huang, Y."
+        ],
+        "abstract": "Single-cell brain atlases enable Alzheimer's disease (AD) drug repurposing through a three-step chain: model disease from donor transcriptomes, extract gene-level weights as a disease signature, and search for compounds whose transcriptional effects reverse it. However, classifiers trained purely for prediction can assign large, sign-inverted weights to genes that merely cancel correlated noise, making a harmful compound look like a therapeutic candidate. We present RescueNet, a four-stage framework built on forward consistency: a gene's weight is retained only when its sign agrees with how that gene's expression actually changes with disease. In Stage 1 (disease modeling), pooling all genotypes with APOE4 allele count as an input reaches 0.842 cross-validated and 0.801 held-out-cohort AUROC (0.838 and 0.793 when combined with Geneformer V2 embeddings, which lead held-out-cohort APOE4-carrier transfer at 0.762). In Stage 2 (gene attribution), estimating each cell type's gene weights from Geneformer-predicted disease severity in the remaining cell types makes gene rankings 2.6 more reproducible across cohorts (Spearman 0.564 vs. 0.221), while a sign-agreement filter corrects the input gradients of a 12-network ensemble trained on diagnosis and neuropathology. In Stage 3 (perturbation translation), mapping compound signatures from cancer cell lines to neural and gliosarcoma cells before scoring improves agreement with measured responses 1.42-2.15x over direct transfer. In Stage 4 (multi-endpoint evaluation), without using clinical outcomes during training, sign-agreement filtering lifts separation of protective from risk-associated drugs against electronic health record (EHR)-derived AD risk from 0.46 to 0.67 AUROC (p=0.003), matching models trained directly on EHR outcomes (0.666-0.682) and scoring above official CMap (0.67 vs. 0.55 on 90 matched drugs).",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771423v2",
+        "reasons": [
+          "关键词『Alzheimer』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.08.28.747944",
+        "title": "Spatially-resolved molecular profiling reveals region-specific and TDP-43-independent senescence-associated signatures in ALS motor neurons",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-13",
+        "is_early_access": true,
+        "authors": [
+          "Doyle, P. H.",
+          "Kazempour Dehkordi, S.",
+          "Orr, T. C.",
+          "Sun, X.",
+          "Pater, M. S.",
+          "Renganathan, A.",
+          "Park, A. J.",
+          "Kamal, T. A.",
+          "Ly, C. V.",
+          "Arnold, F. J.",
+          "Orr, M."
+        ],
+        "abstract": "Motor neuron dysfunction in amyotrophic lateral sclerosis (ALS) can precede cell death, yet the molecular states underlying neuronal persistence are poorly understood. We integrated targeted bulk transcriptomics and single-neuron spatial proteomics across motor cortex and spinal cord from 36 donors. Profiling ~630 proteins in ~2,900 neurons revealed convergent cell-cycle and senescence-associated signatures in spinal cord neurons from ALS cases with and without phosphorylated TDP-43 (pTDP-43) pathology, despite a nearly fourfold difference in disease duration; this convergence was not evident in bulk tissue. Within individuals, proteomic heterogeneity was associated with anatomical location, pTDP-43 abundance and TDP-43 localization. Cytoplasmic TDP-43 accumulation, rather than nuclear depletion alone, was associated with elevated senescence-associated signatures and altered proteostasis. These findings suggest that distinct pathological insults converge on shared stress responses shaped by protein aggregation, implicating senescence-associated states in persistent motor neuron dysfunction in ALS.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.08.28.747944v2",
+        "reasons": [
+          "关键词『amyotrophic lateral sclerosis』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.10.19.760151",
+        "title": "Alpha-synuclein and neuromelanin converge to promote Parkinsons disease pathology",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-13",
+        "is_early_access": true,
+        "authors": [
+          "Nicolau-Vera, A.",
+          "Gonzalez-Sepulveda, M.",
+          "Cladera-Sastre, J. M.",
+          "Cuadros, T.",
+          "Parent, A.",
+          "Roch, G.",
+          "Marongiu, J.",
+          "Huynh, B.",
+          "Mahabadian, A. A.",
+          "Su, F.",
+          "Chatterton, Z.",
+          "Hoyo, J.",
+          "Laguna, A.",
+          "Fu, Y.",
+          "Halliday, G.",
+          "Vila, M."
+        ],
+        "abstract": "Parkinsons disease (PD) is defined by the preferential degeneration of neuromelanin (NM)-containing dopamine-producing neurons in the substantia nigra (SN), accompanied by intraneuronal inclusions rich in alpha-synuclein (aSYN). However, the mechanistic relationship between NM accumulation and aSYN pathology remains unclear. Here, we reveal a bidirectional pathogenic relationship between aSYN and NM. In human post-mortem midbrain tissue, ventral nigral neurons with high NM content display increased aSYN mRNA expression and are preferentially lost in PD. In a rat model that recapitulates age-dependent, human-like NM accumulation via targeted tyrosinase (TYR) expression, co-expression of aSYN accelerates NM buildup, enhances aSYN oligomerization, and aggravates nigrostriatal degeneration. Mechanistically, aSYN oligomerization in NM-producing rats decreases vesicular dopamine storage and impairs vesicle fusion with the plasma membrane, increasing cytosolic dopamine availability for oxidation into NM. Together, these findings support a pathogenic feedback loop in which elevated aSYN accelerates NM synthesis through disrupted dopamine compartmentalization, while NM accumulation further promotes aSYN aggregation and neuronal loss. This aSYN-NM axis may underlie the preferential vulnerability of pigmented nigral neurons in PD and provide a mechanistic framework for the development of future targeted therapeutics.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.10.19.760151v3",
+        "reasons": [
+          "关键词『Parkinson、alpha-synuclein』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.1101/2025.06.03.657460",
+        "title": "Parkinson's disease-vulnerable and -resilient dopamine neurons display opposite responses to excitatory input",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-13",
+        "is_early_access": true,
+        "authors": [
+          "Hadjas, L. C.",
+          "Saint-Pierre, M.",
+          "Xia, M.",
+          "Kollman, G. J.",
+          "Garcia, A.",
+          "Linderhof, L.",
+          "Mansur, S.",
+          "Goyal, L.",
+          "Lim, B.",
+          "Lee, E. B.",
+          "Cicchetti, F.",
+          "Awatramani, R.",
+          "Hollon, N. G.",
+          "Hnasko, T. S."
+        ],
+        "abstract": "Substantia nigra (SN) dopamine neurons are essential for motor control and selectively degenerate in Parkinson's disease (PD). However, SN dopamine neurons are molecularly heterogeneous. Molecularly defined dopamine subtypes display marked differences in PD vulnerability, and distinct anatomical projections, physiological properties, and functional roles have been identified in animal models. Here, we show that the subtype marker ANXA1, previously identified in mice, labels a ventral-tier dopamine population in human SN, and that this population is profoundly depleted in human PD. We next used mice to test how vulnerable and resilient dopamine subtypes respond to excitatory inputs. Optogenetic stimulation of subthalamic nucleus (STN) and pedunculopontine nucleus (PPN) glutamatergic inputs to SN evoke differential dopamine responses across striatal targets: increased release in the tail of the striatum (TS), but inhibition followed by rebound in dorsolateral striatum (DLS). Correspondingly, this stimulation excites PD-resilient Vglut2+ dopamine neurons but suppresses vulnerable Anxa1+ dopamine neurons. Finally, STN and PPN afferents robustly recruit SN GABAergic neurons, whose direct activation suppresses striatal dopamine release and recapitulates DLS rebound dynamics. These findings demonstrate that dopamine subtypes are embedded in distinct functional networks and point to local feedforward inhibition as a mechanism differentially shaping vulnerable and resilient dopamine subcircuits.",
+        "url": "https://www.biorxiv.org/content/10.1101/2025.06.03.657460v2",
+        "reasons": [
+          "关键词『Parkinson』(命中title)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.09.772585",
         "title": "Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study",
@@ -54,200 +157,35 @@
         "is_new": true
       },
       {
-        "doi": "10.64898/2026.12.02.770918",
-        "title": "Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease",
+        "doi": "10.64898/2026.12.11.772613",
+        "title": "Evolution of Age-Related Brain Iron Accumulation: Exploring a Potential Factor in Human-Specific Vulnerability in Neurodegeneration",
         "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
+        "published_online": "2026-12-12",
         "is_early_access": true,
         "authors": [
-          "Ip, C. W.",
-          "Madiha, S.",
-          "Hofman, K.",
-          "Klein, D.",
-          "Chen, J.",
-          "Chen, W.",
-          "McFleder, R.",
-          "Knorr, S.",
-          "Koprich, J.",
-          "Brotchie, J.",
-          "Volkmann, J."
+          "Schmieder, A.",
+          "Büttner, F.",
+          "Bazin, P.-L.",
+          "Eraj, L.",
+          "Pine, K. J.",
+          "Lipp, I.",
+          "Chauvel, M.",
+          "EBC Consortium,",
+          "McElreath, R.",
+          "Jäger, C.",
+          "Falkenberg, G.",
+          "Brückner, D.",
+          "Alagöz, G.",
+          "Fisher, S. E.",
+          "Crockford, C. E.",
+          "Wittig, R. M.",
+          "Weiskopf, N.",
+          "Kirilina, E."
         ],
-        "abstract": "Subthalamic nucleus deep brain stimulation (STN-DBS) is an established therapy for Parkinson disease, but whether it can modify the underlying neurodegenerative process remains unresolved. Using a delayed-start design in a progressive AAV1/2-A53T alpha-synuclein rat model, we tested whether the timing of STN-DBS determines its capacity to alter disease course. Early and late stimulation improved motor performance and reaching kinematics compared with sham stimulation during active treatment, demonstrating symptomatic efficacy at both intervention stages. . However, only early STN-DBS-initiated before overt motor deficits emerged-produced behavioral recovery that persisted after a 29-day washout. In addition, early stimulation preserved nigral dopaminergic neurons and striatal terminals, restored dopamine homeostasis, reduced -synuclein pathology, and increased autophagy-associated marker expression, whereas late stimulation failed to protect the nigrostriatal system. This sustained early-treatment advantage, despite equivalent cumulative stimulation, satisfies criteria for disease modification. Our findings define a critical therapeutic window for DBS and support early circuit-based intervention as a disease-modifying strategy in synucleinopathy.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770918v2",
+        "abstract": "No other species, including non-human great apes, suffers from neurodegeneration and related cognitive decline to the extent seen in humans. There is increasing evidence that this is not solely due to our longer lifespan but that additional factors render the human brain more vulnerable to degeneration. A major risk factor for human neurodegenerative diseases including most prevalent Alzheimer's and Parkinson's diseases is \"brain rusting\" - the age-related accumulation of iron promoting oxidative stress. Subcortical regions accumulate disproportionately high levels of iron in humans, making them particularly vulnerable. It has not previously been studied whether increased subcortical iron accumulation is a feature of the large, metabolically active human brain or is shared with other hominids. To answer this question, we compared the regional patterns and lifespan dynamics of subcortical iron accumulation in humans and chimpanzees combining ultra-high-field quantitative MRI with X-ray fluorescence microscopy in ethically sourced post mortem chimpanzee brains. We observed human-like inter-regional distribution of subcortical iron in our closest living relatives, differing from more distantly related primates. However, iron accumulation rates differed significantly between humans and chimpanzees: in humans, iron levels increased more rapidly with age, resulting in higher concentrations earlier in adulthood. Sex-specific analysis revealed a strong difference between species: female chimpanzees showed higher iron levels than males, a difference not detected in humans. These findings suggest that accelerated subcortical iron accumulation may be an evolutionarily recent feature of human brain aging and that the human brain may experience greater lifetime exposure to iron-mediated oxidative stress, potentially increasing its vulnerability to neurodegeneration.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772613v1",
         "reasons": [
-          "关键词『Parkinson、alpha-synuclein』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.09.772592",
-        "title": "Targeting astrocytic TGF-β signaling ameliorates age-associated metabolic dysfunction and Alzheimer's disease-like pathology",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
-        "is_early_access": true,
-        "authors": [
-          "Li, Y.",
-          "Huijuan, H.",
-          "Sooryateja, S.",
-          "Yuxin, Y.",
-          "Kong, L.",
-          "Zhang, N.",
-          "Li, M.",
-          "Xue, B.",
-          "Smith, W."
-        ],
-        "abstract": "Brain aging is accompanied by cognitive decline and amyloid-{beta} (A{beta}) accumulation, but the upstream drivers remain unclear. Here, we investigated whether elevated astrocytic transforming growth factor-{beta} (TGF-{beta}) signaling contributes to age-related cognitive impairment, amyloid pathology, and metabolic dysfunction. In aged mice, intracerebroventricular infusion of the TGF-{beta}-neutralizing antibody 1D11 reduced SMAD2/3 phosphorylation, improved locomotion and memory, increased c-Fos expression, and lowered cortical and hippocampal A{beta} deposition and A{beta}40/42 levels. Aged brains showed increased SMAD2/3 occupancy at the BACE1 promoter, linking TGF-{beta} signaling to amyloidogenic amyloid precursor protein (APP) processing. Human hippocampal transcriptomics and mouse brain immunostaining identified astrocytes as a major site of age-associated TGF-{beta} pathway activation, marked by elevated TGF-{beta} receptor type II (T{beta}RII) and pSMAD2/3. Astrocyte-specific T{beta}RII knockout improved cognition and reduced A{beta} accumulation in aged mice. Both 1D11 treatment and astrocytic T{beta}RII deletion restored glucose consumption, lactate production, and ATP levels. In primary mouse astrocytes, TGF-{beta} dose-dependently impaired glucose uptake, ATP production, and mitochondrial complex I activity while increasing reactive oxygen species; the TGF-{beta} receptor inhibitor SB431542 rescued these defects. Together, these findings demonstrate that elevated astrocytic TGF-{beta} signaling disrupts brain energy metabolism and promotes cognitive decline and A{beta} accumulation during aging, representing a potential therapeutic target.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772592v1",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.09.772512",
-        "title": "Autophagy deficiency aggravates tau pathology and leads to formation of tau fibrils, atrophies and memory impairment",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
-        "is_early_access": true,
-        "authors": [
-          "Shimozawa, M.",
-          "Miranda Fernandes, S.",
-          "Mayer, J.",
-          "Nitz, L.",
-          "Krekoukia, E. M.",
-          "Komaki, Y.",
-          "Giantzaklidis, A.",
-          "Tsiukalo, L.",
-          "Bergquist, J.",
-          "Fujita, M.",
-          "van den Busch, L.",
-          "Dunca, D.-D.",
-          "Picciau, F.",
-          "Berger, E.",
-          "Sakai, S.",
-          "Chikaraishi, M.",
-          "Sartori, L.",
-          "Nilsson, P."
-        ],
-        "abstract": "Tau pathology is a common neuropathological feature of several neurodegenerative diseases and, together with amyloid-{beta} (A{beta}) pathology, contributes to Alzheimer's disease (AD). Mislocalization and hyperphosphorylation of tau promote the formation of intracellular neurofibrillary tangles (NFTs), a pathological hallmark of AD. Autophagy is a lysosomal degradation pathway that maintains cellular homeostasis by removing damaged organelles and toxic protein aggregates. In AD brains, autophagy is impaired, resulting in the accumulation of autophagic vacuoles in neurons and dystrophic neurites. To elucidate the role of neuronal autophagy in tau metabolism in vivo and to examine potential sex-dependent effects, we generated a tauopathy mouse model with excitatory neuron-specific autophagy deficiency by crossing Atg7 conditional knockout mice with human P301L tau transgenic mice. Tau pathology was evaluated at 6 months of age using immunofluorescence staining, biochemical analysis of sarkosyl fractions, electron microscopy, and phosphoproteomics. Autophagy deficiency increased tau pathology, promoted the accumulation of insoluble tau species, and enhanced tau fibril formation, with more pronounced effects in male mice. Furthermore, autophagy-deficient tauopathy mice exhibited increased astrogliosis, reduced dendritic spine density, and brain atrophies, indicating that autophagy deficiency exacerbates neurodegenerative changes associated with tau pathology. Behavioral analyses revealed reduced anxiety-like behavior in both sexes and impaired contextual memory in female mice. Collectively, these findings demonstrate a protective role for neuronal autophagy in limiting tau pathology and reveal sex-dependent effects of autophagy deficiency on pathological and functional outcomes in vivo.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772512v1",
-        "reasons": [
-          "关键词『Alzheimer、tau、amyloid』(命中abstract/title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.04.771423",
-        "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
-        "is_early_access": true,
-        "authors": [
-          "Li, Z.",
-          "Huang, Y."
-        ],
-        "abstract": "Single-cell brain atlases enable Alzheimer's disease (AD) drug repurposing, yet classifiers often assign sign-flipped weights to noise-canceling suppressor genes, inverting rankings. We present RescueNet, a four-stage, forward-consistent framework spanning seven cohorts (745 donors) and 2,082 multi-task donors. Forward consistency ensures machine-learning gene weights match the true biological direction of gene changes in AD rather than classifier suppressor artifacts. First, APOE4-dose pooling beats stratification in 20/20 repeats (0.828 CV, 0.809 carrier; 0.774 cross-cohort AUROC vs. 0.651/0.670 demographics+APOE4). Second, auditing Geneformer V2 (140,999 cells; 18,990 exact deletions) exposes low rank, out-of-cohort collapse (0.962 to 0.160), and near-orthogonal linearizations (0.122 cosine). Instead, leave-one-cell-type-out meta-analysis boosts four-cohort stability 4.2x and enriches 6/7 raw CRISPRi tau screens (0/7 expression-adjusted FDR, yet a ~2-SD neuronal-vs.-glial shift; top-25% expressed p = 0.029). Meanwhile, Haufe concordance rescues 316-drug electronic health record (EHR) AUROC (0.462 to 0.569, p = 0.002; protective-vs.-risk 0.742; non-oncology 0.748; 0.736 vs. 0.552 CMap, p = 0.033). Finally, dual-form Ridge improves cancer-to-CNS translation (1.42x-2.15x) with mixed downstream transfer (nominal gliosarcoma pTau rho = +0.237, q > 0.05). Without clinical or screen supervision, RescueNet matches or exceeds EHR-supervised linear baselines (0.666-0.682 protective-vs.-risk CV).",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771423v1",
-        "reasons": [
-          "关键词『Alzheimer、tau』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.08.772279",
-        "title": "Paired single nucleus multiome analysis identifies disrupted cis-regulatory networks in the substantia nigra of donors with Parkinsons Disease and Lewy Body Dementia",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
-        "is_early_access": true,
-        "authors": [
-          "Catching, A.",
-          "Jiang, R. Y.",
-          "Weller, C.",
-          "Bromberek, S.",
-          "Hu, F.",
-          "Auluck, P. K.",
-          "Rawlinson, B.",
-          "DeTure, M.",
-          "Andersh, K. M.",
-          "Teich, A.",
-          "Engelberg-Cook, E.",
-          "Dickson, D. W.",
-          "Marenco, S.",
-          "Nalls, M. A.",
-          "Singleton, A. B.",
-          "Cookson, M. R.",
-          "Reed, X."
-        ],
-        "abstract": "Parkinsons disease (PD) and Lewy Body Dementia (LBD) are both progressive neurodegenerative diseases characterized by the presence of Lewy bodies in the brain. PD is primarily a movement disorder in which the substantia nigra (SN) shows significant degeneration of dopaminergic neurons, while LBD is a form of dementia that can include parkinsonian features, but primarily affects the cerebral and limbic cortices. Despite both diseases having accumulation of a-synuclein, the SN has not been extensively studied at the single cell level in LBD, and PD studies have been relatively small due to the scarcity of tissue. In this study we generated paired single-nuclei gene expression plus chromatin accessibility in the substantia nigra, across 34 PD, 73 LBD, and 71 neurotypical controls to examine the cellular and molecular signatures associated with each disease. We characterized the gene expression and chromatin accessibility of 588,000 high quality nuclei spanning 12 broad cell types, and identified enriched transcription factor binding motifs by cell type and disease state. These data were used to interrogate known disease associated genes, SNCA and LRRK2, where we show in vivo support for cell-type restricted cis-regulatory networks across 177 donors. Analysis of differentially expressed genes by diagnosis identified dysregulation of thousands of genes across PD and LBD, including some overlapping genetic risk loci. Motif-gene correlations in astrocytes showed disease associated shifts in gene regulatory networks and nominated members of the AP-1 transcription factor complex as drivers of expression changes. This study explores the power of single nuclei multiome data to dissect the molecular pathology of neurodegeneration and providing genomic context for predicted risk genes, allowing for better integration with GWAS results and understanding of these complex diseases.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772279v1",
-        "reasons": [
-          "关键词『Parkinson、neurodegeneration』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.10.772530",
-        "title": "Single-cell regulatory networks reveal convergent transcriptional mechanisms in Parkinson's and Alzheimer's disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
-        "is_early_access": true,
-        "authors": [
-          "Shar, N. A.",
-          "Strohbuecker, S.",
-          "Murphy, D.",
-          "Kia, D. A.",
-          "Brenton, J. W.",
-          "Lee, S. F.",
-          "Ryten, M.",
-          "Gandhi, S.",
-          "Wood, N. W."
-        ],
-        "abstract": "Gene regulation is fundamental to maintaining cellular homeostasis and normal biological function. Gene regulatory networks (GRNs) provide a framework for understanding how transcription factors (TFs) and cis-regulatory elements (CREs) coordinate gene expression and how disruption of these regulatory interactions may contribute to neurodegenerative disease. Here, we constructed a cell-type-specific, enhancer-based GRN for human excitatory neurons using single-nucleus multiome data to define regulatory relationships between TFs, CREs, and target genes. The excitatory-neuron GRN comprised 31,300 significant regulatory associations connecting 50 TFs, 6,737 candidate CREs, and 7,024 target genes. To investigate the relevance of these regulatory networks to neurodegeneration, we integrated the GRN with genome-wide association study (GWAS) data and disease-associated differential gene expression datasets from Parkinson's disease (PD) and Alzheimer's disease (AD). Within the PD network, we identified regulatory connections for 68 differentially expressed genes, including 38 upregulated and 30 downregulated genes. Integration of regulatory, genetic, and experimental evidence prioritised CSK, RUFY1, and IDUA as candidate PD genes. These genes were supported by predicted CRE-gene and TF-gene interactions, together with independent experimental evidence, enabling the generation of testable hypotheses regarding disease-associated regulatory dysfunction. In AD, we identified candidate CREs and TFs associated with 141 disease-relevant genes. Five genes, ZBTB16, DYNC1L1, PTK2B, SP1, and VEGFA, were prioritised based on support from both EPD-validated CRE-gene associations and RegNetwork-supported TF-gene interactions. Among these, SP1 emerged as a prominent regulatory hub, with predicted regulatory relationships involving 35 AD-associated target genes. Notably, members of the SP family of transcription factors, particularly SP1, were implicated in the regulation of genes associate",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772530v1",
-        "reasons": [
-          "关键词『Alzheimer、Parkinson、neurodegeneration』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.10.772869",
-        "title": "Altered neural connectivity of phonatory and articulatory control during speech in Parkinson's disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
-        "is_early_access": true,
-        "authors": [
-          "Huarriz Gurpide, M.",
-          "Malik, H.",
-          "Bose, A.",
-          "Mollaei, F."
-        ],
-        "abstract": "Background: Parkinson's disease disrupts auditory-motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired differently, but their neural correlates remain poorly understood. Objectives: To characterize oscillatory power and connectivity during phonatory and articulatory auditory feedback perturbations in Parkinson's disease, and to determine whether phonation and articulation are altered differently. Methods: We recorded 64-channel electroencephalography while 21 people with Parkinson's disease (12 hours off medication) and 21 age- and sex-matched controls sustained a vowel under altered auditory feedback targeting fundamental frequency (+100, +200 cents shifts) and first formant frequency (+15%, +30% shifts). We used analyses of variance and covariate-adjusted linear mixed-effects models to analyze time-frequency power and weighted phase-lag index connectivity across delta-gamma bands over frontal, central and parietal electrodes. Results: Behavioral responses were heterogeneous in both groups. In Parkinson's disease, left frontopolar-right inferior frontal delta connectivity was higher for fundamental frequency. For first formant frequency, central delta and right fronto-central low-beta connectivity were lower. Each connectivity effect survived correction in one of two models. Weaker parietal beta desynchronization in Parkinson's disease did not survive correction. Conclusions: Parkinson's disease was associated with model-dependent connectivity differences during phonatory and articulatory perturbations. In phonation, higher frontal delta coupling may reflect greater reliance on feedback control involving prefrontal regions; in articulation, lower central delta and fronto-central low-beta coupling may reflect weaker frontal-sensorimotor coordination. These findings provide preliminary evidence that neural coordination during speech feedback control is altered differently for phonation and articulation.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772869v1",
-        "reasons": [
-          "关键词『Parkinson』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.10.773027",
-        "title": "Neutrophil JAK2 modulation improves Alzheimers disease (AD) outcomes in 3xTg female while worsening outcomes in 3xTg male.",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-11",
-        "is_early_access": true,
-        "authors": [
-          "Feldmann, J. W.",
-          "Woods, C.",
-          "McGinnis, F.",
-          "Tiu, A.",
-          "Sati, N.",
-          "King, C.",
-          "Weng, E.",
-          "Coulibaly, A. P."
-        ],
-        "abstract": "Neutrophils infiltrate the AD brain, contributing to blood-brain barrier disruption and neuroinflammation. Neutrophil depletion was shown to improve AD pathology. Our lab has recently shown that neutrophils from AD mice have impaired function; a phenomenon observed in neutrophils isolated from AD patients. Recently, we have demonstrated that JAK2 activation is important for various neutrophil functions, including migration, activation, and cytokine production. The goal of this study was to determine if the modulation neutrophil activity via JAK2 activation will alter AD progression. Using bone marrow chimeras, we generated a 3xTg mouse with constitutive activation of JAK2 in neutrophils. These mice were longitudinally assessed until 15 months of age using magnetic resonance imaging (MRI), y-maze (for cognitive impairment), and histologically (at endpoint). Under normal conditions, 3xTg females show attrition from 6 months of age with only 15% of mice reaching 15 months. 3xTg mice show attrition from 12 months of age with 70% of mice reaching 15 months. Constitutive neutrophil JAK2 activation reversed this sex-based survival bias leading to better survival in female mice (80% of mice reaching 15 months of age) and early attrition in male mice (starting at 5 months of age and only 40% of mice reaching 15 months of age). MRI analysis showed improved whole brain volume of female 3xTg mice with JAK2 activation. The Y-maze indicated improved spatial memory performance in all 3xTg mice with neutrophil JAK2 activation at 15 months of age. Histological assessment showed increase myelin, axonal and oligodendrocyte density in 3xTg mice with JAK2 activated neutrophils. Further histological characterization showed the presence of neutrophil particles (majority below 100 um2). JAK2 activation in neutrophils led to decreased AB; and increased neutrophil particles in the 3xTg mouse. Morphological characterization showed increased sum of intersection and maximum radius of processes ",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
+          "关键词『Alzheimer、Parkinson、neurodegeneration』(命中abstract/title)"
         ],
         "is_new": true
       }
