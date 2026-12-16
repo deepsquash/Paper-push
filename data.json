@@ -1,10 +1,50 @@
 {
-  "date": "2026-12-15",
-  "total": 17,
+  "date": "2026-12-16",
+  "total": 18,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.14.773939",
+        "title": "Facial morphometric shift in Cuban men with Parkinson's disease: a pilot case-reference study",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-16",
+        "is_early_access": true,
+        "authors": [
+          "Dominguez, A.",
+          "Martinez-Diaz, Y.",
+          "Mendez-Vazquez, H.",
+          "Carricarte, C.",
+          "Pedroso, I.",
+          "Gonzalez, A."
+        ],
+        "abstract": "Facial morphometry (FM) is a polygenic trait that reflects part of an individual's genetic architecture. Genes involved in facial development have been associated with neurodegenerative diseases and cancer, suggesting that FM profiles could serve as early risk markers. Here we explore whether patients with Parkinson's disease (PD) are distributed non-randomly across the morphometric groups of the Cuban population. We compared 290 men with confirmed idiopathic PD (682 ID photographs) born between 1940 and 1960 against a reference of 100,000 Cuban men of the same birth cohort. From 68 Dlib facial landmarks we computed 24 distances normalized by inter-ocular distance, projected them onto the first five principal components of the reference and assigned them to a 5 x 3 grid of cells. After applying quality filters to both groups, the primary analysis included 253 patients (574 photographs). Cases showed a moderate shift toward high PC1 (+0.97; 0.33 standard deviations; p = 2.3 x 10^7 ) and low PC2 (-0.37; -0.15 standard deviations; p = 0.017). Cell 4 was underrepresented (RR 0.64; 95 % CI 0.48 - 0.85; pBonf. = 0.014) and cell 6 overrepresented (RR 1.35; 95 % CI 1.10 - 1.65; pBonf. = 0.111); the global 15-cell test gave p = 0.048. Individual separation was modest (AUC 0.60). The cell 4 deficit is the most solid finding; the cell 6 excess is consistent but the study lacks the power to confirm it. Sensitivity analyses (per-patient mean scores and all photographs) confirmed the direction and magnitude of the shift; the all-photographs analysis is interpreted descriptively because of pseudoreplication. These preliminary results support the working hypothesis but do not yet constitute a diagnostic tool.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773939v1",
+        "reasons": [
+          "关键词『Parkinson』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.14.773986",
+        "title": "Progranulin deficiency impairs postnatal maturation of thalamic inhibitory neurons and alters disease-relevant behaviors",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-16",
+        "is_early_access": true,
+        "authors": [
+          "Li, H.",
+          "Bass, R.",
+          "Brantley, A.",
+          "Xu, B."
+        ],
+        "abstract": "Heterozygous loss-of-function mutations in the GRN gene cause progranulin haploinsufficiency and frontotemporal dementia (FTD), which is characterized by selective neurodegeneration in the frontal and temporal lobes and behavioral abnormalities. Although thalamocortical dysfunction has been documented in patients with FTD and in mouse models, the early cellular alterations underlying this dysfunction remain poorly understood. Here, we show that progranulin deficiency disrupts the postnatal development of parvalbumin (PV)-expressing inhibitory neurons in a region-specific manner. Both Grn+/- and Grn-/- mice exhibit reduced PV-positive neuron density in the thalamic reticular nucleus (TRN), auditory cortex, and inferior colliculus, with sex-dependent effects in the auditory regions. In the TRN, these deficits emerge during early postnatal development and persist into adulthood. Genetic labeling of GABAergic neurons reveals that PV expression is reduced by approximately 50% in both mutant genotypes, whereas overall GABAergic neuron density is modestly reduced in Grn-/- mice but remains unchanged in Grn+/- mice. Furthermore, progranulin deficiency alters GABAergic neuron density and the proportion of somatostatin-expressing neurons in specific TRN subregions, suggesting disrupted neuronal maturation and neurochemical organization. These neuronal abnormalities are associated with increased susceptibility to convulsant-induced seizures in juvenile Grn+/- and Grn-/- mice and increased impulsivity-like behavior in Grn+/- mice at 6 months of age. Together, our findings identify region-specific impairments in inhibitory neuron development as previously unrecognized early alterations associated with progranulin deficiency and suggest that these developmental abnormalities may establish a vulnerability to subsequent circuit dysfunction and behavioral impairments in FTD caused by progranulin haploinsufficiency.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773986v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.11.772975",
         "title": "Single-cell transcriptomic profiling of the developing human cortex in 22q11.2 deletion syndrome",
@@ -104,6 +144,78 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772890v1",
         "reasons": [
           "关键词『Alzheimer、neurodegeneration、amyloid』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.12.773573",
+        "title": "Movement-induced changes in subthalamic stimulation-evoked recurrent neural activity",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-15",
+        "is_early_access": true,
+        "authors": [
+          "Franco-Vergara, A.",
+          "Crompton, D.",
+          "Steiner, L. A.",
+          "Sumarac, S.",
+          "Hutchison, W.",
+          "Fasano, A.",
+          "Hodaie, M.",
+          "Lozano, A.",
+          "Kalia, S.",
+          "Milosevic, L."
+        ],
+        "abstract": "Background: While beta-frequency oscillations are a promising feedback signal for adaptive deep brain stimulation (aDBS), their amplitudes can be attenuated during movement and stimulation. Evoked recurrent neural activity (ERNA), a circuit signature of the basal ganglia indirect pathway, represents a potential complementary biomarker that can be robustly measured during stimulation. Objective: To investigate whether ERNA dynamics are modulated by movement. Methods: Microelectrode recordings were acquired during awake DBS surgeries from eight people with Parkinson's disease (10 hemispheres). Stimulation was delivered at rest and during finger tapping to characterize movement-related changes in ERNA amplitude and latency. Results: During finger tapping, ERNA peak amplitudes decreased while latencies increased relative to rest. Conclusions: These findings highlight the potential of ERNA as a movement-sensitive neurofeedback signal for aDBS and provide insight into the movement-related dynamics of the basal ganglia indirect pathway during DBS.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773573v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.13.773756",
+        "title": "Amyloid and caveolin-1 remodel the aging hippocampal proteome in Alzheimer's disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-15",
+        "is_early_access": true,
+        "authors": [
+          "Patel, D.",
+          "Li, W.",
+          "Aggarwal, A.",
+          "Sabitha, K. R.",
+          "Javanshad, R.",
+          "Shetti, A.",
+          "Saito, T.",
+          "Saido, T. C.",
+          "Latimer, C. S.",
+          "Cologna, S. M.",
+          "Lazarov, O."
+        ],
+        "abstract": "INTRODUCTION Alzheimers disease (AD) is a neurodegenerative disorder characterized by progressive memory loss and cognitive decline. The hallmarks of AD are amyloid deposits and neurofibrillary tangles in the hippocampal formation and cortex. Caveolin-1 (CAV1) is the structural protein of caveolae and a scaffold that mediates signaling at the plasma membrane. CAV1 levels were shown to decline in patients and mouse models of type-2-diabetes, a risk factor of AD, and this decline correlates with the presentation of amyloidosis. On the other hand, CAV1 is elevated in postmortem brains of AD. Its genetic removal accelerates neurodegenerative phenotypes in mice, but what CAV1 contributes to the diseased brain proteome has not been tested. METHODS To address this, we quantified the hippocampal proteome of wild-type, AppNL-G-F/NL-G-F knock-in (APPKI) and AppNL-G-F/NL-G-F;Cav1 knockout; (APPKI_CAV1KO) mice at 6 and 12 months, and of post-mortem human AD hippocampus. RESULTS We observe that age-dependent alterations in the hippocampal proteome, manifested by synaptic structure and transmission, mitochondrial function and stress response, are altered in the APPKI and exacerbated in the absence of CAV1, suggesting synergistic effects. In addition, CAV1 deletion remodels a non-overlapping collection of proteins such as extracellular matrix organization and scavenger-receptor pathways. DISCUSSION This study suggests that CAV1 operates in an APP-dependent and -independent manner, and plays a role as a modifier of APP-associated hippocampal vulnerability in AD.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1",
+        "reasons": [
+          "关键词『Alzheimer、amyloid』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.14.773952",
+        "title": "Low-Dose Rotenone Induces Mitochondrial Oxidative Stress and Reduces Neurite Number in Differentiated SH-SY5Y Cells: Attenuation by Lithium",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-15",
+        "is_early_access": true,
+        "authors": [
+          "Gulec, B.",
+          "Ekinci Gorgun, B.",
+          "Balac, S.",
+          "Ceylan, D.",
+          "Tufekci, K. U.",
+          "Genc, S."
+        ],
+        "abstract": "Mitochondrial dysfunction is a shared pathophysiological feature of bipolar disorder and Parkinson's disease. However, most in vitro models expose undifferentiated cells to high toxin concentrations, producing rapid cell death rather than the gradual bioenergetic impairment thought to characterize early disease. Here, we aimed to establish a model of mild mitochondrial dysfunction in retinoic acid-differentiated SH-SY5Y cells using low-dose rotenone and to evaluate the protective potential of lithium. Differentiated cells were exposed to 10 pM rotenone for 96 h, with or without 1 mM lithium chloride during the final 48 h. Metabolic viability (WST-8 assay), cytotoxicity (propidium iodide staining), neurite morphology, mitochondrial superoxide (MitoSOX Red), and the expression or phosphorylation of SIRT1, AMPK, AKT, and ERK1/2 were assessed. Rotenone increased mitochondrial oxidant levels and the proportion of propidium iodide-positive cells, indicating modest but measurable cell death, without a detectable reduction in metabolic viability. Rotenone also reduced the number of neurites per cell, whereas average neurite length was unaffected, indicating a selective impairment of neurite initiation. Lithium chloride co-treatment reduced mitochondrial superoxide levels and propidium iodide positivity, and increased neurite number relative to rotenone alone. No significant changes were observed in any of the signaling proteins examined, suggesting that the stress remained below the threshold required to activate canonical stress-response pathways. Together, these findings suggest that stressed but viable neuron-like cells offer an in vitro model for bipolar disorder and support a mitochondria-stabilizing role for lithium.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773952v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
         ],
         "is_new": true
       },
@@ -323,109 +435,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.09.03.744191v2",
         "reasons": [
           "关键词『neurodegeneration』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.04.771423",
-        "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-13",
-        "is_early_access": true,
-        "authors": [
-          "Li, Z.",
-          "Huang, Y."
-        ],
-        "abstract": "Single-cell brain atlases enable Alzheimer's disease (AD) drug repurposing through a three-step chain: model disease from donor transcriptomes, extract gene-level weights as a disease signature, and search for compounds whose transcriptional effects reverse it. However, classifiers trained purely for prediction can assign large, sign-inverted weights to genes that merely cancel correlated noise, making a harmful compound look like a therapeutic candidate. We present RescueNet, a four-stage framework built on forward consistency: a gene's weight is retained only when its sign agrees with how that gene's expression actually changes with disease. In Stage 1 (disease modeling), pooling all genotypes with APOE4 allele count as an input reaches 0.842 cross-validated and 0.801 held-out-cohort AUROC (0.838 and 0.793 when combined with Geneformer V2 embeddings, which lead held-out-cohort APOE4-carrier transfer at 0.762). In Stage 2 (gene attribution), estimating each cell type's gene weights from Geneformer-predicted disease severity in the remaining cell types makes gene rankings 2.6 more reproducible across cohorts (Spearman 0.564 vs. 0.221), while a sign-agreement filter corrects the input gradients of a 12-network ensemble trained on diagnosis and neuropathology. In Stage 3 (perturbation translation), mapping compound signatures from cancer cell lines to neural and gliosarcoma cells before scoring improves agreement with measured responses 1.42-2.15x over direct transfer. In Stage 4 (multi-endpoint evaluation), without using clinical outcomes during training, sign-agreement filtering lifts separation of protective from risk-associated drugs against electronic health record (EHR)-derived AD risk from 0.46 to 0.67 AUROC (p=0.003), matching models trained directly on EHR outcomes (0.666-0.682) and scoring above official CMap (0.67 vs. 0.55 on 90 matched drugs).",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771423v2",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.08.28.747944",
-        "title": "Spatially-resolved molecular profiling reveals region-specific and TDP-43-independent senescence-associated signatures in ALS motor neurons",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-13",
-        "is_early_access": true,
-        "authors": [
-          "Doyle, P. H.",
-          "Kazempour Dehkordi, S.",
-          "Orr, T. C.",
-          "Sun, X.",
-          "Pater, M. S.",
-          "Renganathan, A.",
-          "Park, A. J.",
-          "Kamal, T. A.",
-          "Ly, C. V.",
-          "Arnold, F. J.",
-          "Orr, M."
-        ],
-        "abstract": "Motor neuron dysfunction in amyotrophic lateral sclerosis (ALS) can precede cell death, yet the molecular states underlying neuronal persistence are poorly understood. We integrated targeted bulk transcriptomics and single-neuron spatial proteomics across motor cortex and spinal cord from 36 donors. Profiling ~630 proteins in ~2,900 neurons revealed convergent cell-cycle and senescence-associated signatures in spinal cord neurons from ALS cases with and without phosphorylated TDP-43 (pTDP-43) pathology, despite a nearly fourfold difference in disease duration; this convergence was not evident in bulk tissue. Within individuals, proteomic heterogeneity was associated with anatomical location, pTDP-43 abundance and TDP-43 localization. Cytoplasmic TDP-43 accumulation, rather than nuclear depletion alone, was associated with elevated senescence-associated signatures and altered proteostasis. These findings suggest that distinct pathological insults converge on shared stress responses shaped by protein aggregation, implicating senescence-associated states in persistent motor neuron dysfunction in ALS.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.08.28.747944v2",
-        "reasons": [
-          "关键词『amyotrophic lateral sclerosis』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.10.19.760151",
-        "title": "Alpha-synuclein and neuromelanin converge to promote Parkinsons disease pathology",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-13",
-        "is_early_access": true,
-        "authors": [
-          "Nicolau-Vera, A.",
-          "Gonzalez-Sepulveda, M.",
-          "Cladera-Sastre, J. M.",
-          "Cuadros, T.",
-          "Parent, A.",
-          "Roch, G.",
-          "Marongiu, J.",
-          "Huynh, B.",
-          "Mahabadian, A. A.",
-          "Su, F.",
-          "Chatterton, Z.",
-          "Hoyo, J.",
-          "Laguna, A.",
-          "Fu, Y.",
-          "Halliday, G.",
-          "Vila, M."
-        ],
-        "abstract": "Parkinsons disease (PD) is defined by the preferential degeneration of neuromelanin (NM)-containing dopamine-producing neurons in the substantia nigra (SN), accompanied by intraneuronal inclusions rich in alpha-synuclein (aSYN). However, the mechanistic relationship between NM accumulation and aSYN pathology remains unclear. Here, we reveal a bidirectional pathogenic relationship between aSYN and NM. In human post-mortem midbrain tissue, ventral nigral neurons with high NM content display increased aSYN mRNA expression and are preferentially lost in PD. In a rat model that recapitulates age-dependent, human-like NM accumulation via targeted tyrosinase (TYR) expression, co-expression of aSYN accelerates NM buildup, enhances aSYN oligomerization, and aggravates nigrostriatal degeneration. Mechanistically, aSYN oligomerization in NM-producing rats decreases vesicular dopamine storage and impairs vesicle fusion with the plasma membrane, increasing cytosolic dopamine availability for oxidation into NM. Together, these findings support a pathogenic feedback loop in which elevated aSYN accelerates NM synthesis through disrupted dopamine compartmentalization, while NM accumulation further promotes aSYN aggregation and neuronal loss. This aSYN-NM axis may underlie the preferential vulnerability of pigmented nigral neurons in PD and provide a mechanistic framework for the development of future targeted therapeutics.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.10.19.760151v3",
-        "reasons": [
-          "关键词『Parkinson、alpha-synuclein』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2025.06.03.657460",
-        "title": "Parkinson's disease-vulnerable and -resilient dopamine neurons display opposite responses to excitatory input",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-13",
-        "is_early_access": true,
-        "authors": [
-          "Hadjas, L. C.",
-          "Saint-Pierre, M.",
-          "Xia, M.",
-          "Kollman, G. J.",
-          "Garcia, A.",
-          "Linderhof, L.",
-          "Mansur, S.",
-          "Goyal, L.",
-          "Lim, B.",
-          "Lee, E. B.",
-          "Cicchetti, F.",
-          "Awatramani, R.",
-          "Hollon, N. G.",
-          "Hnasko, T. S."
-        ],
-        "abstract": "Substantia nigra (SN) dopamine neurons are essential for motor control and selectively degenerate in Parkinson's disease (PD). However, SN dopamine neurons are molecularly heterogeneous. Molecularly defined dopamine subtypes display marked differences in PD vulnerability, and distinct anatomical projections, physiological properties, and functional roles have been identified in animal models. Here, we show that the subtype marker ANXA1, previously identified in mice, labels a ventral-tier dopamine population in human SN, and that this population is profoundly depleted in human PD. We next used mice to test how vulnerable and resilient dopamine subtypes respond to excitatory inputs. Optogenetic stimulation of subthalamic nucleus (STN) and pedunculopontine nucleus (PPN) glutamatergic inputs to SN evoke differential dopamine responses across striatal targets: increased release in the tail of the striatum (TS), but inhibition followed by rebound in dorsolateral striatum (DLS). Correspondingly, this stimulation excites PD-resilient Vglut2+ dopamine neurons but suppresses vulnerable Anxa1+ dopamine neurons. Finally, STN and PPN afferents robustly recruit SN GABAergic neurons, whose direct activation suppresses striatal dopamine release and recapitulates DLS rebound dynamics. These findings demonstrate that dopamine subtypes are embedded in distinct functional networks and point to local feedforward inhibition as a mechanism differentially shaping vulnerable and resilient dopamine subcircuits.",
-        "url": "https://www.biorxiv.org/content/10.1101/2025.06.03.657460v2",
-        "reasons": [
-          "关键词『Parkinson』(命中title)"
         ],
         "is_new": true
       }
