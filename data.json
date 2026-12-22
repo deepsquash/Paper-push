@@ -1,10 +1,212 @@
 {
-  "date": "2026-12-21",
-  "total": 3,
+  "date": "2026-12-22",
+  "total": 10,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.18.775364",
+        "title": "Entorhinal mutant tau expression disrupts synaptic connectivity and plasticity-dependent hippocampal spatial coding",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "Wong, T. A.",
+          "Nickerson, E. W.",
+          "Welz, L. A.",
+          "Everett, D.",
+          "Pomeroy-Tuck, J. M.",
+          "Maser, R.",
+          "Bloss, E. B.",
+          "Grienberger, C."
+        ],
+        "abstract": "Synaptic input from layer III of the medial entorhinal cortex (MECIII) shapes CA1 place codes by driving behavioral timescale synaptic plasticity (BTSP), and this circuit is among the earliest and most severely affected by tau pathology in Alzheimer's disease (AD). Transgenic models expressing mutant tau show hippocampal synapse loss and impaired spatial cognition, but they lack genetically matched controls and cannot isolate cell-type-specific circuit mechanisms. Here, we used Cre-dependent viral strategies to express humanized wild-type tau (hTauWT) or P301L mutant tau (hTauP301L) exclusively in mouse MECIII neurons. Relative to hTauWT, subcellular proteomics showed that hTauP301L preferentially interacted with axonal actin-binding proteins and modulators of actin network dynamics. Although the MECIII axonal innervation of CA1 appeared unchanged, postsynaptic CA1 pyramidal cells lost spine synapses selectively at MECIII target sites on their distal tuft dendrites. Consistent with this disconnection, hTauP301L reduced the proportion, spatial information content, and within-session reliability of CA1 place cells and impaired goal-directed learning of a fixed reward location. Putative BTSP events underlying place field formation were less frequent, and high-amplitude Ca2+ events were less often followed by a new place field, indicating weaker coupling of these events to plasticity. Because our viral approach produced no detectable transcellular tau propagation, our results suggest that mutant tau impairs computations across microcircuit components by uncoupling neural activity from plasticity during goal-directed behaviors.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775364v1",
+        "reasons": [
+          "关键词『Alzheimer、tau』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.18.775235",
+        "title": "Binge alcohol-induced nitration causes blood-brain barrier and neuronal damage",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "Rungratanawanich, W.",
+          "Wei, S.",
+          "Yoo, S.-H.",
+          "Chen, Y.",
+          "Vasiliou, V.",
+          "Stevens, J.",
+          "Sutherland, G. T.",
+          "Song, B.-J."
+        ],
+        "abstract": "Alcohol-related brain damage (ARBD) involves hippocampal neurodegeneration, blood-brain barrier (BBB) disruption, and cognitive impairment, yet the molecular mechanisms remain poorly understood. Cytochrome P450-2E1 (CYP2E1), the principal alcohol-inducible metabolizing enzyme expressed in neurons and BBB endothelial cells, promotes oxidative post-translational modifications (PTMs), but its causal role in ARBD has not been established. Here, using post-mortem human hippocampal specimens from two independent alcohol use disorder cohorts, we demonstrate that CYP2E1 induction, protein nitration, and loss of BBB tight and adherens junction proteins (TJ/AJs) are consistent molecular hallmarks of human ARBD. Quantitative mass spectrometry-based proteomic analyses of human and mouse BBB endothelial proteins identified TJ/AJs as the most prominently nitrated targets, with enrichment of ubiquitin-proteasomal degradation pathways, establishing nitration-induced TJ/AJ degradation as a key mechanism of BBB disruption. Global and brain-specific Cyp2e1-knockout mice were fully protected from alcohol-induced neurodegeneration, BBB disruption, and cognitive impairment, whereas Nox2-knockout mice were not (despite NOX2 being another oxidative stress source), establishing CYP2E1 as the primary driver of oxidative PTMs in ARBD. CYP2E1 inhibition recapitulated these protective effects in neuronal and BBB endothelial cells. These findings establish CYP2E1-mediated nitration of BBB TJ/AJs as a crucial mechanism of BBB disruption and identify CYP2E1 as a therapeutic target in ARBD.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775235v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.18.775342",
+        "title": "Locus coeruleus α-synuclein pathology impairs spatial encoding via hippocampal catecholamine imbalance",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "Chen, W.",
+          "Landgraf, N. F.",
+          "Struebing, F. L.",
+          "Berg, G.",
+          "Niedermeier, T.",
+          "Zhang, Y.",
+          "He, Y.",
+          "Laesser, S.",
+          "Gnoerich, J.",
+          "Gao, P.",
+          "Nuscher, B.",
+          "Masouris, I.",
+          "Werner, R. A.",
+          "Hoeglinger, G.",
+          "Gentz, J.",
+          "Mitteregger-Kretzschmar, G.",
+          "Brendel, M.",
+          "Koeglsperger, T.",
+          "Feyen, P. L. C.",
+          "Herms, J.",
+          "Paeger, L."
+        ],
+        "abstract": "Cognitive dysfunction can precede the diagnosis of Parkinson's disease (PD) and dementia with Lewy bodies, but underlying circuit mechanisms remain unclear. The locus coeruleus (LC) provides catecholaminergic input to the hippocampus and shows early vulnerability to -synuclein pathology. Here, we show that LC-restricted expression of A53T -synuclein in mice impairs hippocampal catecholamine signaling and spatial cognition. Forebrain innervation declined before detectable LC cell loss. In vivo imaging and translatome sequencing revealed impaired axonal mitochondrial transport, decreased calcium responsiveness and reduced noradrenaline release, while dopamine levels were preserved. This catecholamine imbalance impaired spatial task performance in mice. Translational hippocampal hyperactivity and LC axon loss in hippocampus were observed in putative prodromal PD patients and PD tissue, respectively. Our results contextualize LC-derived catecholamine imbalance as a neural correlate of the cognitive prodrome in -synuclein pathologies. These data may inform precision medicine and digital health monitoring to refine and increase diagnostic and therapeutic success.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775342v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.17.774903",
+        "title": "Glial transcriptomic clock associations with chronological age and Alzheimer's pathology in late life",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "THUMAR, K. P.",
+          "MATHYS, H."
+        ],
+        "abstract": "Transcriptomic aging clocks built from single-nucleus RNA sequencing (snRNA-seq) make it possible to study aging in individual brain cell types, and their age gaps have been reported to be larger in Alzheimer's disease (AD). How the scores of these clocks relate to chronological age and to AD pathology within late-life cohorts, where most AD brain tissue is collected, remains incompletely characterized. We applied published clocks for astrocytes, microglia, oligodendrocytes, and oligodendrocyte precursor cells (OPCs), using the published model weights without retraining, to dorsolateral prefrontal cortex snRNA-seq from two late-life cohorts, ROSMAP (358-422 donors per cell type) and SEA-AD (79-80 donors), and from an independent adult cohort (Ling et al.; 69-93 donors without schizophrenia, aged 33-93 years). Among older donors without pathologic AD, pooled correlations between clock-predicted and chronological age were close to zero (Spearman rho 0.00 to 0.09). Across adulthood in the independent cohort, all four clocks tracked chronological age (rho 0.63-0.70). In the 70-90-year age window that could be compared with ROSMAP, correlations were close to zero in both datasets, and the estimated change in age slope after age 70 was negative for all four clocks but not statistically significant. In the late-life cohorts, age-adjusted clock scores were associated with AD pathology, with estimates in the same direction in both cohorts (pooled: +0.64 to +1.00 years per Braak stage; +1.78 to +3.28 years with pathologic AD). After adjustment for TDP-43 and Lewy body pathology, pooled estimates retained 84-98% of their size; after excluding donors with these co-pathologies, Braak-stage associations were retained, whereas pathologic-AD estimates for astrocytes and oligodendrocytes were reduced by more than half. A small number of genes, including FKBP5, contributed to both the age association across adulthood and the Braak-stage association in late life. Glial clock scores we",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774903v1",
+        "reasons": [
+          "关键词『Alzheimer』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.18.775274",
+        "title": "Intermittent Poly (I:C) treatment generates neuroprotective innate immunity against tau-dependent neurodegeneration",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "Singh, M.",
+          "Alonso, J.",
+          "Estafanous, M.",
+          "Murthy, P.",
+          "Paul, S. M.",
+          "CASHIKAR, A. G."
+        ],
+        "abstract": "INTRODUCTION Innate immune activation of microglia is thought to drive the neuroinflammation characteristic of tauopathies such as Alzheimer's disease. We hypothesized that systemic administration of poly(I:C), a double-stranded RNA mimic that activates TLR3 and MDA5 and induces microglial inflammatory mediators, would worsen tau-dependent neurodegeneration. METHODS Female P301S mutant tau transgenic mice expressing human APOE4 (TE4 mice) and APOE4 littermates lacking the P301S transgene (E4 mice) received poly(I:C) (10 mg/kg) or vehicle (saline) every 15 days from 7 to 9 months of age, with outcomes assessed 15 days after the final treatment. We evaluated nesting behavior, brain atrophy, hippocampal neuronal layer thickness, tau phosphorylation, microglial and astrocyte activation and bulk hippocampal transcriptomics. RESULTS Contrary to our hypothesis, poly(I:C)-treated TE4 mice showed improved nest-building behavior, markedly reduced hippocampal and entorhinal/piriform cortical atrophy, attenuated astrocyte and microglial activation, and near-normalization of tau-associated hippocampal gene expression, despite unchanged phosphorylated tau immunoreactivity. Poly(I:C) treatment produced no neuropathological changes or hippocampal differential gene expression in E4 mice. Thus, repeated intermittent poly(I:C) treatment appears to reprogram the innate immune response to tau, resulting in an anti-inflammatory and neuroprotective state.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775274v1",
+        "reasons": [
+          "关键词『Alzheimer、tau、neurodegeneration』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.18.774428",
+        "title": "Patient-derived transdifferentiated neurons reveal intrinsic pathogenic vulnerabilities in idiopathic Parkinson's disease.",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "Katreddi, R. R.",
+          "Moore, Y. E.",
+          "Oakley, D. H.",
+          "Gaona, A.",
+          "Liu, Q.",
+          "Morozova, O.",
+          "Nam, K. N.",
+          "Hyman, B. T.",
+          "Stoehr, J.",
+          "Brennan, M. S."
+        ],
+        "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized primarily by accumulation of -synuclein protein and the degeneration of midbrain dopaminergic neurons resulting in motor impairments. However, PD is also a multisystemic disorder with various non-motor symptoms including sleep disorders, sweating, constipation, hyposmia and skin disease, presenting many years prior to motor symptoms. Most PD cases are sporadic, lacking a family history of the disease, suggesting the importance of age and environmental factors. To further understand these factors in a human, age-relevant context, we established an in vitro transdifferentiation model that directly converts patient-derived dermal fibroblasts to pan-neuronal cells with all-in-one REST shRNA-Dox Ngn2 lentivirus. Immunofluorescence and qRT-PCR analyses of transdifferentiated neurons (tNeurons) showed strong downregulation of fibroblast markers and robust expression of neuronal markers including Map2, Tuj1, NeuN, Tau, and SMI 312, 4 weeks post-transdifferentiation. Calcium imaging and multi-electrode array (MEA) experiments showcase that tNeurons become functionally active by 6 weeks of the protocol. Indeed, successful conversion of dermal fibroblasts from 11 independent patients underscores the efficiency and reproducibility of this protocol. To study the impact of disease modeling in patient-derived tNeurons, we further induced a Parkinson's disease-like signature via overexpression of A53T-GFP tagged lentivirus followed by treatment with PD-pre-formed fibrils (PD-PFFs). This combined insult resulted in significant neuronal death specifically in PD tNeurons but not in control tNeurons, revealing intrinsic vulnerability associated with idiopathic PD.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774428v1",
+        "reasons": [
+          "关键词『Parkinson、tau』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.09.08.750215",
+        "title": "Soluble pathogenic tau transmission to astrocytes drives acute oxidative damage, cellular senescence, and neurovascular uncoupling in a model of Alzheimers tauopathy",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "Makhlouf, H.",
+          "Dorigatti, A. O.",
+          "Miller, L. R.",
+          "Hussong, S. A.",
+          "Bhaskaran, S.",
+          "Ferran, B.",
+          "White, K.",
+          "Morgan, A.",
+          "Hernandez, S. F.",
+          "DeRosa, N.",
+          "Roa-De La Cruz, L.",
+          "Holstein, D. M.",
+          "Baier, M. P.",
+          "Murray, T. D.",
+          "Hermann, B. P.",
+          "Lechleiter, J. D.",
+          "Oh, T. G.",
+          "Perez, V. I.",
+          "Kayed, R.",
+          "Van Remmen, H.",
+          "Logan, S.",
+          "Galvan, V."
+        ],
+        "abstract": "We previously found that soluble pathogenic tau aggregates (tau oligomers) enter brain microvascular endothelial cells and induce cellular senescence and microvascular dysfunction in a tauopathy mouse model. This study shows that soluble pathogenic tau is also transmitted to astrocytes, where it induces mitochondrial dysfunction, mediates senescence, and impairs neurovascular coupling responses. Single-cell RNA sequencing of hTau mouse cortex revealed astrocytes as one of the most transcriptionally altered cell type, showing coordinated downregulation of electron transport chain genes and upregulation of stress-induced and inflammatory markers, also elevated in hTau mouse brain and astrocyte-enriched fractions. Similar to neuron-to-neuron transmission, soluble tau aggregates entered primary human astrocytes via a heparin-sensitive process, causing microtubule destabilization, ATP depletion, and mitochondrial ROS accumulation before induction of cell-cycle-arrest-associated markers. Mitochondrial ROS scavenging with Mito TEMPO reduced tau-induced SASP cytokine activation in astrocytes in vitro and in vivo. Coculturing neurons with astrocytes undergoing tau induced senescence decreased dendritic spine density, branch level, and dendritic area in a non-cell-autonomous manner. Tau and the SASP-associated cytokines IL-1{beta} and IL-6 contributed to distinct aspects of the neuronal structural phenotype. Astrocyte-targeted SOD2 overexpression attenuated the hTau-related deficit in evoked cerebral blood flow responses; however, this partial improvement in response magnitude and duration did not achieve statistical significance compared to hTau mice expressing GFP. These results identify astrocyte senescence as a potential mechanism connecting astrocyte tau uptake, mitochondrial stress, and neuronal structural impairment. The findings motivate further study of mitochondrial antioxidant defense in tau-associated astrocyte dysfunction.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.09.08.750215v3",
+        "reasons": [
+          "关键词『Alzheimer、tau』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.06.17.732875",
+        "title": "Beyond Aging: Regional Radiomic Divergence of Alzheimer's Disease on MRI",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-21",
+        "is_early_access": true,
+        "authors": [
+          "Sharma, M. S.",
+          "Agarwal, R.",
+          "Tiwari, N.",
+          "Sharma, M.",
+          "Kaushik, A."
+        ],
+        "abstract": "Normal brain aging and Alzheimer's disease (AD) both produce progressive structural change, making neuro-degeneration difficult to distinguish from normative atrophy. This study investigated whether AD amplifies, diverges from, or selectively perturbs age-associated radiomic patterns. T1-weighted magnetic resonance images from the Alzheimer's Disease Neuroimaging Initiative (ADNI) were segmented into ten regions with 107 radiomic features each. Features age-associated in cognitively normal (CN) participants (Spearman correlation) were compared with AD within matched age bins by permutation Welch's t-tests with false discovery rate correction. Males and females were analysed separately, each in a clinical and an amyloid-PET-confirmed cohort; all features were also tested without age-based selection, and the analysis was repeated in independent OASIS-3 data. Fifteen age-associated features in males and seven in females separated CN from AD in at least two age bins in both cohorts of their sex, four in both sexes: hippocampal gray-level non-uniformity, cluster tendency and maximal correlation coefficient, and cingulum kurtosis. Without this selection, 53 further features in males and 21 in females, 17 shared, separated the groups, all hippocampal or entorhinal. Cingulum kurtosis and hippocampal gray-level non-uniformity also separated CN from late mild cognitive impairment (LMCI) in both sexes; no age-filtered comparison separated LMCI from AD. Amyloid confirmation enlarged effects in both sexes. In OASIS-3, all tested age-filtered features and 78 of 89 full-region features replicated, with unchanged direction. Alzheimer's-related radiomic divergence is regionally concentrated in medial temporal and cingulate structures, appears largely established by the prodromal stage, and is reproducible across sex, cohort definition and dataset.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.06.17.732875v2",
+        "reasons": [
+          "关键词『Alzheimer、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.1101/2025.08.11.668964",
         "title": "Atlas scale and vessel enrichment make non-interchangeable contributions to single-nucleus analysis of the Alzheimer's disease vasculature",
@@ -64,31 +266,6 @@
         "url": "https://www.biorxiv.org/content/10.1101/2024.06.18.599639v2",
         "reasons": [
           "关键词『Parkinson』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.18.775174",
-        "title": "The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-19",
-        "is_early_access": true,
-        "authors": [
-          "Panzi, C.",
-          "Masato, A.",
-          "Novelli, E.",
-          "Stuart, S.",
-          "Moretto, E.",
-          "Guarascio, R.",
-          "Cheetham, M. E.",
-          "Caleo, M.",
-          "Restani, L.",
-          "Schiavo, G."
-        ],
-        "abstract": "The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with the anatomical spread of pathological tau correlating closely with cognitive decline. How tau is released from pre-synaptic terminals, and whether it reaches post-synaptic sites in recipient neurons, however, remain poorly defined in vivo. Here, we exploited the mouse retinocollicular pathway to test whether the trans-synaptic spread of human tau (hTau) in vivo is SNARE-dependent. Intravitreal injection of AAV2 encoding eGFP-T2A-hTau 1N4R, either wild-type (WT) or P301S mutant, transduced retinal ganglion cells (RGCs), resulting in anterograde transport of hTau to axon terminals in the superior colliculus (SC). Here, hTau was detected in eGFP-negative acceptor neurons, indicating extracellular release and trans-synaptic transfer. Intracranial delivery into the SC of botulinum neurotoxin type A (BoNT/A), which cleaves SNAP25 and blocks SNARE-dependent exocytosis at RGC terminals, significantly reduced the transfer of mutant, but not WT hTau, demonstrating that the release of pathological tau relies on SNAP25-mediated exocytosis. Transferred P301S hTau accumulated within Homer1-positive post-synaptic domains, and this post-synaptic accumulation was abolished by BoNT/A injection in the SC. Together, these results establish that pathological tau is released via a SNAP25-dependent mechanism in vivo, which enables its spread to the post-synaptic area of acceptor neurons. This provides a mechanistic basis for the trans-synaptic propagation of pathological tau and identifies SNAP25-dependent exocytosis as a tractable target for slowing the spread of tauopathies.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1",
-        "reasons": [
-          "关键词『Alzheimer、tau』(命中abstract/title)"
         ],
         "is_new": true
       }
