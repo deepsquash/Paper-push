@@ -1,10 +1,65 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "total": 10,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.07.20.739556",
+        "title": "Leveraging Supramolecular Polymers to Induce the Targeted Protein Degradation of α-Synuclein",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-22",
+        "is_early_access": true,
+        "authors": [
+          "Swetman, W. S.",
+          "Mondal, M.",
+          "Tangudu, N. K.",
+          "Davis, A. M.",
+          "Dave, D. R.",
+          "Shrestha, J.",
+          "Digraskar, S.",
+          "Bash, R. E.",
+          "Martin, A. K.",
+          "Aguilar Calvo, P.",
+          "Palmer, L.",
+          "Stupp, S.",
+          "Rangachari, V.",
+          "Clemons, T. D."
+        ],
+        "abstract": "A hallmark of synucleinopathies, such as Parkinsons disease, is the misfolding and aggregation of the protein -synuclein (-syn), which drives the formation of toxic oligomers and fibrils that evade natural intracellular clearance, accumulate within cells, and contribute to neuronal cell death. The field of targeted protein degradation (TPD) has emerged as an innovative therapeutic approach that leverages natural intracellular protein degradation machinery to selectively degrade proteins of interest, including -syn. While initial studies have indicated the promise of TPD strategies, translation to the clinical setting has been challenging due to difficulties in achieving cellular internalization, maintaining long-term stability, and establishing a generalizable synthetic strategy. To overcome these obstacles, this work has focused on adding modularity and dynamic ligand presentation to this classic model through a multivalent, macromolecular approach to TPD. Specifically, peptide amphiphiles (PAs) were designed to self-assemble into high-aspect-ratio supramolecular nanofibers and present peptide epitopes on their surfaces to facilitate simultaneous binding of -syn and entry into the lysosome-dependent chaperone-mediated autophagy protein degradation pathway. In vitro, these bioactive PA nanofibers effectively reduce -syn protein levels in an established -syn HEK biosensor cell line, and preliminary work in -syn preformed fibril-challenged primary neuronal cultures suggests that the bioactive PA nanofibers affect intracellular -syn fractionation. We believe optimization of this model has the potential to be a viable therapeutic against -syn aggregation, and beyond this proof-of-principle work, the modularity of these supramolecular nanofibers underscores the potential to establish a platform for targeting pathologic proteins not suitable for traditional therapeutic approaches.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.07.20.739556v2",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.19.775480",
+        "title": "Return to Childhood Memories? Hippocampal-vmPFC Reorganization Accompanies the Loss of Autobiographical Memory Recency in Alzheimer's Disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-22",
+        "is_early_access": true,
+        "authors": [
+          "Taube, J.",
+          "Dommes, M. M.",
+          "Kindler, C.",
+          "Leelaarporn, P.",
+          "Fischer, H.",
+          "Reinecke, C.",
+          "Huber, H.",
+          "Spottke, A.",
+          "Stirnberg, R.",
+          "Schneider, A.",
+          "McCormick, C."
+        ],
+        "abstract": "INTRODUCTION. Autobiographical memory (AM) impairment is a hallmark of Alzheimer's disease (AD); however, it remains unclear whether impairments are uniform across the lifespan or disproportionately affect memories from particular periods of life. We examined the behavioural and neural correlates of memory remoteness in the early AD spectrum. METHODS. Twenty biomarker-confirmed patients on the AD spectrum (hereafter referred to as AD) and 25 healthy older adults completed two complementary AM paradigms: the Autobiographical Memory Sampling task and the Autobiographical Interview. Participants also underwent ultra-high-field 7T fMRI, structural MRI, and diffusion-weighted imaging. Functional analyses focused on the hippocampal and ventromedial prefrontal cortex (vmPFC) regions implicated in recent and remote AM retrieval. RESULTS. Across both paradigms, AM in AD was both less accessible and reconstructed with less depth than in controls, with the greatest group difference in recent memories. Healthy older adults showed the expected recency gradient, producing increasingly rich episodic memories toward the present day, whereas this gradient was absent in AD. Reduced recollection was accompanied by broad reductions in internal details and phenomenological richness. Neurally, AD was associated with anterior hippocampal atrophy, reduced hippocampal recruitment, and loss of memory-age effects. In contrast, healthy older adults showed coordinated anterior-posterior gradients across the hippocampus-vmPFC network, with anterior regions preferentially engaged during recent memories and posterior regions during remote memories. In AD, this temporal organization was largely absent, and neural effects converged on the posterior vmPFC, a region selectively involved in remote-memory retrieval in healthy ageing. DISCUSSION. Early AD is characterized by a loss of AM recency. Our findings suggest that degeneration of anterior hippocampal systems may disrupt the temporal organization ",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775480v1",
+        "reasons": [
+          "关键词『Alzheimer』(命中title)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.18.775364",
         "title": "Entorhinal mutant tau expression disrupts synaptic connectivity and plasticity-dependent hippocampal spatial coding",
@@ -204,68 +259,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.06.17.732875v2",
         "reasons": [
           "关键词『Alzheimer、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2025.08.11.668964",
-        "title": "Atlas scale and vessel enrichment make non-interchangeable contributions to single-nucleus analysis of the Alzheimer's disease vasculature",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-20",
-        "is_early_access": true,
-        "authors": [
-          "Flotho, M.",
-          "Yang, A.",
-          "Diks, I. F.",
-          "Flotho, P.",
-          "Graf, S.",
-          "Kern, F.",
-          "Shin, H.",
-          "Zera, K. A.",
-          "Berdnik, D.",
-          "Agam, M. R.",
-          "Channappa, D.",
-          "Shi, S. M.",
-          "Belnap, M. A.",
-          "Simmons, E. C.",
-          "Bradshaw, K.",
-          "Wagner, V.",
-          "Hirsch, P.",
-          "Grandke, F.",
-          "Bennett, D. A.",
-          "Buckwalter, M.",
-          "Keller, A.",
-          "Wyss-Coray, T."
-        ],
-        "abstract": "Single-nucleus atlases now span millions of nuclei, suggesting that scale alone resolves rare populations such as the neurovascular unit. We tested this hypothesis with AD COMPASS, which harmonizes 22.5 million nuclei from six Alzheimer's disease (AD) and ageing releases into 14.7 million quality-controlled nuclei from 2,030 donors. For 101 of these donors we newly generated vessel-enriched VINE-seq data comprising 822,424 nuclei, so that whole-tissue and enriched profiles exist for the same individuals. While the atlas resolved neuronal and glial Alzheimer's disease programs, a median of 75 vascular nuclei per donor left arteriolar smooth-muscle cells (aaSMCs) beyond the reach of donor-level models. Enrichment however brought up to 3.7-fold more vascular genes into donor-level testing and aaSMCs into the analysis. Downsampling showed that breadth and depth contribute distinct strengths: the atlas with its 557 donors in the primary pathology contrast delivers statistical discovery, VINE-seq with its depth delivers gene coverage, and VINE-seq models aaSMCs with a hundred donors, where an unenriched design would need about 7,600 donors. Together they localized TNF-/NF-{kappa}B signaling to endothelium and pericytes, a hypoxia-associated program to a pericyte subtype and opposing EMT-associated remodeling to fibroblasts versus smooth-muscle cells, and converged on capillary ANGPT2, which rose with amyloid, tau and AD diagnosis. Scale maps the context; enrichment resolves the niche.",
-        "url": "https://www.biorxiv.org/content/10.1101/2025.08.11.668964v2",
-        "reasons": [
-          "关键词『Alzheimer、tau、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2024.06.18.599639",
-        "title": "Multi-Omics Machine Learning Identifies a Blood Transcriptomic Signature of Parkinson's Disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-20",
-        "is_early_access": true,
-        "authors": [
-          "Hu, R.",
-          "Wang, R.",
-          "Yuan, J.",
-          "Lin, Z.",
-          "Hutchins, E.",
-          "Landin, B.",
-          "Liao, Z.",
-          "Liu, G.",
-          "Scherzer, C. R.",
-          "Dong, X."
-        ],
-        "abstract": "Robust peripheral biomarkers for early detection of Parkinson's disease (PD) are urgently needed. We systematically identified disease-associated coding and noncoding RNAs and developed a multi-omics classifier using blood samples from 551 untreated patients with early-stage PD and 437 controls. A machine learning model integrating transcriptomic and genomic features distinguished PD from controls with an AUROC of 0.89. Independent replication in 1,212 participants from PDBP and BioFIND confirmed differential expression of 1,111 PD-associated RNA features, including 491 annotated genes, 599 enhancer RNAs, and 21 circular RNAs. These genes were enriched for neutrophil activation and TNF- signaling, consistent with a neutrophil-associated whole-blood signature. Neuroinflammatory genes IKBIP, CXCR2, and NFKBIB showed concordant changes in nigral dopamine neurons. Reduced expression of the -Synuclein gene was confirmed in PPMI and the Harvard Biomarkers Study. These findings define a reproducible blood transcriptomic signature of early-stage PD and establish a multi-omics machine learning framework for biomarker development.",
-        "url": "https://www.biorxiv.org/content/10.1101/2024.06.18.599639v2",
-        "reasons": [
-          "关键词『Parkinson』(命中title)"
         ],
         "is_new": true
       }
