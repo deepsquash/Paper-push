@@ -1,10 +1,78 @@
 {
-  "date": "2026-12-26",
-  "total": 0,
+  "date": "2026-12-27",
+  "total": 3,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
-    "神经退行性疾病": [],
+    "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.25.776744",
+        "title": "Age-Dependent Nuclear to cytoplasmic Redistribution of RNA-Binding Proteins Links Aging to ALS Pathogenesis",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-26",
+        "is_early_access": true,
+        "authors": [
+          "Juers, A. V.",
+          "Hartmann, C.",
+          "Szewczyk, B.",
+          "Knobloch, M.",
+          "Hermann, A."
+        ],
+        "abstract": "Nucleocytoplasmic transport (NCT) maintains cellular compartmentalization and is essential for gene expression, RNA processing and stress responses. Its dysregulation is a hallmark of neuro-degenerative diseases such as amyotrophic lateral sclerosis (ALS), where impaired transport drives cytoplasmic mislocalization of RNA-binding proteins (RBPs). NCT impairment has also been linked to physiological aging, suggesting a mechanistic convergence between aging and neuro-degeneration. To investigate this connection, we profiled nuclear and cytoplasmic protein distribu-tion by unbiased spatial proteomics in human dermal fibroblasts derived from healthy young, mid-age and old donors. Proteins redistributed from nucleus to cytoplasm with age were particularly enriched for RBPs and for RNA metabolism, protein homeostasis, and neurodegenerative disease pathways. We then extended this analysis to fibroblasts in which nucleocytoplasmic localization is compromised at a defined level: the nuclear lamina in Hutchinson-Gilford progeria syndrome (HGPS), the nuclear pore in C9orf72-ALS, and the cargo targeting signal in FUS-ALS. While ag-ing and HGPS were associated with a broad cytoplasmic mislocalization of RBPs, FUS-ALS fi-broblasts showed mislocalization of FUS alone, and C9orf72-ALS fibroblasts a broad but distinct pattern affecting TDP-43 and further RBPs while sparing FUS and EWSR1. A nuclear transport reporter assay nevertheless revealed NCT impairment in all four conditions, including FUS-ALS, identifying impaired transport as a shared feature of aging and neurodegeneration on which condi-tion-specific RBP patterns are superimposed. Our results suggest that age-associated loss of nucle-ar to cytoplasmic compartmentalization constitutes a general mechanism of aging that predisposes to RBP-associated diseases and represents a promising therapeutic target.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776744v1",
+        "reasons": [
+          "关键词『amyotrophic lateral sclerosis、neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.18.775255",
+        "title": "TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-26",
+        "is_early_access": true,
+        "authors": [
+          "Chen, X.",
+          "Mordaunt, C. E.",
+          "Garcia, L. M.",
+          "Sheehan, B. J.",
+          "Araujo, B.",
+          "Westergard, T.",
+          "Kar, A. N.",
+          "Zhang, H.",
+          "McCarthy, A. P.",
+          "Desai, P.",
+          "Lu, Q.",
+          "Kumar, S.",
+          "Ifkovits, J. L."
+        ],
+        "abstract": "TDP-43 nuclear depletion and cytoplasmic aggregation are pathological hallmarks of neurodegenerative diseases including amyotrophic lateral sclerosis and frontotemporal dementia. TDP-43 loss-of-function triggers mis-splicing and inclusion of cryptic exons in multiple transcripts, which leads to loss of functional protein and/or formation of truncated cryptic peptides. ELAVL3, a neuron-specific RNA binding protein, contains a TDP-43 regulated cryptic exon, the inclusion of which leads to ELAVL3 protein loss via nonsense-mediated decay. ELAVL3 nuclear loss and downregulation were also reported as an early signature in ALS/FTD patient tissues and in vitro models, potentially upstream of TDP-43 pathology. However, the mechanistic interplay between these two RNA binding proteins and resulting impact on neurodegeneration remains unclear. Here, we confirmed that ELAVL3 is downregulated in neuronal models following TDP-43 loss through cryptic splicing coupled to nonsense-mediated decay. Loss of ELAVL3 results in neurite degeneration, specifically reduced neurite length and branch points, when perturbed in electrically synchronized mature iPSC-derived neurons. While loss of ELAVL3 did not shift TDP-43 localization, it downregulated TDP-43 expression and promoted cryptic splicing of known TDP-43 regulated genes including STMN2. Analyses of TDP-43 and neuronal ELAVL CLIP-seq datasets identified a large overlap between neuronal ELAVL RNA targets and genes containing cryptic exons that are repressed by TDP-43. Moreover, rescue and restoration of ELAVL3 expression via a splice-switch oligo also rescued STMN2 cryptic splicing in iPSC-neurons and SH-SY5Y cells with TDP-43 knockdown. Together, these data suggest that ELAVL3 may function as a co-regulator of the TDP-43-regulated cryptic splicing landscape in ALS/FTD, and loss-of-function of TDP-43 and ELAVL3 forms a feed-forward cascade that amplifies neurodegeneration.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775255v1",
+        "reasons": [
+          "关键词『amyotrophic lateral sclerosis、neurodegeneration』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.19.775465",
+        "title": "Astrocytic aconitase 1 (ACO1) expression declines with the progression of Alzheimer's disease neuropathology across ten regions of the human cerebral cortex",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-26",
+        "is_early_access": true,
+        "authors": [
+          "Ferreira, B. K.",
+          "Schuck, P. F.",
+          "Ferreira, G. C.",
+          "Freitas, H. R."
+        ],
+        "abstract": "We previously found that astrocytic expression of ACO1, the gene encoding cytosolic aconitase, which converts citrate into isocitrate, declines with the progression of Alzheimer's disease (AD) neuropathology in the middle temporal gyrus (MTG). Here, we asked whether this decline extends across the cerebral cortex. To this end, we used the Seattle Alzheimer's Disease Brain Cell Atlas (SEA-AD) Multiregion dataset, which added single-nucleus RNA sequencing (snRNA-seq) data from nine further regions of the same donors. We analyzed 6.0 million nuclei from 84 donors spanning the full range of AD neuropathology, from none to high. Each donor contributed to up to ten regions. Twenty-six genes of citrate transport and metabolism were studied and each individual gene was related to region-specific scores of neuropathological progression with a donor-level mixed model. Astrocytic ACO1 declined as pathology advanced ({beta} = -1.06 SD per score unit, p = 7.0 x 10-5). Out of the 26 genes tested in astrocytes, ACO1 was the only astrocytic gene to pass correction for multiple testing (false discovery rate < 0.05), its estimate was negative in all ten regions, and the decline persisted in every abundant astrocyte subtype and in nucleus-level models. Within-region significance was limited to MTG, the region with the most donors, which was estimated to reflect statistical power. GLUD1 (glutamate dehydrogenase) and MDH1 (cytosolic malate dehydrogenase) declined in the same direction with weaker evidence. SLC13A5, which encodes the sodium-coupled citrate transporter NaCT, was enriched in astrocytes but showed no detectable change. Independently of disease stage, ACO1 co-varied across donors with GOT1 (cytosolic aspartate aminotransferase) and, less consistently, with the iron sensor FBXL5. Because ACO1 also encodes iron regulatory protein 1, which controls cellular iron uptake and storage, these findings point to a loss of iron-regulatory capacity in astrocytes as AD advances, a hypoth",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775465v1",
+        "reasons": [
+          "关键词『Alzheimer』(命中title)"
+        ],
+        "is_new": true
+      }
+    ],
     "特定课题组": [],
     "通讯作者订阅": []
   }
