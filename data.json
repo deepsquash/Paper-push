@@ -1,10 +1,44 @@
 {
-  "date": "2026-12-27",
-  "total": 3,
+  "date": "2026-12-28",
+  "total": 4,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.23.776424",
+        "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-27",
+        "is_early_access": true,
+        "authors": [
+          "Pesti, B.",
+          "Lauria, R.",
+          "Kumpesa, N.",
+          "Badillo, S.",
+          "Kehm, S.",
+          "Giroud, N.",
+          "Richardson, M.",
+          "Girardeau, A.",
+          "Doblmayr, V.",
+          "Takacs, L.",
+          "Schweitzer, C.",
+          "Mracsko, E.",
+          "Niewoehner, J.",
+          "Rottenberg, S.",
+          "Sultan, M.",
+          "Andersson, A.",
+          "Britschgi, M.",
+          "Hahn, K.",
+          "Valdeolivas, A."
+        ],
+        "abstract": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced amyloid uptake, chronic administration yielded a region-specific reduction in thalamic plaque burden without altering cortical or hippocampal load. Combining multiresolution spatial transcriptomics with immunostaining for amyloid plaques, we uncover that TREM2/A{beta} antibody-mediated modulation triggers an acute, spatially restricted interferon-stimulated program within microglia-enriched plaque niches. This localized neuroimmune response features interacting interferon-responsive microglia, astrocytes, and oligodendrocytes within focal microenvironments containing sparse T cells. These findings reveal a spatially concentrated immune axis driven by TREM2 modulation on plaque-associated microglia, emphasizing the necessity of resolving local cellular states when evaluating microglia-targeted therapies.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1",
+        "reasons": [
+          "关键词『Alzheimer、amyloid』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.25.776744",
         "title": "Age-Dependent Nuclear to cytoplasmic Redistribution of RNA-Binding Proteins Links Aging to ALS Pathogenesis",
