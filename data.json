@@ -1,10 +1,86 @@
 {
-  "date": "2026-12-29",
-  "total": 7,
+  "date": "2026-12-30",
+  "total": 9,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.23.776469",
+        "title": "GINIP, a regulator of GPCR neuromodulation, protects against cognitive decline in aging and in Alzheimer's Disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-29",
+        "is_early_access": true,
+        "authors": [
+          "Philibert, C. E.",
+          "Park, J.-C.",
+          "De Souza, C.",
+          "Zhao, Z.",
+          "Kornfeld, S.",
+          "Shoily, S. S.",
+          "Lucaj, C.",
+          "Yano, H.",
+          "Caldarone, B. J.",
+          "Garcia-Marcos, M."
+        ],
+        "abstract": "G protein-coupled receptors (GPCRs) are metabotropic receptors responsible for the majority of neuromodulation. Although numerous GPCR-targeting drugs are used for the treatment of a wide range of neurological disorders, success has been limited for Alzheimer's Disease (AD). This is in part due to the lack of specific GPCRs that can be targeted to achieve therapeutic benefit without overt side effects, highlighting the need for a deeper understanding of GPCR pathway components in the context of AD to identify potential new targets. Here, we describe the discovery that GINIP (G inhibitory interacting protein), a broad regulator of GPCR neuroinhibitory responses, is a protein that prevents age-associated cognitive decline and AD progression. Decreased abundance of GINIP in human brains correlates with faster cognitive decline with age and with AD, and loss of GINIP in mice caused age-dependent cognitive decline and accelerated the onset of dementia-related traits in a genetic model of AD, including loss of memory, amyloid plaque formation, and neuroinflammation. These findings identify GINIP as a protein that fosters cognitive resilience, thereby revealing a mechanism of regulation of GPCR responses that could be leveraged to envision strategies for restoring homeostatic brain activity in dementia.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776469v1",
+        "reasons": [
+          "关键词『Alzheimer、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.25.776754",
+        "title": "Prefrontal IT neurons drive cross-hemispheric postsynaptic scaling in dorsomedial striatum",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-29",
+        "is_early_access": true,
+        "authors": [
+          "Gupta, S.",
+          "Tielemans, A.",
+          "Guevara, C. A.",
+          "Westneat, N.",
+          "Huntley, G. W.",
+          "Benson, D. L."
+        ],
+        "abstract": "Cognitive functions of striatum utilize bilateral activity through reentrant cortico-basal ganglia loops. Interhemispheric imbalances in activity contribute to many disorders, yet how they are perceived and adjusted is unknown. Here, we show that mPFC corticostriatal neurons bilaterally adjust the strength of mEPSCs in direct-projecting striatal projection neurons (dSPNs) in response to sustained perturbations in dSPN activity. Such adjustments are cell-type specific and adhere to a multiplicative scaling factor, but they do not conform to expectations for postsynaptic homeostasis, as the direction of scaling either magnifies or counters the direction of activity depending on whether the perturbation is unilateral or bilateral. dSPN scaling is driven in both hemispheres by cortical IT neurons, which can adjust synaptic strength across hemispheres. In a Parkinson's mouse model with cognitive deficits this form of plasticity fails. Thus, IT neurons sense and balance activity bilaterally in striatum, abnormalities in which could contribute to cognitive impairment.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776754v1",
+        "reasons": [
+          "关键词『Parkinson』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.18.774891",
+        "title": "Quantitative susceptibility mapping with MRI reveals focal iron accumulation associated with clinically manifest behavioral-variant frontotemporal dementia due to C9orf72 expansion",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-29",
+        "is_early_access": true,
+        "authors": [
+          "Pandey, S. R.",
+          "Radhakrishnan, H.",
+          "Olm, C. A.",
+          "Cook, P. A.",
+          "Daas, S. R.",
+          "Massimo, L.",
+          "Wolk, D. A.",
+          "Gee, J.",
+          "Yushkevich, P.",
+          "Lee, E. B.",
+          "Suh, E.",
+          "Van Deerlin, V. M.",
+          "Irwin, D. J.",
+          "McMillan, C. T.",
+          "Tisdall, M. D."
+        ],
+        "abstract": "Abstract Objectives To evaluate QSM MRI in clinically silent (pre-symptomatic) C9+ individuals at risk for bvFTD or ALS, as well as symptomatic individuals with bvFTD, relative to cognitively unimpaired controls. Background Behavioral variant frontotemporal degeneration (bvFTD) is among the most common clinical presentations associated with a C9orf72 repeat expansion (C9+). Reliable in vivo neuroimaging biomarkers of disease mechanisms are currently lacking. Quantitative susceptibility mapping (QSM) MRI provides a neuroimaging tool to investigate iron-related susceptibility; however, it has rarely been studied in C9+ bvFTD. Methods Forty participants, including 6 symptomatic C9+ bvFTD patients, 17 pre-symptomatic C9+ participants, and 17 controls, underwent 3T MRI with a 3D-encoded multi-echo gradient-echo sequence and T1-weighted structural imaging. QSM maps were derived using SEPIA, and ANTsPyNet-based segmentation was used to generate cortical and subcortical ROIs registered to QSM space. Mean susceptibility, cortical thickness, and subcortical volumes were extracted across ROIs. Group differences were assessed using linear mixed-effects models accounting for age, sex, and within-subject variability, with Holm-Sidak correction for multiple comparisons. Results QSM maps demonstrated clear anatomical contrast and delineation of iron-rich basal ganglia structures. Compared with controls, bvFTD participants showed increased magnetic susceptibility values in the bilateral pallidum and putamen, consistent with elevated iron accumulation. bvFTD participants also exhibited cortical thinning in the bilateral insula, left caudal anterior cingulate, and right precentral gyrus, alongside reduced subcortical volumes in the bilateral caudate, pallidum, and right thalamus, with enlarged ventricles. Compared with healthy controls, pre-symptomatic C9+ participants showed reduced left insular cortical thickness. Conclusions Magnetic susceptibility provides distinct quantitative in",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774891v1",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.06.17.732875",
         "title": "Beyond Aging: Regional Radiomic Divergence of Alzheimer's Disease on MRI",
@@ -153,40 +229,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2025.12.01.691607v2",
         "reasons": [
           "关键词『Parkinson』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.23.776424",
-        "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-27",
-        "is_early_access": true,
-        "authors": [
-          "Pesti, B.",
-          "Lauria, R.",
-          "Kumpesa, N.",
-          "Badillo, S.",
-          "Kehm, S.",
-          "Giroud, N.",
-          "Richardson, M.",
-          "Girardeau, A.",
-          "Doblmayr, V.",
-          "Takacs, L.",
-          "Schweitzer, C.",
-          "Mracsko, E.",
-          "Niewoehner, J.",
-          "Rottenberg, S.",
-          "Sultan, M.",
-          "Andersson, A.",
-          "Britschgi, M.",
-          "Hahn, K.",
-          "Valdeolivas, A."
-        ],
-        "abstract": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced amyloid uptake, chronic administration yielded a region-specific reduction in thalamic plaque burden without altering cortical or hippocampal load. Combining multiresolution spatial transcriptomics with immunostaining for amyloid plaques, we uncover that TREM2/A{beta} antibody-mediated modulation triggers an acute, spatially restricted interferon-stimulated program within microglia-enriched plaque niches. This localized neuroimmune response features interacting interferon-responsive microglia, astrocytes, and oligodendrocytes within focal microenvironments containing sparse T cells. These findings reveal a spatially concentrated immune axis driven by TREM2 modulation on plaque-associated microglia, emphasizing the necessity of resolving local cellular states when evaluating microglia-targeted therapies.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中abstract)"
         ],
         "is_new": true
       }
