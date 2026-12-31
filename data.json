@@ -1,10 +1,120 @@
 {
-  "date": "2026-12-30",
-  "total": 9,
+  "date": "2026-12-31",
+  "total": 8,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.07.772110",
+        "title": "An SPP1-enriched microglial state and reduced astrocytic synaptic gene expression in schizophrenia",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-30",
+        "is_early_access": true,
+        "authors": [
+          "Iino, Y."
+        ],
+        "abstract": "In schizophrenia, astrocytes show reduced expression of genes involved in synaptic support. Which microglial states accompany this change remains unclear. I developed a hierarchical model to separate donor variation from nuclear sampling error. It achieved the lowest covariance estimation error among six methods in all nine simulation settings. Screening 19 cell classes across 2,008,830 prefrontal nuclei from 335 donors identified SPP1 as a consistent marker of microglial variation. I then excluded SPP1 and classified microglial nuclei in each of four brain banks using controls from the other three. A state enriched for SPP1 and phagocytic markers and depleted of homeostatic markers was more frequent in schizophrenia in every bank. Across 269 donors, adjusted fractions averaged 39.5% in schizophrenia and 25.1% in controls (equal-bank difference 14.4 percentage points, 95% CI 6.4-22.4). Higher state fractions tracked lower astrocytic synaptic program scores in both groups. Spatial transcriptomics showed peak SPP1 expression in white matter. In PsychAD, GPNMB-associated microglia contributed more to the SPP1-high fraction in Alzheimer's disease than in schizophrenia. After downweighting likely members of this subtype, SPP1-high nuclei in the state identified without SPP1 accounted for an estimated 13.6% of all microglial nuclei in schizophrenia versus 6.8% in controls across the four banks. This component tracked lower astrocytic synaptic program scores in schizophrenia across the four banks (partial r =-0.68) and in PsychAD (r = -0.77). These findings identify a pre-existing microglial state that may signal altered glial support for synaptic plasticity in schizophrenia.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772110v2",
+        "reasons": [
+          "关键词『Alzheimer』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.26.776901",
+        "title": "APOE4 and alpha-synuclein fibrils drive epigenomic and transcriptomic dysregulation of neuron-astrocyte metabolic and synaptic coupling in the hippocampus",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-30",
+        "is_early_access": true,
+        "authors": [
+          "Grgurina, I.",
+          "Le Gras, S.",
+          "Paiva, I.",
+          "Gambi, J.",
+          "Burgard, A.",
+          "Cosquer, B.",
+          "Plassard, D.",
+          "Ternier, G.",
+          "Ngonza Nito, S. B.",
+          "Mathis, C.",
+          "Lutz, P.-E.",
+          "Marzi, S.",
+          "Melki, R.",
+          "Giacobini, P.",
+          "Merienne, K.",
+          "Boutillier, A.-L."
+        ],
+        "abstract": "The APOE4 allele is the major genetic risk factor for Alzheimer's disease and dementia with Lewy bodies (DLB). How APOE4 drives cell type-specific alterations across the neuron-astrocyte axis in DLB remains poorly understood. Here, transcriptomic and epigenomic profiling (H3K27ac, H3K9ac, H3K27me3) of hippocampal astrocytes and neurons from humanized APOE3 and APOE4 knock-in mice revealed a progressive, non-cell-autonomous cascade in response to alpha-synuclein fibril challenge. While APOE3 astrocytes engaged adaptive bioenergetic and autophagic responses to alpha-synuclein fibril exposure, APOE4 astrocytes exhibited prominent metabolic dysfunction, increased chemokine expression and an aberrant pro-excitatory glutamatergic phenotype. Driven by impaired astrocytic lipid supply, APOE4 neurons engaged an energetically costly upregulation of de novo cholesterol biosynthesis genes that collapsed under alpha-synuclein fibril challenge. In the context of alpha-synuclein pathology, mature synaptic loci exhibited pronounced H3K27ac loss in APOE4 neurons, alongside widespread heterochromatin erosion. This was marked by H3K27me3 depletion with concomitant H3K27ac selective gain at genes involved in neuronal development, structural organization and excitability, directly driving their transcriptional reactivation. Together, these data demonstrate how interconnected astrocytic and neuronal metabolic dysfunction, including that of early cholesterol biosynthesis, converges on chromatin remodelling at developmental and excitability-related genomic regions, highlighting a novel mechanism through which APOE4 fuels hippocampal vulnerability.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776901v1",
+        "reasons": [
+          "关键词『Alzheimer、alpha-synuclein』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.24.776669",
+        "title": "AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-30",
+        "is_early_access": true,
+        "authors": [
+          "Iqbal, I.",
+          "Zhao, H.-B."
+        ],
+        "abstract": "Synaptic and neuronal dysfunction is an early pathological feature of Alzheimer's disease (AD), preceding overt neuronal degeneration by many years. Electroencephalography (EEG) reflects neuronal and synaptic activity, but its complex temporal and spectral features make subtle disease-associated signatures difficult to identify. Here, we developed an AI-based analytical platform using self-supervised learning to analyze auditory-evoked cortical potentials (AECPs), cortical EEG responses elicited by auditory stimulation, to identify AD-associated neural dysfunction. AECP recordings were obtained from APP/PS1 and 5xFAD mice, wild-type (WT) littermates, CBA/CaJ normal hearing mice, and C57BL/6J mice with age-related hearing loss. On a held-out test set, the model achieved an overall F1-score of 86.5% and distinguished AD-model mice from control groups, including mice with age-related hearing loss. AD recall was 78.3% at 2-5 months of age, with higher recall in older mice. Comparable results were obtained in APP/PS1 and 5xFAD mice, suggesting that the model captures shared AD-associated neural signatures across distinct AD models. Consistent with early AD-associated functional alterations identified by AI-assisted AECP analysis, immunofluorescence staining revealed amyloid precursor protein accumulation, which is an early AD-associated pathology, in the auditory cortex of two-month-old APP/PS1 mice but not WT mice. Integrated Gradients analysis identified early-latency AECP components within the first 50 ms after stimulus onset as a major source of discriminative information. These findings support AI-assisted AECP analysis as a promising noninvasive approach for early detection and longitudinal assessment of AD-associated neural dysfunction, with potential applications to other neurological disorders.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776669v1",
+        "reasons": [
+          "关键词『Alzheimer、amyloid』(命中title/abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.28.777177",
+        "title": "Microtubule Associated Protein Tau Regulation of PI3K/Akt Survival Signaling in Neurons",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-30",
+        "is_early_access": true,
+        "authors": [
+          "Thapa, N.",
+          "Chen, M.",
+          "Wen, T.",
+          "Lettman, M. M.",
+          "Awasthi, P.",
+          "Cryns, V. L.",
+          "Audhya, A.",
+          "Anderson, R. A."
+        ],
+        "abstract": "Neuronal cell survival is critical for delaying or postponing the development of neurodegenerative diseases, including Alzheimer and Parkinson diseases. Yet, the understanding of mechanism of how tauopathies are associated with progressive loss of functional and surviving neurons in brain remains unclear. We have shown that the non-neuronal microtubule-associated protein 4 (MAP4) binds and regulates the class I PI 3-kinase (PI3K) a major PI 3-kinase responsible for activating the PI3K/Akt survival signaling in response to activated tyrosine receptor kinases. The neuronal microtubule binding protein Tau is homologous to MAP4 in the PI 3- kinase binding regions, and here we reveal that tau interacts with PI3K. Tau and PI3K are spatially localized at the microtubule tract of mouse primary hippocampus and iPSC-derived human neurons. Tau association with PI3K drives PI3,4,5P3 lipid messenger generation and activation of Akt at the proximity of microtubules in axons and dendrites. Microtubule disruption or the loss of tau affects insulin-stimulated Akt activation. This study unveils the possible mechanism on how tauopathies affect PI3K/Akt survival signaling pathway leading to loss of functional and surviving neurons during the development of neurodegenerative diseases.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777177v1",
+        "reasons": [
+          "关键词『Alzheimer、Parkinson、tau』(命中abstract/title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.23.776318",
+        "title": "Reproducible ALS- and FTD-Specific Transcriptomic Changes: A Brain snRNA-seq Meta-Analysis",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-30",
+        "is_early_access": true,
+        "authors": [
+          "Yamakawa, M.",
+          "Javadi, S.",
+          "Ohashi, M.",
+          "Meng, A.",
+          "Ong, K.",
+          "Tansey, M. G.",
+          "Ravits, J.",
+          "Rexach, J. E."
+        ],
+        "abstract": "Amyotrophic lateral sclerosis (ALS) and behavioral variant frontotemporal dementia (bvFTD) with TDP-43 protein pathology represent a neuropathological disease spectrum, comprised at each end by distinct clinical disorders that impact either motor or behavioral circuits. While clinically distinct disorders, ALS and bvFTD also show variable clinical, genetic, and neuropathological overlap, suggestive of both shared and distinct molecular mechanisms. Multiple comparative single-nucleus RNA-seq (snRNA-seq) studies of ALS and bvFTD have directly compared affected cerebral cortex tissues to confidently identify shared disease traits. Here, to confidently identify disorder-distinguishing transcriptomic traits of ALS and bvFTD, we combined high-dimensional Weighted Gene Co-expression Network Analysis (hdWGCNA) and predictive modeling across 3 publicly available 10X-based snRNA-seq datasets to define and score robust modules that predict ALS and bvFTD status within motor or frontal cortex respectively, regardless of sporadic or C9orf72 expansion-associated ALS and bvFTD. We found robust shared and distinct traits between C9orf72 hexanucleotide expansion carriers and sporadic cases, indicating close molecular phenotypic alignment. ALS neurons specifically showed coordinated up-regulation of antisense lncRNAs located within exceptionally long synaptic genes, which were reproducibly downregulated in bvFTD frontal cortex. bvFTD cases displayed multiple distinct glial states, including oligodendrocytes engaging in increased stress signaling and reduced maturation/myelination states and decreased lncRNAs in astrocytes. The transcriptional changes in human iPSC-derived neuron models with TDP-43 dysfunction recapitulated bvFTD transcriptomic changes only partially and not at all for ALS. This study demonstrates that while ALS and bvFTD with TDP-43 pathology share considerable cellular molecular overlap, they also involve reproducible, distinct, and specific molecular changes of neur",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776318v1",
+        "reasons": [
+          "关键词『amyotrophic lateral sclerosis』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.23.776469",
         "title": "GINIP, a regulator of GPCR neuromodulation, protects against cognitive decline in aging and in Alzheimer's Disease",
@@ -78,157 +188,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774891v1",
         "reasons": [
           "关键词『neurodegeneration』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.06.17.732875",
-        "title": "Beyond Aging: Regional Radiomic Divergence of Alzheimer's Disease on MRI",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-28",
-        "is_early_access": true,
-        "authors": [
-          "Sharma, M. S.",
-          "Agarwal, R.",
-          "Tiwari, N.",
-          "Sharma, M.",
-          "Kaushik, A."
-        ],
-        "abstract": "Normal brain aging and Alzheimer's disease (AD) both produce progressive structural change, making neuro-degeneration difficult to distinguish from normative atrophy. This study investigated whether AD amplifies, diverges from, or selectively perturbs age-associated radiomic patterns. T1-weighted magnetic resonance images from the Alzheimer's Disease Neuroimaging Initiative were segmented into ten regions with 107 radiomic features each. Features age-associated in cognitively normal (CN) participants (Spearman correlation) were compared with AD within matched age bins by permutation Welch's t-tests with false discovery rate correction. Males and females were analysed separately, each in a clinical and an amyloid-PET-confirmed cohort; all features were also tested without age-based selection, and the analysis was repeated in independent OASIS-3 data. Fifteen age-associated features in males and seven in females separated CN from AD in at least two age bins in both cohorts of their sex, four in both sexes: hippocampal cluster tendency, maximal correlation coefficient and gray-level non-uniformity, and cingulum kurtosis. Without this selection, 53 further features in males and 21 in females separated the groups, all hippocampal or entorhinal. Overall, 55 of 56 age-associated features differed in the direction of the age trend, consistent with amplification. After regional volume adjustment, 19 of the 22 age-filtered features remained significant. Cingulum kurtosis also separated CN from late mild cognitive impairment (LMCI). In OASIS-3, 14 of 22 age-filtered and 78 of 89 full-region features replicated with unchanged direction. Alzheimer's- related radiomic divergence is concentrated in medial temporal and cingulate structures, detectable at LMCI, and reproducible across sex, cohort definition and dataset.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.06.17.732875v3",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.23.776209",
-        "title": "Regional brain atrophy as a neuroanatomical signature of Alzheimer's disease progression in Down syndrome: A multi-site study",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-28",
-        "is_early_access": true,
-        "authors": [
-          "DiProspero, N. D.",
-          "Tang, W. J.",
-          "Parker, D. M.",
-          "Taylor, L. M.",
-          "Bock, J. R.",
-          "McMillan, L. C.",
-          "Rosas, H. D.",
-          "Ances, B. M.",
-          "Handen, B. L.",
-          "Silverman, W.",
-          "Lott, I. T.",
-          "Mapstone, M.",
-          "Head, E.",
-          "Christian, B. T.",
-          "Brickman, A. M.",
-          "Yassa, M. A.",
-          "Alzheimer's Biomarker Consortium - Down Syndrome (ABC-DS),"
-        ],
-        "abstract": "Background: Adults with Down syndrome (DS) face a near-universal risk of Alzheimer's disease (AD). Neurodegeneration is a key feature of AD progression, but it remains unclear which regional brain volume changes mark the transition from cognitive stability to impairment in DS and how these changes relate to cognitive outcomes. Methods: We analyzed T1-weighted images from 232 participants in the Alzheimer's Biomarker Consortium - Down Syndrome study: 202 individuals who were cognitively stable (CS) and 30 individuals with cognitive impairment (CI). FreeSurfer-derived regional volumes were harmonized and normalized by intracranial volume. Volume differences across clinical status groups and associations with global cognition and episodic memory were assessed. Results: The CI group had smaller volumes in 14 subcortical, temporal, parietal, and frontal regions and greater choroid plexus volume. Among these, amygdala and middle temporal gyrus volumes best classified clinical status. Volume-cognition relationships were restricted to memory-related temporal lobe regions supporting memory in the CS group but extended across frontal, parietal, limbic, and striatal regions in the CI group, reflecting impairment across multiple cognitive domains. Discussion: Amygdala and temporal cortex atrophy are reliable volumetric markers of symptomatic AD-DS. The dissociation between brain-behavior associations restricted to the temporal lobe in the CS group and widespread cortical associations in the CI group parallels the progressive expansion of AD pathology across the clinical spectrum. Larger choroid plexus volume in the CI group represents a novel finding warranting further investigation. These results provide a structural reference for biomarker development and disease monitoring in AD-DS.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776209v1",
-        "reasons": [
-          "关键词『Alzheimer、neurodegeneration』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.23.776383",
-        "title": "Episodic memory and spatial cognition subcomponents differentially relate to medial temporal subregion volumes and p-tau217 in old age",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-28",
-        "is_early_access": true,
-        "authors": [
-          "Iliopoulos, P.",
-          "Gellersen, H. M.",
-          "Rong, B.",
-          "Wenke, L.",
-          "Engler, S.",
-          "Behrenbruch, N.",
-          "Schumann-Werner, B.",
-          "Morgado, B.",
-          "Wiltfang, J.",
-          "Esselmann, H.",
-          "Berron, D.",
-          "Speck, O.",
-          "Wolbers, T.",
-          "Cichy, R. M.",
-          "Maass, A.",
-          "Duezel, E."
-        ],
-        "abstract": "Episodic memory (EM) and spatial cognition can be decomposed into subcomponent processes. Whether they equally track age-related volume loss of medial temporal lobe (MTL) subregions and Alzheimers disease biomarkers is unclear. We performed a within-person deep phenotyping of four component processes comprising EM and spatial navigation and related them to ultra-high-resolution 7T MRI measures of MTL subregions and plasma p-tau217 in 162 cognitively unimpaired older adults (69 with MRI, 139 with p-tau217) and 56 young adults (with MRI). Hippocampal tail volume was positively associated with the mnemonic discrimination (MD) component of EM independent of p-tau217. The visuospatial memory component and cognitive mapping were positively associated with entorhinal cortex (ERC) volume. There was no robust relationship for the associative memory component of EM. None of these associations were significant in young adults. The tail-MD and ERC-visuospatial memory links were stronger with higher education. Higher p-tau217 related to lower right ERC volume which in turn mediated an association between p-tau217 and poorer visuospatial memory. Thus, EM and spatial cognition subcomponents differentially relate to MTL subregion volumes within the same individual and non-uniformly to p-tau217 burden, indicating a need to tailor cognitive measures assessing the transition to early Alzheimers disease and its progression.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776383v1",
-        "reasons": [
-          "关键词『Alzheimer、tau』(命中abstract/title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.23.775798",
-        "title": "Structural hubs for diagnosis, peripheral regions for recovery: differentiable whole-brain modeling in Alzheimer's disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-28",
-        "is_early_access": true,
-        "authors": [
-          "Roffet, F.",
-          "Montana-Valverde, G.",
-          "Deco, G.",
-          "Delrieux, C.",
-          "Patow, G."
-        ],
-        "abstract": "Non-invasive brain stimulation holds promise for Alzheimer's disease, but whether the most affected regions are also the best places to intervene remains unknown. Whole-brain models could address this question but typically average away differences between regions and individuals. Here, we used gradient-based optimization to fit these models to each individual's static and dynamic functional connectivity. In healthy young adults, the resulting models outperformed group-level and homogeneous ones, including on held-out data, and encoded cognitive state. Across the clinical spectrum of Alzheimer's disease, model parameters distinguished patients from controls and tracked cognitive decline, most strongly in highly connected hubs. The gradients also identified in silico perturbations that brought patients' simulated dynamics closer to individual healthy controls, outperforming random and disease-directed alternatives. These perturbations drew their leverage from weakly connected regions rather than from the hubs most altered by the disease. We propose these regions as candidate stimulation targets for interventional validation.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.775798v1",
-        "reasons": [
-          "关键词『Alzheimer』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.1101/2024.11.11.623071",
-        "title": "The impact of FreeSurfer versions on structural neuroimaging analyses of Parkinson's disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-28",
-        "is_early_access": true,
-        "authors": [
-          "Chatelain, Y.",
-          "Sokolowski, A.",
-          "Sivakolunthu, V.",
-          "Bhagwat, N.",
-          "Kirbizakis, D.",
-          "Dugre, M.",
-          "Poline, J.-B.",
-          "Sharp, M.",
-          "Glatard, T."
-        ],
-        "abstract": "Image processing software impacts the quantification of brain measures, playing an important role in the search for clinical biomarkers. We investigated the impact of the variability between FreeSurfer releases on the estimation of structural brain measures in Parkinson's disease (PD). Structural brain scans from 135 controls and 280 patients were analyzed with FreeSurfer versions 5.3, 6.0.1, 7.3.2, and 8.2.0, including longitudinal data from 135 controls and 138 patients. First, we measured the differences in the estimation of volume, surface area, and cortical thickness between FreeSurfer versions. Second, we focused on the relationship between MRI-derived brain measures and group differences as well as the disease severity clinical outcome, which were evaluated both cross-sectionally and longitudinally. We found high software-induced variability in the estimation of all three structural measures, which impacted associations with clinical outcomes. There were differences between software versions in group differences between patients and healthy controls in subcortical volume and vertex-wise cortical thickness. Software variability also impacted the estimated relationship between brain structure and disease severity in patients. FS8 was the version closest to FS7 for surface area and cortical thickness (51% and 72% of the regions differed), but agreed least with the other versions on subcortical volumes. Hence, software variability not only relates to the estimation of structural measures, but it also impacts clinically-relevant MRI measures. Our study provides insight into the reproducibility of structural neuroimaging studies in PD populations.",
-        "url": "https://www.biorxiv.org/content/10.1101/2024.11.11.623071v2",
-        "reasons": [
-          "关键词『Parkinson』(命中title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2025.12.01.691607",
-        "title": "Elucidating an anterior cingulate circuit for self-initiated actions and rescue of Parkinsonian akinesia",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-28",
-        "is_early_access": true,
-        "authors": [
-          "Ulloa Severino, F.",
-          "Lu, B.",
-          "Kim, J.",
-          "Friedman, A.",
-          "Roshchina, M.",
-          "Johnson, S.",
-          "Bakhurin, K.",
-          "Eroglu, C.",
-          "Yin, H."
-        ],
-        "abstract": "Dopamine (DA) depletion is known to result in Parkinsonian symptoms such as the inability to initiate movements (akinesia). While Parkinsonian akinesia is traditionally associated with reduced DA signaling in the striatum, the contribution of cortical regions that also receive DA projections and project to the striatum remains unclear. Here, we identify a previously unexplored cortical circuit involving D1-like dopamine receptor-expressing neurons in the anterior cingulate cortex (ACC) that is critical for initiating goal-directed movements. We find that a selective activation of ACC-D1+ neurons can flexibly drive targeted movement and locomotion even in akinetic mice after dopamine depletion or receptor antagonism. These findings uncover a cortical mechanism for movement initiation and offer promising new therapeutic targets for treating Parkinsonian akinesia.",
-        "url": "https://www.biorxiv.org/content/10.64898/2025.12.01.691607v2",
-        "reasons": [
-          "关键词『Parkinson』(命中title)"
         ],
         "is_new": true
       }
