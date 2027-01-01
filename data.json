@@ -1,10 +1,86 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "total": 8,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.64898/2026.12.29.777216",
+        "title": "Neuron-Derived Ferritin-containing Extracellular Vesicles Reflect alpha-Synuclein-Induced Ferritin Degradation and Nigral Iron Burden in Parkinson's Disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-31",
+        "is_early_access": true,
+        "authors": [
+          "Luo, L.",
+          "Su, D.",
+          "Lam, J. S. T.",
+          "Huang, Y.",
+          "Yuan, J.",
+          "Tao, F.",
+          "Yu, Z."
+        ],
+        "abstract": "Abstract Background: Parkinson's disease (PD) is characterized by alpha-synuclein (alpha-syn) aggregation and iron deposition in the substantia nigra pars compacta (SNc). While ferritin is essential for maintaining intracellular iron homeostasis, its potential dysregulation by alpha-syn and whether this process is reflected in peripheral blood remain unclear. Objectives: To evaluate plasma neuron-derived ferritin-containing extracellular vesicles (NDFEVs) as a peripheral indicator of ferritin dysregulation in PD and to elucidate mechanisms underlying alpha-syn-driven iron dyshomeostasis. Methods: Plasma NDFEVs were quantified using nanoscale flow cytometry in 100 PD, 49 multiple system atrophy (MSA), 20 isolated REM sleep behavior disorder (iRBD) patients, and 60 healthy controls (HCs). Brain iron deposition was evaluated using quantitative susceptibility mapping (QSM) MRI. Cellular models were utilized to assess the interaction between alpha-syn, ferritin, and ubiquitin-proteasome degradation pathways using co-immunoprecipitation and immunofluorescence. Results: Plasma NDFEV concentrations were lower in PD than in HCs and MSA and were lower in iRBD than in HCs. In PD, lower NDFEV concentrations were moderately associated with higher SNc iron deposition and were inversely correlated with motor severity. In cellular models, alpha-syn perturbation was associated with reduced ferritin, increased intracellular Fe2+, enhanced ferritin-Itch interaction, and increased ferritin ubiquitination. Proteasome inhibition attenuated alpha-syn-associated ferritin loss. Conclusions: NDFEVs may serve as a peripheral indicator of ferritin dysregulation and SNc iron burden in PD. Cellular data support an association between alpha-syn pathology, ferritin loss, proteasome-dependent degradation, and intracellular iron accumulation. The observed ferritin-Itch interaction suggests that Itch may contribute to this pathway. Keywords: Iron metabolism; Ferritin; alpha-synuclein; Extracellular v",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777216v1",
+        "reasons": [
+          "关键词『Parkinson、alpha-synuclein』(命中title)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.10.19.760199",
+        "title": "Brain pericytes are an oxidative stress-sensitive cell population damaged through ROS-dependent TRPA1 activation.",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-31",
+        "is_early_access": true,
+        "authors": [
+          "Groten, C. J.",
+          "Kwan, J.",
+          "Groening, J.",
+          "Belleville, M.",
+          "Weilinger, N.",
+          "Bai, Y.",
+          "Wendt, S.",
+          "Kortje, Z.",
+          "Olarinde, F.",
+          "Chung, I.",
+          "Choi, H. B.",
+          "Bernier, L.-P.",
+          "Rungta, R.",
+          "MacVicar, B. A."
+        ],
+        "abstract": "Oxidative stress is a pathological process driven by an imbalance between the production and clearance of reactive oxygen species (ROS). It is a hallmark of numerous brain disorders, driving neuroinflammation, blood-brain barrier (BBB) disruption, and neurodegeneration. Here, we used two-photon microscopy in rodent brain slices to evaluate cell-type vulnerability to oxidative stress. We identified a microvascular cell population displaying pronounced sensitivity to H2O2 and thiol oxidation. These Pdgfr-{beta} expressing cells were identified as pericytes and perivascular fibroblasts. Because pericytes regulate capillary perfusion and BBB integrity, we examined mechanisms driving their injury. Pericyte damage was independent of apoptosis or necroptosis, but required Ca2+ influx. While blocking voltage-gated Ca2+, TRPC, Orai channels was ineffective, inhibitors of TRPA1 channels reduced pericyte damage. Immunostaining and western blotting showed TRPA1 associated with brain capillaries and pericytes. Functionally, TRPA1 regulated uptake of the pericyte-selective marker NeuroTrace, whereas pericyte GCaMP6f imaging demonstrated that TRPA1 was not the primary driver of cytosolic Ca2+ elevations during oxidative stress. These findings establish pericytes as vulnerable targets of oxidative stress and implicate TRPA1 as a mediator of pericyte structural degeneration. This sensitivity to oxidative stress, mediated by ROS-TRPA1 coupling, could contribute to the pericyte stress and degeneration observed in brain pathology.",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.10.19.760199v2",
+        "reasons": [
+          "关键词『neurodegeneration』(命中abstract)"
+        ],
+        "is_new": true
+      },
+      {
+        "doi": "10.64898/2026.12.30.777654",
+        "title": "Interleukin-17 Receptor A localization and the effects of interleukin-17A on neuronal morphogenesis",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2026-12-31",
+        "is_early_access": true,
+        "authors": [
+          "Itagaki, K.",
+          "Nakamura, K.",
+          "Sanaka, S.",
+          "Kubo, A.",
+          "Kamiya, S.",
+          "Kurama, Y.",
+          "Morikawa, M.",
+          "Iwata, S.",
+          "Takei, Y.",
+          "Sasaki, T."
+        ],
+        "abstract": "Inflammatory cytokines have been implicated in altered brain development and the pathogenesis of neurodevelopmental disorders. However, the extent to which these cytokines directly influence neuronal morphology and thereby affect neural circuit formation remains poorly understood. Interleukin-17A (IL-17A) mediates several effects of maternal immune activation on the developing brain. To investigate its role in neuronal morphogenesis, the distribution of IL-17 receptor A (IL17RA) was examined in fetal mouse brain sections and primary neuronal cultures. In the fetal hippocampus, IL17RA was detected in most doublecortin-positive immature neurons in the CA1 region. In primary neuronal cultures prepared from embryonic mouse hippocampi, IL17RA immunoreactivity extended from neuronal somata along developing neurites to growth cones at neurite tips. At later stages, IL17RA was detected along dendrites and axons. The IL17RA and tau signals overlapped partially. To assess the morphological effects of direct IL-17A exposure independently of maternal immune activation, cultures received either IL-17A or control medium for 24 hours at four distinct developmental stages. In exploratory comparisons of individual neurons, IL-17A-treated neurons had more primary processes extending from the soma on days 2 and 4 in culture. On day 2, the median number of primary neurites was twice that in controls, and the mean area of the largest growth cone per neuron was 77% greater. On day 4, Sholl analysis revealed more dendritic intersections in treated neurons at radii of 15 and 20 m from the soma center. On days 2, 4, 7 and 14, mean soma area, total process length and convex hull area (a measure of the spatial extent of neuronal processes) were greater in IL-17A-treated neurons. At each stage, this pattern was observed in all three culture preparations examined. On day 14, mean dendritic convex hull area was 72% greater in treated neurons, whereas the median number of primary dendrites was se",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777654v1",
+        "reasons": [
+          "关键词『tau』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.07.772110",
         "title": "An SPP1-enriched microglial state and reduced astrocytic synaptic gene expression in schizophrenia",
@@ -112,82 +188,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776318v1",
         "reasons": [
           "关键词『amyotrophic lateral sclerosis』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.23.776469",
-        "title": "GINIP, a regulator of GPCR neuromodulation, protects against cognitive decline in aging and in Alzheimer's Disease",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-29",
-        "is_early_access": true,
-        "authors": [
-          "Philibert, C. E.",
-          "Park, J.-C.",
-          "De Souza, C.",
-          "Zhao, Z.",
-          "Kornfeld, S.",
-          "Shoily, S. S.",
-          "Lucaj, C.",
-          "Yano, H.",
-          "Caldarone, B. J.",
-          "Garcia-Marcos, M."
-        ],
-        "abstract": "G protein-coupled receptors (GPCRs) are metabotropic receptors responsible for the majority of neuromodulation. Although numerous GPCR-targeting drugs are used for the treatment of a wide range of neurological disorders, success has been limited for Alzheimer's Disease (AD). This is in part due to the lack of specific GPCRs that can be targeted to achieve therapeutic benefit without overt side effects, highlighting the need for a deeper understanding of GPCR pathway components in the context of AD to identify potential new targets. Here, we describe the discovery that GINIP (G inhibitory interacting protein), a broad regulator of GPCR neuroinhibitory responses, is a protein that prevents age-associated cognitive decline and AD progression. Decreased abundance of GINIP in human brains correlates with faster cognitive decline with age and with AD, and loss of GINIP in mice caused age-dependent cognitive decline and accelerated the onset of dementia-related traits in a genetic model of AD, including loss of memory, amyloid plaque formation, and neuroinflammation. These findings identify GINIP as a protein that fosters cognitive resilience, thereby revealing a mechanism of regulation of GPCR responses that could be leveraged to envision strategies for restoring homeostatic brain activity in dementia.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776469v1",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.25.776754",
-        "title": "Prefrontal IT neurons drive cross-hemispheric postsynaptic scaling in dorsomedial striatum",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-29",
-        "is_early_access": true,
-        "authors": [
-          "Gupta, S.",
-          "Tielemans, A.",
-          "Guevara, C. A.",
-          "Westneat, N.",
-          "Huntley, G. W.",
-          "Benson, D. L."
-        ],
-        "abstract": "Cognitive functions of striatum utilize bilateral activity through reentrant cortico-basal ganglia loops. Interhemispheric imbalances in activity contribute to many disorders, yet how they are perceived and adjusted is unknown. Here, we show that mPFC corticostriatal neurons bilaterally adjust the strength of mEPSCs in direct-projecting striatal projection neurons (dSPNs) in response to sustained perturbations in dSPN activity. Such adjustments are cell-type specific and adhere to a multiplicative scaling factor, but they do not conform to expectations for postsynaptic homeostasis, as the direction of scaling either magnifies or counters the direction of activity depending on whether the perturbation is unilateral or bilateral. dSPN scaling is driven in both hemispheres by cortical IT neurons, which can adjust synaptic strength across hemispheres. In a Parkinson's mouse model with cognitive deficits this form of plasticity fails. Thus, IT neurons sense and balance activity bilaterally in striatum, abnormalities in which could contribute to cognitive impairment.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776754v1",
-        "reasons": [
-          "关键词『Parkinson』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.18.774891",
-        "title": "Quantitative susceptibility mapping with MRI reveals focal iron accumulation associated with clinically manifest behavioral-variant frontotemporal dementia due to C9orf72 expansion",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-29",
-        "is_early_access": true,
-        "authors": [
-          "Pandey, S. R.",
-          "Radhakrishnan, H.",
-          "Olm, C. A.",
-          "Cook, P. A.",
-          "Daas, S. R.",
-          "Massimo, L.",
-          "Wolk, D. A.",
-          "Gee, J.",
-          "Yushkevich, P.",
-          "Lee, E. B.",
-          "Suh, E.",
-          "Van Deerlin, V. M.",
-          "Irwin, D. J.",
-          "McMillan, C. T.",
-          "Tisdall, M. D."
-        ],
-        "abstract": "Abstract Objectives To evaluate QSM MRI in clinically silent (pre-symptomatic) C9+ individuals at risk for bvFTD or ALS, as well as symptomatic individuals with bvFTD, relative to cognitively unimpaired controls. Background Behavioral variant frontotemporal degeneration (bvFTD) is among the most common clinical presentations associated with a C9orf72 repeat expansion (C9+). Reliable in vivo neuroimaging biomarkers of disease mechanisms are currently lacking. Quantitative susceptibility mapping (QSM) MRI provides a neuroimaging tool to investigate iron-related susceptibility; however, it has rarely been studied in C9+ bvFTD. Methods Forty participants, including 6 symptomatic C9+ bvFTD patients, 17 pre-symptomatic C9+ participants, and 17 controls, underwent 3T MRI with a 3D-encoded multi-echo gradient-echo sequence and T1-weighted structural imaging. QSM maps were derived using SEPIA, and ANTsPyNet-based segmentation was used to generate cortical and subcortical ROIs registered to QSM space. Mean susceptibility, cortical thickness, and subcortical volumes were extracted across ROIs. Group differences were assessed using linear mixed-effects models accounting for age, sex, and within-subject variability, with Holm-Sidak correction for multiple comparisons. Results QSM maps demonstrated clear anatomical contrast and delineation of iron-rich basal ganglia structures. Compared with controls, bvFTD participants showed increased magnetic susceptibility values in the bilateral pallidum and putamen, consistent with elevated iron accumulation. bvFTD participants also exhibited cortical thinning in the bilateral insula, left caudal anterior cingulate, and right precentral gyrus, alongside reduced subcortical volumes in the bilateral caudate, pallidum, and right thalamus, with enlarged ventricles. Compared with healthy controls, pre-symptomatic C9+ participants showed reduced left insular cortical thickness. Conclusions Magnetic susceptibility provides distinct quantitative in",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774891v1",
-        "reasons": [
-          "关键词『neurodegeneration』(命中abstract)"
         ],
         "is_new": true
       }
