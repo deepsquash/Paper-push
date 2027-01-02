@@ -1,10 +1,30 @@
 {
-  "date": "2027-01-01",
-  "total": 8,
+  "date": "2027-01-02",
+  "total": 4,
   "feeds": {
     "突触与学习记忆": [],
     "神经环路与行为": [],
     "神经退行性疾病": [
+      {
+        "doi": "10.1101/2023.02.06.527297",
+        "title": "The remarkable complexity of the brain microbiome in health and disease",
+        "journal": "bioRxiv · Neuroscience",
+        "published_online": "2027-01-01",
+        "is_early_access": true,
+        "authors": [
+          "Hu, X.",
+          "Mckenzie, C.-A.",
+          "Smith, C.",
+          "Haas, J. G.",
+          "Lathe, R."
+        ],
+        "abstract": "Microbes in human brain and their potential contribution to neurodegenerative conditions such as Alzheimers disease (AD) have long been debated. We recently developed a new method (the electronic tree of life, eToL) based on small subunit ribosomal RNA (rRNA) probes, further confirmed by large subunit rRNA analysis, to comprehensively address the spectrum of microorganisms in control and AD brain. We report a remarkable diversity of brain microbes in control brain. The most abundant are fungi, bacteria, and chloroplastida, and we report detailed identification of representative microbial species. The pattern is substantially conserved across different bilateran species from Drosophila to human. In terms of diversity, the human brain microbiome appears to be a subset ([~]20%) of the gut microbiome. Adenovirus type C was the major virus found in human brain; other viruses were not well represented. However, the spectrum of brain microbes differed between individuals as well as between brain regions examined from single individuals (amygdala, cingulate cortex, hippocampus, hypothalamus); of these four regions, the highest microbial burden was in cingulate cortex. There was evidence of spreading of pathogens between brain regions in single individuals. Some microbes are over-represented in AD brain according to two measures: (i) absolute number of microbes normalized to endogenous human transcripts, and (ii) the number of brain specimens showing overabundance versus control. Species over-represented in AD brain according to both measures notably include bacteria (Streptococcus, Staphylococcus/Bacillus, Sphingomonas/Ralstonia) and fungi (Acrocalymma/Altenaria/Aureobasidium of the Aspergillus group; Komagataella of the Candida group, Cortinarius of the Schizophyllum group, and Tausonia of the Cryptococcus group), that are all related to known human pathogens. In addition, an uncharacterized chloroplastida (algae-related) species was more abundant in AD brain samples. Alth",
+        "url": "https://www.biorxiv.org/content/10.1101/2023.02.06.527297v3",
+        "reasons": [
+          "关键词『Alzheimer、tau』(命中abstract)"
+        ],
+        "is_new": true
+      },
       {
         "doi": "10.64898/2026.12.29.777216",
         "title": "Neuron-Derived Ferritin-containing Extracellular Vesicles Reflect alpha-Synuclein-Induced Ferritin Degradation and Nigral Iron Burden in Parkinson's Disease",
@@ -78,116 +98,6 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777654v1",
         "reasons": [
           "关键词『tau』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.07.772110",
-        "title": "An SPP1-enriched microglial state and reduced astrocytic synaptic gene expression in schizophrenia",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-30",
-        "is_early_access": true,
-        "authors": [
-          "Iino, Y."
-        ],
-        "abstract": "In schizophrenia, astrocytes show reduced expression of genes involved in synaptic support. Which microglial states accompany this change remains unclear. I developed a hierarchical model to separate donor variation from nuclear sampling error. It achieved the lowest covariance estimation error among six methods in all nine simulation settings. Screening 19 cell classes across 2,008,830 prefrontal nuclei from 335 donors identified SPP1 as a consistent marker of microglial variation. I then excluded SPP1 and classified microglial nuclei in each of four brain banks using controls from the other three. A state enriched for SPP1 and phagocytic markers and depleted of homeostatic markers was more frequent in schizophrenia in every bank. Across 269 donors, adjusted fractions averaged 39.5% in schizophrenia and 25.1% in controls (equal-bank difference 14.4 percentage points, 95% CI 6.4-22.4). Higher state fractions tracked lower astrocytic synaptic program scores in both groups. Spatial transcriptomics showed peak SPP1 expression in white matter. In PsychAD, GPNMB-associated microglia contributed more to the SPP1-high fraction in Alzheimer's disease than in schizophrenia. After downweighting likely members of this subtype, SPP1-high nuclei in the state identified without SPP1 accounted for an estimated 13.6% of all microglial nuclei in schizophrenia versus 6.8% in controls across the four banks. This component tracked lower astrocytic synaptic program scores in schizophrenia across the four banks (partial r =-0.68) and in PsychAD (r = -0.77). These findings identify a pre-existing microglial state that may signal altered glial support for synaptic plasticity in schizophrenia.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772110v2",
-        "reasons": [
-          "关键词『Alzheimer』(命中abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.26.776901",
-        "title": "APOE4 and alpha-synuclein fibrils drive epigenomic and transcriptomic dysregulation of neuron-astrocyte metabolic and synaptic coupling in the hippocampus",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-30",
-        "is_early_access": true,
-        "authors": [
-          "Grgurina, I.",
-          "Le Gras, S.",
-          "Paiva, I.",
-          "Gambi, J.",
-          "Burgard, A.",
-          "Cosquer, B.",
-          "Plassard, D.",
-          "Ternier, G.",
-          "Ngonza Nito, S. B.",
-          "Mathis, C.",
-          "Lutz, P.-E.",
-          "Marzi, S.",
-          "Melki, R.",
-          "Giacobini, P.",
-          "Merienne, K.",
-          "Boutillier, A.-L."
-        ],
-        "abstract": "The APOE4 allele is the major genetic risk factor for Alzheimer's disease and dementia with Lewy bodies (DLB). How APOE4 drives cell type-specific alterations across the neuron-astrocyte axis in DLB remains poorly understood. Here, transcriptomic and epigenomic profiling (H3K27ac, H3K9ac, H3K27me3) of hippocampal astrocytes and neurons from humanized APOE3 and APOE4 knock-in mice revealed a progressive, non-cell-autonomous cascade in response to alpha-synuclein fibril challenge. While APOE3 astrocytes engaged adaptive bioenergetic and autophagic responses to alpha-synuclein fibril exposure, APOE4 astrocytes exhibited prominent metabolic dysfunction, increased chemokine expression and an aberrant pro-excitatory glutamatergic phenotype. Driven by impaired astrocytic lipid supply, APOE4 neurons engaged an energetically costly upregulation of de novo cholesterol biosynthesis genes that collapsed under alpha-synuclein fibril challenge. In the context of alpha-synuclein pathology, mature synaptic loci exhibited pronounced H3K27ac loss in APOE4 neurons, alongside widespread heterochromatin erosion. This was marked by H3K27me3 depletion with concomitant H3K27ac selective gain at genes involved in neuronal development, structural organization and excitability, directly driving their transcriptional reactivation. Together, these data demonstrate how interconnected astrocytic and neuronal metabolic dysfunction, including that of early cholesterol biosynthesis, converges on chromatin remodelling at developmental and excitability-related genomic regions, highlighting a novel mechanism through which APOE4 fuels hippocampal vulnerability.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776901v1",
-        "reasons": [
-          "关键词『Alzheimer、alpha-synuclein』(命中abstract/title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.24.776669",
-        "title": "AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-30",
-        "is_early_access": true,
-        "authors": [
-          "Iqbal, I.",
-          "Zhao, H.-B."
-        ],
-        "abstract": "Synaptic and neuronal dysfunction is an early pathological feature of Alzheimer's disease (AD), preceding overt neuronal degeneration by many years. Electroencephalography (EEG) reflects neuronal and synaptic activity, but its complex temporal and spectral features make subtle disease-associated signatures difficult to identify. Here, we developed an AI-based analytical platform using self-supervised learning to analyze auditory-evoked cortical potentials (AECPs), cortical EEG responses elicited by auditory stimulation, to identify AD-associated neural dysfunction. AECP recordings were obtained from APP/PS1 and 5xFAD mice, wild-type (WT) littermates, CBA/CaJ normal hearing mice, and C57BL/6J mice with age-related hearing loss. On a held-out test set, the model achieved an overall F1-score of 86.5% and distinguished AD-model mice from control groups, including mice with age-related hearing loss. AD recall was 78.3% at 2-5 months of age, with higher recall in older mice. Comparable results were obtained in APP/PS1 and 5xFAD mice, suggesting that the model captures shared AD-associated neural signatures across distinct AD models. Consistent with early AD-associated functional alterations identified by AI-assisted AECP analysis, immunofluorescence staining revealed amyloid precursor protein accumulation, which is an early AD-associated pathology, in the auditory cortex of two-month-old APP/PS1 mice but not WT mice. Integrated Gradients analysis identified early-latency AECP components within the first 50 ms after stimulus onset as a major source of discriminative information. These findings support AI-assisted AECP analysis as a promising noninvasive approach for early detection and longitudinal assessment of AD-associated neural dysfunction, with potential applications to other neurological disorders.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776669v1",
-        "reasons": [
-          "关键词『Alzheimer、amyloid』(命中title/abstract)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.28.777177",
-        "title": "Microtubule Associated Protein Tau Regulation of PI3K/Akt Survival Signaling in Neurons",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-30",
-        "is_early_access": true,
-        "authors": [
-          "Thapa, N.",
-          "Chen, M.",
-          "Wen, T.",
-          "Lettman, M. M.",
-          "Awasthi, P.",
-          "Cryns, V. L.",
-          "Audhya, A.",
-          "Anderson, R. A."
-        ],
-        "abstract": "Neuronal cell survival is critical for delaying or postponing the development of neurodegenerative diseases, including Alzheimer and Parkinson diseases. Yet, the understanding of mechanism of how tauopathies are associated with progressive loss of functional and surviving neurons in brain remains unclear. We have shown that the non-neuronal microtubule-associated protein 4 (MAP4) binds and regulates the class I PI 3-kinase (PI3K) a major PI 3-kinase responsible for activating the PI3K/Akt survival signaling in response to activated tyrosine receptor kinases. The neuronal microtubule binding protein Tau is homologous to MAP4 in the PI 3- kinase binding regions, and here we reveal that tau interacts with PI3K. Tau and PI3K are spatially localized at the microtubule tract of mouse primary hippocampus and iPSC-derived human neurons. Tau association with PI3K drives PI3,4,5P3 lipid messenger generation and activation of Akt at the proximity of microtubules in axons and dendrites. Microtubule disruption or the loss of tau affects insulin-stimulated Akt activation. This study unveils the possible mechanism on how tauopathies affect PI3K/Akt survival signaling pathway leading to loss of functional and surviving neurons during the development of neurodegenerative diseases.",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777177v1",
-        "reasons": [
-          "关键词『Alzheimer、Parkinson、tau』(命中abstract/title)"
-        ],
-        "is_new": true
-      },
-      {
-        "doi": "10.64898/2026.12.23.776318",
-        "title": "Reproducible ALS- and FTD-Specific Transcriptomic Changes: A Brain snRNA-seq Meta-Analysis",
-        "journal": "bioRxiv · Neuroscience",
-        "published_online": "2026-12-30",
-        "is_early_access": true,
-        "authors": [
-          "Yamakawa, M.",
-          "Javadi, S.",
-          "Ohashi, M.",
-          "Meng, A.",
-          "Ong, K.",
-          "Tansey, M. G.",
-          "Ravits, J.",
-          "Rexach, J. E."
-        ],
-        "abstract": "Amyotrophic lateral sclerosis (ALS) and behavioral variant frontotemporal dementia (bvFTD) with TDP-43 protein pathology represent a neuropathological disease spectrum, comprised at each end by distinct clinical disorders that impact either motor or behavioral circuits. While clinically distinct disorders, ALS and bvFTD also show variable clinical, genetic, and neuropathological overlap, suggestive of both shared and distinct molecular mechanisms. Multiple comparative single-nucleus RNA-seq (snRNA-seq) studies of ALS and bvFTD have directly compared affected cerebral cortex tissues to confidently identify shared disease traits. Here, to confidently identify disorder-distinguishing transcriptomic traits of ALS and bvFTD, we combined high-dimensional Weighted Gene Co-expression Network Analysis (hdWGCNA) and predictive modeling across 3 publicly available 10X-based snRNA-seq datasets to define and score robust modules that predict ALS and bvFTD status within motor or frontal cortex respectively, regardless of sporadic or C9orf72 expansion-associated ALS and bvFTD. We found robust shared and distinct traits between C9orf72 hexanucleotide expansion carriers and sporadic cases, indicating close molecular phenotypic alignment. ALS neurons specifically showed coordinated up-regulation of antisense lncRNAs located within exceptionally long synaptic genes, which were reproducibly downregulated in bvFTD frontal cortex. bvFTD cases displayed multiple distinct glial states, including oligodendrocytes engaging in increased stress signaling and reduced maturation/myelination states and decreased lncRNAs in astrocytes. The transcriptional changes in human iPSC-derived neuron models with TDP-43 dysfunction recapitulated bvFTD transcriptomic changes only partially and not at all for ALS. This study demonstrates that while ALS and bvFTD with TDP-43 pathology share considerable cellular molecular overlap, they also involve reproducible, distinct, and specific molecular changes of neur",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776318v1",
-        "reasons": [
-          "关键词『amyotrophic lateral sclerosis』(命中abstract)"
         ],
         "is_new": true
       }
